@@ -18,13 +18,13 @@ if [ ! -f audio/vo_raw.wav ] && ls audio/vo_parts/vo_raw.wav.part-* >/dev/null 2
   cat audio/vo_parts/vo_raw.wav.part-* > audio/vo_raw.wav
 fi
 
-echo "== 1. score, cue sheet, audio mix"
+echo "== 1. China mosaics (skipped automatically when already synced from the library)"
+python scripts/fetch_tiles.py chn5 chn7 east8 malacca8 shanghai10 beijing10 pearl10 hainan9 mohe9 taklamakan9 bayanobo10
+
+echo "== 2. score, cue sheet, audio mix"
 python scripts/music.py
 python scripts/make_cues.py
 python scripts/audio_mix.py
-
-echo "== 2. China mosaics (skipped automatically when already synced from the library)"
-python scripts/fetch_tiles.py chn5 chn7 east8 malacca8 shanghai10 beijing10 pearl10 hainan9 mohe9 taklamakan9 bayanobo10
 
 echo "== 3. first half 0.00-312.00 s (frames 0-9359)"
 python scripts/render.py --workers "$WORKERS" --range 0:312
