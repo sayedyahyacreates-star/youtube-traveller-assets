@@ -8470,10 +8470,22 @@
    "source": "Esri World Imagery (built server-side)",
    "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md",
    "parts": [
-    "assets/geo/esri_uzb5.jpg.part-000",
-    "assets/geo/esri_uzb5.jpg.part-001",
-    "assets/geo/esri_uzb5.jpg.part-002",
-    "assets/geo/esri_uzb5.jpg.part-003"
+    {
+     "sha1": "946c40cf49f51d6440f2c2e432687ae9b47e842b",
+     "bytes": 320000
+    },
+    {
+     "sha1": "c76fe7aa2c847fee1337a662f0fe4d33cd0720d4",
+     "bytes": 320000
+    },
+    {
+     "sha1": "32c23efb5dc62299e05c605d5637aba5b0e92b55",
+     "bytes": 320000
+    },
+    {
+     "sha1": "649b399b67104f8bcf286963ef51793e2225a662",
+     "bytes": 157046
+    }
    ]
   },
   "geo/esri_uzb5.json": {
@@ -8490,14 +8502,38 @@
    "source": "Esri World Imagery (built server-side)",
    "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md",
    "parts": [
-    "assets/geo/esri_uzb7.jpg.part-000",
-    "assets/geo/esri_uzb7.jpg.part-001",
-    "assets/geo/esri_uzb7.jpg.part-002",
-    "assets/geo/esri_uzb7.jpg.part-003",
-    "assets/geo/esri_uzb7.jpg.part-004",
-    "assets/geo/esri_uzb7.jpg.part-005",
-    "assets/geo/esri_uzb7.jpg.part-006",
-    "assets/geo/esri_uzb7.jpg.part-007"
+    {
+     "sha1": "0cb3bf3b048771787bae028e9a5c2f6ff8d4c24b",
+     "bytes": 320000
+    },
+    {
+     "sha1": "d3a15fa4d0749169d0b3d349705025cb599c3c8f",
+     "bytes": 320000
+    },
+    {
+     "sha1": "84c199a1cebe3ad7185906deefd38d6fb3b984e2",
+     "bytes": 320000
+    },
+    {
+     "sha1": "508878df064590feab43992c46ac489fd59fa311",
+     "bytes": 320000
+    },
+    {
+     "sha1": "6df6c93f05079f9cbe1f91521f54f4eed5a3446f",
+     "bytes": 320000
+    },
+    {
+     "sha1": "acef6b96a8ee7fac0a9a35a9a2c6a97b8bb92f7b",
+     "bytes": 320000
+    },
+    {
+     "sha1": "45dcd28fe9d1508c4a0a3a569871f6aa5dfd1232",
+     "bytes": 320000
+    },
+    {
+     "sha1": "433c24ef4f8aceba2696a03fae98b9bb69969205",
+     "bytes": 92808
+    }
    ]
   },
   "geo/esri_uzb7.json": {
@@ -8514,29 +8550,98 @@
    "source": "Esri World Imagery (built server-side)",
    "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md",
    "parts": [
-    "assets/geo/esri_tashkent11.jpg.part-000",
-    "assets/geo/esri_tashkent11.jpg.part-001",
-    "assets/geo/esri_tashkent11.jpg.part-002",
-    "assets/geo/esri_tashkent11.jpg.part-003",
-    "assets/geo/esri_tashkent11.jpg.part-004",
-    "assets/geo/esri_tashkent11.jpg.part-005",
-    "assets/geo/esri_tashkent11.jpg.part-006",
-    "assets/geo/esri_tashkent11.jpg.part-007",
-    "assets/geo/esri_tashkent11.jpg.part-008",
-    "assets/geo/esri_tashkent11.jpg.part-009",
-    "assets/geo/esri_tashkent11.jpg.part-010",
-    "assets/geo/esri_tashkent11.jpg.part-011",
-    "assets/geo/esri_tashkent11.jpg.part-012",
-    "assets/geo/esri_tashkent11.jpg.part-013",
-    "assets/geo/esri_tashkent11.jpg.part-014",
-    "assets/geo/esri_tashkent11.jpg.part-015",
-    "assets/geo/esri_tashkent11.jpg.part-016",
-    "assets/geo/esri_tashkent11.jpg.part-017",
-    "assets/geo/esri_tashkent11.jpg.part-018",
-    "assets/geo/esri_tashkent11.jpg.part-019",
-    "assets/geo/esri_tashkent11.jpg.part-020",
-    "assets/geo/esri_tashkent11.jpg.part-021",
-    "assets/geo/esri_tashkent11.jpg.part-022"
+    {
+     "sha1": "43699f97f5abe12d1575dfb384ebe3cde17ae1ba",
+     "bytes": 320000
+    },
+    {
+     "sha1": "85245721f745ef7146077ffc2dccb7f0ee9d899f",
+     "bytes": 320000
+    },
+    {
+     "sha1": "36c36cb40a2cbcfad20844d1ecbf40e4d7c0cf18",
+     "bytes": 320000
+    },
+    {
+     "sha1": "d394d8d0eff1f1d32690ae911a8ab284a491cd80",
+     "bytes": 320000
+    },
+    {
+     "sha1": "8048e9a7bea806d1d04022f105af225fd50f18eb",
+     "bytes": 320000
+    },
+    {
+     "sha1": "6408f34824fda351da2b411f29ce6985e8194c60",
+     "bytes": 320000
+    },
+    {
+     "sha1": "06ea8ff5377b98e4992fb7bf18460cb8ece37d56",
+     "bytes": 320000
+    },
+    {
+     "sha1": "267b7a86c87b3767dae779889893b874020ab75a",
+     "bytes": 320000
+    },
+    {
+     "sha1": "8b6d17c88b854d0f3837f7f61cd13d86fc5ded8f",
+     "bytes": 320000
+    },
+    {
+     "sha1": "da1fbb7aad46d350c458562dc27ba493c7f436a6",
+     "bytes": 320000
+    },
+    {
+     "sha1": "5010d3e74b7544fce31581399c2957250015661b",
+     "bytes": 320000
+    },
+    {
+     "sha1": "d40f60c92b6c45d6d4f5537d39550407926a522d",
+     "bytes": 320000
+    },
+    {
+     "sha1": "1b59354756f66a439a81057e8af137315687848e",
+     "bytes": 320000
+    },
+    {
+     "sha1": "15fdc4b57a28d5c3caeef44392b2793c4893cd9b",
+     "bytes": 320000
+    },
+    {
+     "sha1": "432d314d281f33d7a0aceb9dce8ef9d505c4a00b",
+     "bytes": 320000
+    },
+    {
+     "sha1": "003d0cbe80722a0a28fd6746bafff66a6421eb66",
+     "bytes": 320000
+    },
+    {
+     "sha1": "939a3641eff5a23048405b0bfec38e7811d54970",
+     "bytes": 320000
+    },
+    {
+     "sha1": "0ab7d97fa4dece8c8250a3e6c1bfd8e3d3b467c7",
+     "bytes": 320000
+    },
+    {
+     "sha1": "61b9007cdd328750ac98656fc1e413f9b14aa1a2",
+     "bytes": 320000
+    },
+    {
+     "sha1": "2ab045a75acad21e37387536043334096747a2e9",
+     "bytes": 320000
+    },
+    {
+     "sha1": "f31e6a645b12ee33ff318923b98b5c49a2123ef8",
+     "bytes": 320000
+    },
+    {
+     "sha1": "2a4dd65ad678ed7fb0822dec432bb3014f04a15c",
+     "bytes": 320000
+    },
+    {
+     "sha1": "5c73a26e89a3c0e5aa279534709fb5cdd4c116e9",
+     "bytes": 85592
+    }
    ]
   },
   "geo/esri_tashkent11.json": {
@@ -8553,18 +8658,54 @@
    "source": "Esri World Imagery (built server-side)",
    "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md",
    "parts": [
-    "assets/geo/esri_samarkand11.jpg.part-000",
-    "assets/geo/esri_samarkand11.jpg.part-001",
-    "assets/geo/esri_samarkand11.jpg.part-002",
-    "assets/geo/esri_samarkand11.jpg.part-003",
-    "assets/geo/esri_samarkand11.jpg.part-004",
-    "assets/geo/esri_samarkand11.jpg.part-005",
-    "assets/geo/esri_samarkand11.jpg.part-006",
-    "assets/geo/esri_samarkand11.jpg.part-007",
-    "assets/geo/esri_samarkand11.jpg.part-008",
-    "assets/geo/esri_samarkand11.jpg.part-009",
-    "assets/geo/esri_samarkand11.jpg.part-010",
-    "assets/geo/esri_samarkand11.jpg.part-011"
+    {
+     "sha1": "341aaf1efde26593222f3d9f4d09796b8ecaaca8",
+     "bytes": 320000
+    },
+    {
+     "sha1": "5dd8a608377c489182f7a7086a67ce3a8ea98f21",
+     "bytes": 320000
+    },
+    {
+     "sha1": "7c95c1aae6fff2e05d7eaf5d2156be6e34369eb1",
+     "bytes": 320000
+    },
+    {
+     "sha1": "bf8cf1584d5644990449e062c8c45daf1e8ce752",
+     "bytes": 320000
+    },
+    {
+     "sha1": "9a95185169c54f7cfe6fb511dd4c8ee55fbe8a5c",
+     "bytes": 320000
+    },
+    {
+     "sha1": "b6059af5944f555080db05af4b3710cf71532730",
+     "bytes": 320000
+    },
+    {
+     "sha1": "a0d6e32f314502ad90eded1f411efa83a0955e58",
+     "bytes": 320000
+    },
+    {
+     "sha1": "f993d2ab02d5c9581547e2e54c5d5c9d1bccf843",
+     "bytes": 320000
+    },
+    {
+     "sha1": "c45cc0fb98f14d0443826a413c2c21575a97ec50",
+     "bytes": 320000
+    },
+    {
+     "sha1": "880f0b34e28eae2826f0631d3bf3f9e51410b57a",
+     "bytes": 320000
+    },
+    {
+     "sha1": "27854b9a63b0c6f288f362260384f9f17b8256b4",
+     "bytes": 320000
+    },
+    {
+     "sha1": "141f9ddae99161797d84df57c68ae861419a04fb",
+     "bytes": 271151
+    }
    ]
   },
   "geo/esri_samarkand11.json": {
@@ -8581,14 +8722,38 @@
    "source": "Esri World Imagery (built server-side)",
    "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md",
    "parts": [
-    "assets/geo/esri_bukhara11.jpg.part-000",
-    "assets/geo/esri_bukhara11.jpg.part-001",
-    "assets/geo/esri_bukhara11.jpg.part-002",
-    "assets/geo/esri_bukhara11.jpg.part-003",
-    "assets/geo/esri_bukhara11.jpg.part-004",
-    "assets/geo/esri_bukhara11.jpg.part-005",
-    "assets/geo/esri_bukhara11.jpg.part-006",
-    "assets/geo/esri_bukhara11.jpg.part-007"
+    {
+     "sha1": "915131dfdb31ddca7699f1793637da5791686bbf",
+     "bytes": 320000
+    },
+    {
+     "sha1": "766c35ec7a158a7ae0c2e756000f4e7da19e420b",
+     "bytes": 320000
+    },
+    {
+     "sha1": "366f4addc347f8b54568f5327068e5c81354e884",
+     "bytes": 320000
+    },
+    {
+     "sha1": "e1cb688b1f60be58cada82b5b25c803064d24972",
+     "bytes": 320000
+    },
+    {
+     "sha1": "36c9aab358049a8de6dbd5e3994866a87973d12a",
+     "bytes": 320000
+    },
+    {
+     "sha1": "8bf54d7c932679a3ddeb121fecd55ab5c318a7a1",
+     "bytes": 320000
+    },
+    {
+     "sha1": "24d9b6a3a35a9cccb5886b9ec0b92d229fdc374c",
+     "bytes": 320000
+    },
+    {
+     "sha1": "5afa44a75b4f55ad9c674474abd6a23fe15d24ba",
+     "bytes": 158180
+    }
    ]
   },
   "geo/esri_bukhara11.json": {
@@ -8605,9 +8770,18 @@
    "source": "Esri World Imagery (built server-side)",
    "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md",
    "parts": [
-    "assets/geo/esri_fergana9.jpg.part-000",
-    "assets/geo/esri_fergana9.jpg.part-001",
-    "assets/geo/esri_fergana9.jpg.part-002"
+    {
+     "sha1": "a5fb4ac290f0df1cbbae171f17e47f5411fd7a5a",
+     "bytes": 320000
+    },
+    {
+     "sha1": "bbc52cd9bac366788ac478e2fdd0a132258d3276",
+     "bytes": 320000
+    },
+    {
+     "sha1": "08d83d35dde863284c1abcad2a127fa288e40da7",
+     "bytes": 284452
+    }
    ]
   },
   "geo/esri_fergana9.json": {
@@ -8624,11 +8798,26 @@
    "source": "Esri World Imagery (built server-side)",
    "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md",
    "parts": [
-    "assets/geo/esri_aral9.jpg.part-000",
-    "assets/geo/esri_aral9.jpg.part-001",
-    "assets/geo/esri_aral9.jpg.part-002",
-    "assets/geo/esri_aral9.jpg.part-003",
-    "assets/geo/esri_aral9.jpg.part-004"
+    {
+     "sha1": "4e15dd32be864e9d95b69128384cbd0fd92bec94",
+     "bytes": 320000
+    },
+    {
+     "sha1": "b3c10223bb3c555ddcf4582edc24496cc9ee3c2c",
+     "bytes": 320000
+    },
+    {
+     "sha1": "1f95db57be5eb6af91ca9c28b5da70a8a3c3f641",
+     "bytes": 320000
+    },
+    {
+     "sha1": "f3edbdff6839a3a30a42ff6fe49a2fbf11c8c538",
+     "bytes": 320000
+    },
+    {
+     "sha1": "013663ce89b70e09a8f12d23f522e669ebd798c2",
+     "bytes": 36829
+    }
    ]
   },
   "geo/esri_aral9.json": {
@@ -8645,15 +8834,42 @@
    "source": "Esri World Imagery (built server-side)",
    "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md",
    "parts": [
-    "assets/geo/esri_aral10.jpg.part-000",
-    "assets/geo/esri_aral10.jpg.part-001",
-    "assets/geo/esri_aral10.jpg.part-002",
-    "assets/geo/esri_aral10.jpg.part-003",
-    "assets/geo/esri_aral10.jpg.part-004",
-    "assets/geo/esri_aral10.jpg.part-005",
-    "assets/geo/esri_aral10.jpg.part-006",
-    "assets/geo/esri_aral10.jpg.part-007",
-    "assets/geo/esri_aral10.jpg.part-008"
+    {
+     "sha1": "8bf1dc316b23ac623d05f19965a32177e3ffc5bb",
+     "bytes": 320000
+    },
+    {
+     "sha1": "e77b685cb25f1697b835ef331fba70ba63e197b8",
+     "bytes": 320000
+    },
+    {
+     "sha1": "00c44b9648fc6bc28d86be8d716f0933fb16acf9",
+     "bytes": 320000
+    },
+    {
+     "sha1": "78a7d06d60ae8d48ddb1efd834393cb763578f56",
+     "bytes": 320000
+    },
+    {
+     "sha1": "95085f180b60db4d22b2f572a763560b95084c1c",
+     "bytes": 320000
+    },
+    {
+     "sha1": "cefba35a0e03310e56833e7be3eb3195d14e3eee",
+     "bytes": 320000
+    },
+    {
+     "sha1": "22fcff44dfe047e85c6ddd6040e9890a570c4a93",
+     "bytes": 320000
+    },
+    {
+     "sha1": "ec00ce46732d721a2d22ddc002657eccb243438a",
+     "bytes": 320000
+    },
+    {
+     "sha1": "b605616139a485423597f12ee5f57d9b109d988d",
+     "bytes": 318756
+    }
    ]
   },
   "geo/esri_aral10.json": {
@@ -8670,8 +8886,14 @@
    "source": "Esri World Imagery (built server-side)",
    "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md",
    "parts": [
-    "assets/geo/esri_kyzylkum8.jpg.part-000",
-    "assets/geo/esri_kyzylkum8.jpg.part-001"
+    {
+     "sha1": "9345ef319538c77c0e3cb548a71ececf40f2b829",
+     "bytes": 320000
+    },
+    {
+     "sha1": "4a4895695c3ec80518d8200adede6d70d6460577",
+     "bytes": 197216
+    }
    ]
   },
   "geo/esri_kyzylkum8.json": {
@@ -8702,10 +8924,22 @@
    "source": "Esri World Imagery (built server-side)",
    "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md",
    "parts": [
-    "assets/geo/esri_tianshan8.jpg.part-000",
-    "assets/geo/esri_tianshan8.jpg.part-001",
-    "assets/geo/esri_tianshan8.jpg.part-002",
-    "assets/geo/esri_tianshan8.jpg.part-003"
+    {
+     "sha1": "8a01ce923811fb55fc4c70783c184c27ee334c22",
+     "bytes": 320000
+    },
+    {
+     "sha1": "3e4b3329bf2800a081ab1b086c1f58265737d870",
+     "bytes": 320000
+    },
+    {
+     "sha1": "4baaa54036f947f854cb9fd89e0b5f4d899738a0",
+     "bytes": 320000
+    },
+    {
+     "sha1": "5ed3fe94e64ba63b3bfb4448e0485560f4128a0f",
+     "bytes": 264840
+    }
    ]
   },
   "geo/esri_tianshan8.json": {
