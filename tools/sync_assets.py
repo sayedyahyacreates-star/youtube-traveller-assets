@@ -5,6 +5,11 @@ The library lives in a public GitHub repo (see manifest.json -> "repo").
 It is a plain directory tree of assets plus a manifest that maps every
 project's original asset paths to library paths, with sha1 / source / licence.
 
+Files larger than ~320 KB are stored in the repo split into parts
+(``assets/<path>.part-000``, ``.part-001`` ...) because the upload link that
+filled the library had a per-request time limit; the manifest lists the parts
+under ``"parts"`` and this tool joins them back into the real file on sync.
+
 Typical use
 -----------
     # inside a project folder (creates ./assets/...)
@@ -38,6 +43,11 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 DEFAULT_LIB = HERE.parent
+PART_SUFFIX = ".part-"
+
+
+def sha1_bytes(b: bytes) -> str:
+    return hashlib.sha1(b).hexdigest()
 
 
 def sha1_file(p: Path) -> str:
@@ -46,6 +56,10 @@ def sha1_file(p: Path) -> str:
         for chunk in iter(lambda: f.read(1 << 20), b""):
             h.update(chunk)
     return h.hexdigest()
+
+
+def part_name(rel: str, i: int) -> str:
+    return f"{rel}{PART_SUFFIX}{i:03d}"
 
 
 def load_manifest(lib: Path) -> dict:
@@ -99,10 +113,37 @@ def resolve_lib(args) -> tuple[Path, object | None]:
     return lib, tmp
 
 
+def read_lib_file(lib: Path, rel: str, meta: dict, verify: bool = False) -> bytes | None:
+    """Return the bytes of a logical library file (plain file or joined parts), or None if missing/corrupt."""
+    parts = meta.get("parts")
+    if parts:
+        buf = bytearray()
+        for i, pm in enumerate(parts):
+            pp = lib / "assets" / part_name(rel, i)
+            if not pp.is_file():
+                return None
+            b = pp.read_bytes()
+            if verify and (len(b) != pm["bytes"] or sha1_bytes(b) != pm["sha1"]):
+                return None
+            buf += b
+        data = bytes(buf)
+    else:
+        p = lib / "assets" / rel
+        if not p.is_file():
+            return None
+        data = p.read_bytes()
+    if verify and (len(data) != meta["bytes"] or sha1_bytes(data) != meta["sha1"]):
+        return None
+    return data
+
+
 def cmd_list(lib: Path) -> int:
     m = load_manifest(lib)
     print(f"library: {m['repo']} ({m.get('branch', 'main')}) built {m.get('built')}")
-    print(f"files: {m['total_files']}  bytes: {m['total_bytes'] / 1e6:.1f} MB")
+    nparts = sum(len(v.get("parts", ())) for v in m["files"].values())
+    print(f"files: {m['total_files']}  bytes: {m['total_bytes'] / 1e6:.1f} MB"
+          + (f"  ({m['total_files'] - sum(1 for v in m['files'].values() if v.get('parts'))} plain + "
+             f"{sum(1 for v in m['files'].values() if v.get('parts'))} files in {nparts} parts)" if nparts else ""))
     for proj, mapping in sorted(m["projects"].items()):
         uniq = set(mapping.values())
         b = sum(m["files"][v]["bytes"] for v in uniq)
@@ -114,8 +155,35 @@ def cmd_check(lib: Path) -> int:
     m = load_manifest(lib)
     bad = missing = 0
     listed = set()
+    nchunk = nparts = 0
     for rel, meta in m["files"].items():
         listed.add(rel)
+        parts = meta.get("parts")
+        if parts:
+            nchunk += 1
+            nparts += len(parts)
+            full = hashlib.sha1()
+            size = 0
+            ok = True
+            for i, pm in enumerate(parts):
+                pp = lib / "assets" / part_name(rel, i)
+                listed.add(part_name(rel, i))
+                if not pp.is_file():
+                    print(f"  MISSING {part_name(rel, i)}")
+                    missing += 1
+                    ok = False
+                    break
+                b = pp.read_bytes()
+                if len(b) != pm["bytes"] or sha1_bytes(b) != pm["sha1"]:
+                    print(f"  MISMATCH {part_name(rel, i)}")
+                    bad += 1
+                    ok = False
+                full.update(b)
+                size += len(b)
+            if ok and (size != meta["bytes"] or full.hexdigest() != meta["sha1"]):
+                print(f"  MISMATCH {rel} (joined parts do not match manifest)")
+                bad += 1
+            continue
         p = lib / "assets" / rel
         if not p.is_file():
             print(f"  MISSING {rel}")
@@ -128,22 +196,27 @@ def cmd_check(lib: Path) -> int:
              if p.is_file() and p.relative_to(lib / "assets").as_posix() not in listed]
     for s in stray[:20]:
         print(f"  UNLISTED {s}")
-    print(f"checked {len(listed)} files: {missing} missing, {bad} mismatched, {len(stray)} unlisted")
+    extra = f" (+{nparts} parts for {nchunk} chunked files)" if nparts else ""
+    print(f"checked {len(listed) - nparts} files{extra}: {missing} missing, {bad} mismatched, {len(stray)} unlisted")
     return 1 if (missing or bad or stray) else 0
 
 
-def copy_one(src: Path, dst: Path, meta: dict, force: bool, verify: bool) -> str:
-    """Copy src -> dst if needed. Returns 'ok' | 'same' | 'conflict' | 'bad'."""
+def copy_one(lib: Path, rel: str, dst: Path, meta: dict, force: bool, verify: bool) -> str:
+    """Materialise library file `rel` at dst if needed. Returns 'ok' | 'same' | 'conflict' | 'bad'."""
     if dst.is_file():
         if dst.stat().st_size == meta["bytes"] and sha1_file(dst) == meta["sha1"]:
             return "same"
         if not force:
             return "conflict"
+    data = read_lib_file(lib, rel, meta, verify=False)
+    if data is None:
+        return "bad"
+    if verify and (len(data) != meta["bytes"] or sha1_bytes(data) != meta["sha1"]):
+        return "bad"
     dst.parent.mkdir(parents=True, exist_ok=True)
-    shutil.copyfile(src, dst)
-    if verify:
-        if dst.stat().st_size != meta["bytes"] or sha1_file(dst) != meta["sha1"]:
-            return "bad"
+    tmp = dst.with_name(dst.name + ".part")
+    tmp.write_bytes(data)
+    os.replace(tmp, dst)
     return "ok"
 
 
@@ -161,12 +234,11 @@ def cmd_sync(lib: Path, args) -> int:
     conflicts = []
     for local_rel, lib_rel in jobs:
         meta = m["files"][lib_rel]
-        src = lib / "assets" / lib_rel
-        if not src.is_file():
+        if not meta.get("parts") and not (lib / "assets" / lib_rel).is_file():
             print(f"  MISSING in library: {lib_rel}")
             counts["bad"] += 1
             continue
-        r = copy_one(src, dest_root / local_rel, meta, args.force, args.verify)
+        r = copy_one(lib, lib_rel, dest_root / local_rel, meta, args.force, args.verify)
         counts[r] += 1
         if r == "conflict":
             conflicts.append((local_rel, lib_rel))
@@ -199,13 +271,14 @@ def install_shims(lib: Path, m: dict, dest_root: Path, force: bool, verify: bool
     def put(lib_rel: str, dst: Path):
         nonlocal n_ok, n_same, n_conf
         meta = m["files"].get(lib_rel)
-        src = lib / "assets" / lib_rel
-        if meta is None or not src.is_file():
+        if meta is None:
             return
-        if dst.exists() and src.resolve() == dst.resolve():
+        if not meta.get("parts") and not (lib / "assets" / lib_rel).is_file():
+            return
+        if dst.exists() and dst.stat().st_size == meta["bytes"] and sha1_file(dst) == meta["sha1"]:
             n_same += 1
             return
-        r = copy_one(src, dst, meta, force, verify)
+        r = copy_one(lib, lib_rel, dst, meta, force, verify)
         if r in ("ok", "bad"):
             n_ok += 1
         elif r == "same":

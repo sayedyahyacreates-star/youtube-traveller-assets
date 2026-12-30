@@ -5,7 +5,8 @@ This page gives the full attribution text to reproduce in any video description 
 
 ## Satellite imagery — Esri World Imagery
 
-Files: `assets/geo/esri_*.jpg` (+ `_grade.jpg`, `.json`) and `assets/variants/<film>/geo/esri_*`.
+Files: `assets/geo/esri_*.jpg` (+ `.json`) and `assets/variants/<film>/geo/esri_*` (graded `*_grade.jpg` files are derived
+on the fly by `scripts/geo.py` and are not stored).
 
 - Source: Esri ArcGIS REST `World_Imagery/MapServer` tiles (`https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}`), assembled into mosaics and colour-graded by `scripts/fetch_tiles.py`.
 - Attribution (required on screen and in the description):

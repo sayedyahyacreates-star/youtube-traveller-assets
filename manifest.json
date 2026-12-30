@@ -3,9 +3,9 @@
  "repo": "sayedyahyacreates-star/youtube-traveller-assets",
  "branch": "main",
  "built": "2026-12-30",
- "note": "Shared reusable asset library for the YouTube Traveller satellite-map films. Do not edit by hand — regenerate with tools/build_library.py.",
- "total_files": 875,
- "total_bytes": 276637396,
+ "note": "Shared reusable asset library for the YouTube Traveller satellite-map films. Maintain with tools/add_asset.py (never edit by hand). Files larger than part_bytes are stored as assets/<path>.part-NNN and joined automatically by tools/sync_assets.py. Derived geo/*_grade.jpg files are not stored: scripts/geo.py regenerates them from the plain mosaic.",
+ "total_files": 846,
+ "total_bytes": 189476477,
  "files": {
   "fonts/ArchivoBlack-Regular.ttf": {
    "sha1": "fe9f8f64a6ca450a1196a3f08c3986f42f22a905",
@@ -26,7 +26,21 @@
    "bytes": 876576,
    "category": "font",
    "source": "Google Fonts (Archivo Black, IBM Plex Mono, Inter)",
-   "licence": "SIL Open Font License 1.1"
+   "licence": "SIL Open Font License 1.1",
+   "parts": [
+    {
+     "sha1": "74736e06f97ec430e6e3d31d0badfe27cfa534af",
+     "bytes": 320000
+    },
+    {
+     "sha1": "e5bdcf26df9297bcacc62e038bdf72b4ad802271",
+     "bytes": 320000
+    },
+    {
+     "sha1": "ffe8fc42d78b229327cb5380648656e1279ccba8",
+     "bytes": 236576
+    }
+   ]
   },
   "fonts_skill/ArchivoBlack-Regular.ttf": {
    "sha1": "fe9f8f64a6ca450a1196a3f08c3986f42f22a905",
@@ -47,14 +61,34 @@
    "bytes": 414904,
    "category": "font",
    "source": "Skill font pack (motion-vox/fontes: Archivo Narrow, Fraunces, Playfair Display, Permanent Marker + OFL licence texts)",
-   "licence": "SIL Open Font License 1.1"
+   "licence": "SIL Open Font License 1.1",
+   "parts": [
+    {
+     "sha1": "5d5fa3061ee9c8c6525d89e7f23261f211a13209",
+     "bytes": 320000
+    },
+    {
+     "sha1": "97c8642bce80b66985466d6474739f1187f804a1",
+     "bytes": 94904
+    }
+   ]
   },
   "fonts_skill/Fraunces[SOFT,WONK,opsz,wght].ttf": {
    "sha1": "be0892e8a942dd56dc7f26235f5af8c01f676d4d",
    "bytes": 360440,
    "category": "font",
    "source": "Skill font pack (motion-vox/fontes: Archivo Narrow, Fraunces, Playfair Display, Permanent Marker + OFL licence texts)",
-   "licence": "SIL Open Font License 1.1"
+   "licence": "SIL Open Font License 1.1",
+   "parts": [
+    {
+     "sha1": "66cc7558b2c60acd09077e5574e012ddff021416",
+     "bytes": 320000
+    },
+    {
+     "sha1": "a5e59818ce5b218b0ed3f0844f2773df5b21a60d",
+     "bytes": 40440
+    }
+   ]
   },
   "fonts_skill/IBMPlexMono-Medium.ttf": {
    "sha1": "d1246280a315c377a651879047723bab6e3b411e",
@@ -68,7 +102,21 @@
    "bytes": 876576,
    "category": "font",
    "source": "Skill font pack (motion-vox/fontes: Archivo Narrow, Fraunces, Playfair Display, Permanent Marker + OFL licence texts)",
-   "licence": "SIL Open Font License 1.1"
+   "licence": "SIL Open Font License 1.1",
+   "parts": [
+    {
+     "sha1": "74736e06f97ec430e6e3d31d0badfe27cfa534af",
+     "bytes": 320000
+    },
+    {
+     "sha1": "e5bdcf26df9297bcacc62e038bdf72b4ad802271",
+     "bytes": 320000
+    },
+    {
+     "sha1": "ffe8fc42d78b229327cb5380648656e1279ccba8",
+     "bytes": 236576
+    }
+   ]
   },
   "fonts_skill/LICENSE-PermanentMarker.txt": {
    "sha1": "2b8b815229aa8a61e483fb4ba0588b8b6c491890",
@@ -78,15 +126,15 @@
    "licence": "SIL Open Font License 1.1"
   },
   "fonts_skill/OFL-ArchivoBlack.txt": {
-   "sha1": "b116d87bd899cce82b3358015b07c714274b31e2",
-   "bytes": 4492,
+   "sha1": "d51babe5e28d45c732eda0df56791c9ac09123c0",
+   "bytes": 4399,
    "category": "font",
    "source": "Skill font pack (motion-vox/fontes: Archivo Narrow, Fraunces, Playfair Display, Permanent Marker + OFL licence texts)",
    "licence": "SIL Open Font License 1.1"
   },
   "fonts_skill/OFL-ArchivoNarrow.txt": {
-   "sha1": "20b5f76465990c023ade952465f933b798ac8e14",
-   "bytes": 4495,
+   "sha1": "d67b545a7e085999b2332ed5f8a324c4b7aa5c28",
+   "bytes": 4402,
    "category": "font",
    "source": "Skill font pack (motion-vox/fontes: Archivo Narrow, Fraunces, Playfair Display, Permanent Marker + OFL licence texts)",
    "licence": "SIL Open Font License 1.1"
@@ -99,8 +147,8 @@
    "licence": "SIL Open Font License 1.1"
   },
   "fonts_skill/OFL-IBMPlexMono.txt": {
-   "sha1": "0ae1afdcc6d9bc8ed3195c89cbcba5fcd3dda1db",
-   "bytes": 4456,
+   "sha1": "cc979ca316ff64751f2d5d49a0bea964b6f5d902",
+   "bytes": 4363,
    "category": "font",
    "source": "Skill font pack (motion-vox/fontes: Archivo Narrow, Fraunces, Playfair Display, Permanent Marker + OFL licence texts)",
    "licence": "SIL Open Font License 1.1"
@@ -138,18 +186,33 @@
    "bytes": 1592901,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md",
+   "parts": [
+    {
+     "sha1": "520c458d68223832107e3265192f2e712ec3c9be",
+     "bytes": 320000
+    },
+    {
+     "sha1": "bcdb26eab6f7f0e9edd63ebf6cb08b6199f6edb3",
+     "bytes": 320000
+    },
+    {
+     "sha1": "ea5b7675848ad06d9762f492691e8dc254a8f5a3",
+     "bytes": 320000
+    },
+    {
+     "sha1": "f0fc211238412be1b0a0c68eb4aca116bd833ec3",
+     "bytes": 320000
+    },
+    {
+     "sha1": "f913a0e6f233ba48fcecd1cdfc400c3222fe6288",
+     "bytes": 312901
+    }
+   ]
   },
   "geo/esri_afg6.json": {
    "sha1": "32166513989ac7ca7c03870652da23ca3831ede4",
    "bytes": 183,
-   "category": "satellite mosaic",
-   "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
-  },
-  "geo/esri_afg6_grade.jpg": {
-   "sha1": "23618837f8faf8cd7ef8c0e1eaeec67038cd77ba",
-   "bytes": 1768811,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
    "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
@@ -159,18 +222,53 @@
    "bytes": 2904050,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md",
+   "parts": [
+    {
+     "sha1": "a43e828621909d688a1d4bdc277c356626004aff",
+     "bytes": 320000
+    },
+    {
+     "sha1": "1259ac7de80eb8df1bbf11bc61a913357ccf28fc",
+     "bytes": 320000
+    },
+    {
+     "sha1": "cba49283c7f455db785d55ebf25abef1ae085514",
+     "bytes": 320000
+    },
+    {
+     "sha1": "af29f564b6b9affa5402a02617764d9b4372177a",
+     "bytes": 320000
+    },
+    {
+     "sha1": "11ce573b14a69ce0d81b4eef82f7d7488106355c",
+     "bytes": 320000
+    },
+    {
+     "sha1": "66ea991c185131161bc1b6ddb2a852dba1e204ec",
+     "bytes": 320000
+    },
+    {
+     "sha1": "6242744350e3fa0d12bf19387140d3f0a0216527",
+     "bytes": 320000
+    },
+    {
+     "sha1": "0d28dcaf2756dedd0b1443402ec24ec56c913063",
+     "bytes": 320000
+    },
+    {
+     "sha1": "094f85a01fd2fd2cf2374b053d8a74adc3bbe8ac",
+     "bytes": 320000
+    },
+    {
+     "sha1": "1e70c6087a6b109b228beb04457f1808a06b49bf",
+     "bytes": 24050
+    }
+   ]
   },
   "geo/esri_afg7.json": {
    "sha1": "029aac38f1f686fb9692b66f26ade82d04507619",
    "bytes": 183,
-   "category": "satellite mosaic",
-   "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
-  },
-  "geo/esri_afg7_grade.jpg": {
-   "sha1": "5e117253d37ced4d45e990db205fbc9083af18ad",
-   "bytes": 3217671,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
    "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
@@ -180,18 +278,105 @@
    "bytes": 7354117,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md",
+   "parts": [
+    {
+     "sha1": "5efdfaf96ee6dfe1b8bc180147e48845620ecbac",
+     "bytes": 320000
+    },
+    {
+     "sha1": "33420e88f85044174ba79dfa3803510f2e5a9ef7",
+     "bytes": 320000
+    },
+    {
+     "sha1": "966a849ad92f2dc6801892161ecbadeb6af2e518",
+     "bytes": 320000
+    },
+    {
+     "sha1": "8414383322e0500103bd848d21a583a32a1422af",
+     "bytes": 320000
+    },
+    {
+     "sha1": "12080fc34c62f57803a5e2330481724867a27c0b",
+     "bytes": 320000
+    },
+    {
+     "sha1": "2dbcf883c8a741a21692f7feea4c823d043c40d7",
+     "bytes": 320000
+    },
+    {
+     "sha1": "6e9a8f44cd82a43c3a121fba8e119fd41268e6fb",
+     "bytes": 320000
+    },
+    {
+     "sha1": "85758e6d0e25e2def4dfcd5d8fc5f06ed05eddbd",
+     "bytes": 320000
+    },
+    {
+     "sha1": "4e97ac48bdacb378bece84e585f2a900f113b9ee",
+     "bytes": 320000
+    },
+    {
+     "sha1": "f7cce1ef9bed7d8e86acf61585b6a9ed099d4d1d",
+     "bytes": 320000
+    },
+    {
+     "sha1": "0de0bc0aa73185a0375335c4da229a3bba404b02",
+     "bytes": 320000
+    },
+    {
+     "sha1": "94fedb83d4a6c13356f60d40224f597ee8fd36d0",
+     "bytes": 320000
+    },
+    {
+     "sha1": "e1510a3e84b61e64f78267ef019000536467e218",
+     "bytes": 320000
+    },
+    {
+     "sha1": "6762852a09d35af03beb40e7fc4c5be0adb79ab3",
+     "bytes": 320000
+    },
+    {
+     "sha1": "d4a1b9154ece2bb86fae1f4ee7db432425533eff",
+     "bytes": 320000
+    },
+    {
+     "sha1": "21755b77931dd3cd9f0e42749a81ca3c0d3024b9",
+     "bytes": 320000
+    },
+    {
+     "sha1": "da14d0a0746e5b2a52a2607767800766d6666a7b",
+     "bytes": 320000
+    },
+    {
+     "sha1": "35239b96c993d16f18f50332d9de52610e6ed6f9",
+     "bytes": 320000
+    },
+    {
+     "sha1": "ea3658bfca1927406631be1e28d4cfebd41a9689",
+     "bytes": 320000
+    },
+    {
+     "sha1": "68c7de65caf66452e1e943e32af9b7a648a089c0",
+     "bytes": 320000
+    },
+    {
+     "sha1": "58dcae40470de1c6285ec42b0c85e7dce88a0df1",
+     "bytes": 320000
+    },
+    {
+     "sha1": "1dc9207bbd61f199df069ed3df7e7e702b28b560",
+     "bytes": 320000
+    },
+    {
+     "sha1": "781433454880cb6f732a8128119179331771e045",
+     "bytes": 314117
+    }
+   ]
   },
   "geo/esri_afg8.json": {
    "sha1": "30e53f6dd3f9fa77379caac88f8665159275cd43",
    "bytes": 186,
-   "category": "satellite mosaic",
-   "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
-  },
-  "geo/esri_afg8_grade.jpg": {
-   "sha1": "1edff3a3e2c2983406f4d413ec1f7bded93d78d6",
-   "bytes": 8196820,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
    "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
@@ -201,18 +386,69 @@
    "bytes": 4457870,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md",
+   "parts": [
+    {
+     "sha1": "dd6dd1937dd432f44e0f211e34a9600d62da0b7f",
+     "bytes": 320000
+    },
+    {
+     "sha1": "d849fa657e6d052e83a9585e4b96bb9385b489f7",
+     "bytes": 320000
+    },
+    {
+     "sha1": "1ad057fe9f6218937d154f8098cc65d00e8d7f9e",
+     "bytes": 320000
+    },
+    {
+     "sha1": "316a6d1d07f4d2e7a1e53e02f88e295a0d05410f",
+     "bytes": 320000
+    },
+    {
+     "sha1": "528b92abd91bdf044c6bf65f9d572d4bea2b2ccc",
+     "bytes": 320000
+    },
+    {
+     "sha1": "4cf3e41ec89e5038d49a6bf97e0d2b8adb677748",
+     "bytes": 320000
+    },
+    {
+     "sha1": "ce241e35100131c3e3ff615c87bc79730d5abf7d",
+     "bytes": 320000
+    },
+    {
+     "sha1": "9416cea4a16cdadca0e08cf94d3b9cb86e5e5524",
+     "bytes": 320000
+    },
+    {
+     "sha1": "8fb1c1506f5df721ef01c9fb0955fb6de70ca064",
+     "bytes": 320000
+    },
+    {
+     "sha1": "ad70404c810c72d15875fb0c4a70ec28f187e1d4",
+     "bytes": 320000
+    },
+    {
+     "sha1": "41fc244be9cf88b3c29aa8645be7031364d7f013",
+     "bytes": 320000
+    },
+    {
+     "sha1": "0535ba59d74799451b46d29e8488e3ad0515fa15",
+     "bytes": 320000
+    },
+    {
+     "sha1": "9a85cf2235bec8343f0c558669fecb14d006d36e",
+     "bytes": 320000
+    },
+    {
+     "sha1": "b6f746ee09a18d06dd2ef42bef01da980a280dee",
+     "bytes": 297870
+    }
+   ]
   },
   "geo/esri_arab7.json": {
    "sha1": "06a15f8c8a7da7a65437dd4372515c4f3474fc13",
    "bytes": 183,
-   "category": "satellite mosaic",
-   "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
-  },
-  "geo/esri_arab7_grade.jpg": {
-   "sha1": "c7fc36cca93f77f8245b1c821ab452403aadb126",
-   "bytes": 4931356,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
    "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
@@ -222,18 +458,21 @@
    "bytes": 510671,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md",
+   "parts": [
+    {
+     "sha1": "abb248fb29cf7b2f2b1ad22f641a0fd313e99f35",
+     "bytes": 320000
+    },
+    {
+     "sha1": "85a66aa1b61928e5d80f6b2377fcc7117d035d06",
+     "bytes": 190671
+    }
+   ]
   },
   "geo/esri_asia4.json": {
    "sha1": "3d501ba03a5a28180d17ea394a9c625c2d28f4a5",
    "bytes": 183,
-   "category": "satellite mosaic",
-   "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
-  },
-  "geo/esri_asia4_grade.jpg": {
-   "sha1": "c81dac2cc542c512ae6c6aab216fcec6f1855df8",
-   "bytes": 563029,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
    "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
@@ -243,18 +482,29 @@
    "bytes": 1187135,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md",
+   "parts": [
+    {
+     "sha1": "842ed2f638fbf6ead9d7593adce102bede8759cb",
+     "bytes": 320000
+    },
+    {
+     "sha1": "7ad616f4be6deaf877e638512530e436e8623914",
+     "bytes": 320000
+    },
+    {
+     "sha1": "9d4136fc432ca44cb33b1513b8ef7521f20d950d",
+     "bytes": 320000
+    },
+    {
+     "sha1": "ba276eb65d0ea1d76d142e8d85bf13f4da1bced6",
+     "bytes": 227135
+    }
+   ]
   },
   "geo/esri_asia5.json": {
    "sha1": "ce2a700319caedd6568b781d2d92e0a3f5799909",
    "bytes": 183,
-   "category": "satellite mosaic",
-   "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
-  },
-  "geo/esri_asia5_grade.jpg": {
-   "sha1": "8153daee84c6df6df35592d9eaa34f85e56c36c1",
-   "bytes": 1439084,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
    "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
@@ -264,18 +514,49 @@
    "bytes": 2767516,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md",
+   "parts": [
+    {
+     "sha1": "c6d2174cd03894f8cf32d3c634aadbbdd39e9931",
+     "bytes": 320000
+    },
+    {
+     "sha1": "e04e211c162fec5f38f21d98daf0d679800e900a",
+     "bytes": 320000
+    },
+    {
+     "sha1": "50c6587f5c398d0a13316b2bb3b12ad35a32dae5",
+     "bytes": 320000
+    },
+    {
+     "sha1": "0d6d8fd8f89d3ff5f7c08803d0eca293eb6904f5",
+     "bytes": 320000
+    },
+    {
+     "sha1": "36483af159de55ebf685f74a5d3deb3a8ea86818",
+     "bytes": 320000
+    },
+    {
+     "sha1": "3065fa98f80b7ff1f1045bd3ad107ecbf0d3f4ec",
+     "bytes": 320000
+    },
+    {
+     "sha1": "a52931ec6d4fa86f02bb62dbc0fc1b743f4a5e12",
+     "bytes": 320000
+    },
+    {
+     "sha1": "64f97f425054587c0426120361c9c80dd6243a36",
+     "bytes": 320000
+    },
+    {
+     "sha1": "b912e24d455fc3a7c8d4cf46a56e7e584b6658ef",
+     "bytes": 207516
+    }
+   ]
   },
   "geo/esri_asia6.json": {
    "sha1": "9beddc7c95cd0705963261e4c7a2978211d75b88",
    "bytes": 184,
-   "category": "satellite mosaic",
-   "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
-  },
-  "geo/esri_asia6_grade.jpg": {
-   "sha1": "bde46bdf9a0f362ff064895a1a96225b9ef061e8",
-   "bytes": 3071852,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
    "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
@@ -285,18 +566,21 @@
    "bytes": 352535,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md",
+   "parts": [
+    {
+     "sha1": "87863a3b04dd30d43b9fe0a067298d712d143e71",
+     "bytes": 320000
+    },
+    {
+     "sha1": "23c4f849357f9b8635184e1d5ef453404dcc7ef6",
+     "bytes": 32535
+    }
+   ]
   },
   "geo/esri_band10.json": {
    "sha1": "dc13715d4c05938b33f428bf99bcf04d03e07cf1",
    "bytes": 191,
-   "category": "satellite mosaic",
-   "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
-  },
-  "geo/esri_band10_grade.jpg": {
-   "sha1": "c9d41ba482ab382ea23974071ad8011d7f032fd3",
-   "bytes": 392604,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
    "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
@@ -306,18 +590,25 @@
    "bytes": 740816,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md",
+   "parts": [
+    {
+     "sha1": "ca66d59370594b5dacc0f81cd9169341e8c6cfc7",
+     "bytes": 320000
+    },
+    {
+     "sha1": "66bdf1f06b1b2e3a1648c4fff89ac1fd1551540b",
+     "bytes": 320000
+    },
+    {
+     "sha1": "f17ba5117eba52d0ca980901cc9fd4af5e2ff5ba",
+     "bytes": 100816
+    }
+   ]
   },
   "geo/esri_dc8.json": {
    "sha1": "dc221c1427131bd313a8ce9443efc992fb1d2258",
    "bytes": 185,
-   "category": "satellite mosaic",
-   "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
-  },
-  "geo/esri_dc8_grade.jpg": {
-   "sha1": "295c679dc762bde3d5336860f25ffaa7c2f2f261",
-   "bytes": 807805,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
    "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
@@ -327,7 +618,29 @@
    "bytes": 1327762,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md",
+   "parts": [
+    {
+     "sha1": "29bc984ad1450cecdeb0bdb2b2b57d4e9fbe57cd",
+     "bytes": 320000
+    },
+    {
+     "sha1": "a6903994310b1c73b0f4d8343cb1101da3c429d7",
+     "bytes": 320000
+    },
+    {
+     "sha1": "9154a9266a27b2cb40e87f7802167c06c11af6fe",
+     "bytes": 320000
+    },
+    {
+     "sha1": "0abca6e021e11cbbfa6041a04cc1140571fba9fd",
+     "bytes": 320000
+    },
+    {
+     "sha1": "9cc57a3bdfe3b5c75736817d3f8a62a96d9fc487",
+     "bytes": 47762
+    }
+   ]
   },
   "geo/esri_delhi10.json": {
    "sha1": "7d7fdcac7482c04c47b9597874bb893ea9fa2f35",
@@ -341,18 +654,81 @@
    "bytes": 5198879,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md",
+   "parts": [
+    {
+     "sha1": "a0b0eeb6980d29ef4102855fb6f7cfc0e57d7fb9",
+     "bytes": 320000
+    },
+    {
+     "sha1": "ccf3853163b0c56058f86d5257029336df973056",
+     "bytes": 320000
+    },
+    {
+     "sha1": "29dbe78ef3d021b62d993abc8d64242e1cce075c",
+     "bytes": 320000
+    },
+    {
+     "sha1": "2cfd722ccdb94913a6829c2d6dffb9a159e07205",
+     "bytes": 320000
+    },
+    {
+     "sha1": "401014c5a5fc467162bc08e75de812d1b65ab052",
+     "bytes": 320000
+    },
+    {
+     "sha1": "326125be8f9e4c3dae63f7f72eaa43013d75730e",
+     "bytes": 320000
+    },
+    {
+     "sha1": "3cc1fbf181c8a24525889fd36612142748ce8f7a",
+     "bytes": 320000
+    },
+    {
+     "sha1": "be585b425bd803e7a0c9930e334b7b921918171e",
+     "bytes": 320000
+    },
+    {
+     "sha1": "cedf4d1ff3f85e3198ab29afe140578c1e3cfed3",
+     "bytes": 320000
+    },
+    {
+     "sha1": "631fa8c5f810f2a1f9b67ac78847f0bb33e94b6a",
+     "bytes": 320000
+    },
+    {
+     "sha1": "c2ce577814f81d3cd2287fe1584e68b1813315fc",
+     "bytes": 320000
+    },
+    {
+     "sha1": "7719216ca1ed29e3af3a9650339d4b72eb6b2c70",
+     "bytes": 320000
+    },
+    {
+     "sha1": "3641af24dd3571e38ef05aa39486bc8644642250",
+     "bytes": 320000
+    },
+    {
+     "sha1": "e7e1996eb2d59fe7df8b014f0fc14cd8ded26835",
+     "bytes": 320000
+    },
+    {
+     "sha1": "d1faa636729b7a3a6674aeba224d283ba59f51e6",
+     "bytes": 320000
+    },
+    {
+     "sha1": "a1b5766a190c73ba912bfc5f2f57c0cb5cbd1adf",
+     "bytes": 320000
+    },
+    {
+     "sha1": "9b3a3b652bf2a3d216e4f701c95efee43a21c0d2",
+     "bytes": 78879
+    }
+   ]
   },
   "geo/esri_eurasia6.json": {
    "sha1": "16b5fdbb77324ec5c286cc94a545dba8c930a6d3",
    "bytes": 187,
-   "category": "satellite mosaic",
-   "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
-  },
-  "geo/esri_eurasia6_grade.jpg": {
-   "sha1": "3876ec53095afb8af0738cfdc8bbb3424d3e2625",
-   "bytes": 5768331,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
    "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
@@ -362,18 +738,21 @@
    "bytes": 349568,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md",
+   "parts": [
+    {
+     "sha1": "fdc7252a6e51d5a69e73cb0dab1d3b7bcdda0cbb",
+     "bytes": 320000
+    },
+    {
+     "sha1": "9bb8596a8c5d758bb2b4dc205d68f7ae1f188ab9",
+     "bytes": 29568
+    }
+   ]
   },
   "geo/esri_ghazni10.json": {
    "sha1": "f3eac47c13172aedf3a73439c23d5dafcc2a4b3c",
    "bytes": 192,
-   "category": "satellite mosaic",
-   "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
-  },
-  "geo/esri_ghazni10_grade.jpg": {
-   "sha1": "6a9e2f7ed0b85d71e3964ad962c8e0a1e9378d98",
-   "bytes": 389289,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
    "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
@@ -383,7 +762,21 @@
    "bytes": 786895,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md",
+   "parts": [
+    {
+     "sha1": "fbb2a9c3e662c73f558d2417609c4505876223a9",
+     "bytes": 320000
+    },
+    {
+     "sha1": "e6061d1680c5e0e012a546cad3f57d2d93e22abc",
+     "bytes": 320000
+    },
+    {
+     "sha1": "4baaaeca9f35319bd7a6e8170f7d7542c5d69dd6",
+     "bytes": 146895
+    }
+   ]
   },
   "geo/esri_gulf8.json": {
    "sha1": "e0aa60acb0731e89f25fa3bca504f10830156d72",
@@ -397,18 +790,61 @@
    "bytes": 3540844,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md",
+   "parts": [
+    {
+     "sha1": "9ba874bf9717d844af591476fd01487e0979aac7",
+     "bytes": 320000
+    },
+    {
+     "sha1": "8347916d083c4dcd649967d6ea5bb9b7b0aa1d0f",
+     "bytes": 320000
+    },
+    {
+     "sha1": "c697ad7de781487ccae5e74e629be5f0c3e48bc2",
+     "bytes": 320000
+    },
+    {
+     "sha1": "7752ea556d9a8bb6e2a5537f90ad6c8541bda510",
+     "bytes": 320000
+    },
+    {
+     "sha1": "fe6aa8e5c2595d57aeccae47286d64c04a2ef84b",
+     "bytes": 320000
+    },
+    {
+     "sha1": "bba6b75a7258880220ed0e151117f828f76da513",
+     "bytes": 320000
+    },
+    {
+     "sha1": "68a1230cd44d41a245926b74a74631acf7f76125",
+     "bytes": 320000
+    },
+    {
+     "sha1": "4c057f1b835ce02eed29f791aaf429f53e3b76f3",
+     "bytes": 320000
+    },
+    {
+     "sha1": "953212ee47894c194df13e2d287bb6440e084891",
+     "bytes": 320000
+    },
+    {
+     "sha1": "90c56fe01a99605e6bc785b81a06578c4a59e9b8",
+     "bytes": 320000
+    },
+    {
+     "sha1": "3144372983e3b718a0651b92b66fe705f52d1a9c",
+     "bytes": 320000
+    },
+    {
+     "sha1": "1b677a5ace2810d41be35f649ce2a4877fed5708",
+     "bytes": 20844
+    }
+   ]
   },
   "geo/esri_hormuz8.json": {
    "sha1": "a6bfa53749d0cb1287741b827fc50a5cc736c129",
    "bytes": 189,
-   "category": "satellite mosaic",
-   "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
-  },
-  "geo/esri_hormuz8_grade.jpg": {
-   "sha1": "4726e878afbcacbf0e69159b1da6c1e30f52b201",
-   "bytes": 3905529,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
    "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
@@ -418,18 +854,73 @@
    "bytes": 4687559,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md",
+   "parts": [
+    {
+     "sha1": "a76c35d65dd320fed61b8753e122298a5659f086",
+     "bytes": 320000
+    },
+    {
+     "sha1": "2939cded41fa44697c470030f6056c3c62114dcb",
+     "bytes": 320000
+    },
+    {
+     "sha1": "836b8a7de9c75b84054e2cd4e59ba339ecb69f69",
+     "bytes": 320000
+    },
+    {
+     "sha1": "a188c23531b6d64b632f27e805d999607c1e960b",
+     "bytes": 320000
+    },
+    {
+     "sha1": "afeb92d1df66b59856d3c7a30c614054c122ad06",
+     "bytes": 320000
+    },
+    {
+     "sha1": "276ddd2e70912a899d0cad9698cd5ea1bf1921c7",
+     "bytes": 320000
+    },
+    {
+     "sha1": "27b22002e4fa5aa2c8c429d1d797497ff5da4261",
+     "bytes": 320000
+    },
+    {
+     "sha1": "6ffb00043ca62aa9f7eec30d49889af83c59a308",
+     "bytes": 320000
+    },
+    {
+     "sha1": "c9a0f1c9993fb7f6be1044d762d03c45dca5b414",
+     "bytes": 320000
+    },
+    {
+     "sha1": "f9004d1bba1dbfbbe25a1c7430678467c66572d7",
+     "bytes": 320000
+    },
+    {
+     "sha1": "6ff3f6b5c15efb42adbdb5689e78890affb82b65",
+     "bytes": 320000
+    },
+    {
+     "sha1": "dc82438aadd0c24a563f0250183013a2bec8daa5",
+     "bytes": 320000
+    },
+    {
+     "sha1": "c79c5e2b90ea2544e9a9bfca4575efa4283e5cac",
+     "bytes": 320000
+    },
+    {
+     "sha1": "110d0672c2fda98f44b0833704776332c95a2d7e",
+     "bytes": 320000
+    },
+    {
+     "sha1": "0ee39a3ebe3288f887cc74c69251475c53470ec2",
+     "bytes": 207559
+    }
+   ]
   },
   "geo/esri_hormuz9.json": {
    "sha1": "8eff8895a81367e126a9858fa37df655ab764784",
    "bytes": 190,
-   "category": "satellite mosaic",
-   "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
-  },
-  "geo/esri_hormuz9_grade.jpg": {
-   "sha1": "0974ed30cb2d641d67507e4ab4b03b876e592c2e",
-   "bytes": 5190366,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
    "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
@@ -439,18 +930,41 @@
    "bytes": 1932855,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md",
+   "parts": [
+    {
+     "sha1": "60969e90c6e08c949d8212bb303df0edeb1a76a9",
+     "bytes": 320000
+    },
+    {
+     "sha1": "4069be1831d822beb48ce8bf0d91b5b0d1b08e1e",
+     "bytes": 320000
+    },
+    {
+     "sha1": "eaeef8a6cb0740beb922a848a2f30180738329c3",
+     "bytes": 320000
+    },
+    {
+     "sha1": "cf9dcbdf5790a8b74576723a1c840bb70bddac3f",
+     "bytes": 320000
+    },
+    {
+     "sha1": "996eff21bc78a2453bc19e0c2c669ace2d420256",
+     "bytes": 320000
+    },
+    {
+     "sha1": "cf4f61aad6471473c02901c30cce79e46af9a315",
+     "bytes": 320000
+    },
+    {
+     "sha1": "26d1bcaac44f8478dcbc2cda1c48c0f94f1f2869",
+     "bytes": 12855
+    }
+   ]
   },
   "geo/esri_ind5.json": {
    "sha1": "a15a818ab7caa08c1fec1a91c753fc12694d379c",
    "bytes": 184,
-   "category": "satellite mosaic",
-   "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
-  },
-  "geo/esri_ind5_grade.jpg": {
-   "sha1": "ce87a69f6adc8d3532037421e5e391e9fd350ed2",
-   "bytes": 2149227,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
    "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
@@ -460,18 +974,33 @@
    "bytes": 1567753,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md",
+   "parts": [
+    {
+     "sha1": "942333489f79fa4807a4f493c8aece3c53c11ad2",
+     "bytes": 320000
+    },
+    {
+     "sha1": "9faa872e69d739d5bdfb6f6574e46a3521a07cc8",
+     "bytes": 320000
+    },
+    {
+     "sha1": "a3fb7bee0305038e0782a87c7c9209303824e605",
+     "bytes": 320000
+    },
+    {
+     "sha1": "a5c27d9b6f6d93dc21c0d82a0e83547d1bb85342",
+     "bytes": 320000
+    },
+    {
+     "sha1": "b45f1641d4992ae54109cdbf7bcbef78793d6efc",
+     "bytes": 287753
+    }
+   ]
   },
   "geo/esri_ind6.json": {
    "sha1": "63d24804c38bcf6af28760ae6857035f617d0801",
    "bytes": 184,
-   "category": "satellite mosaic",
-   "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
-  },
-  "geo/esri_ind6_grade.jpg": {
-   "sha1": "cd42da4a0e85daa55138ac525979488109560e01",
-   "bytes": 1741058,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
    "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
@@ -481,18 +1010,69 @@
    "bytes": 4461677,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md",
+   "parts": [
+    {
+     "sha1": "4a834d8bebdffd60b12bc4eaba78a8923ddde113",
+     "bytes": 320000
+    },
+    {
+     "sha1": "2af41349b8262c54da7a83e7d1a259bd3e15b1e5",
+     "bytes": 320000
+    },
+    {
+     "sha1": "96ae1cfd09bece7df581379cb3ffe3c636daedac",
+     "bytes": 320000
+    },
+    {
+     "sha1": "2cfd90412e1b39825b1857be19792dc512c26d31",
+     "bytes": 320000
+    },
+    {
+     "sha1": "b52ace697b1b2aee93f9b47c17c3de3cbdaf37e1",
+     "bytes": 320000
+    },
+    {
+     "sha1": "6bc9fd03671aab481bd9fb91a085c42d1f774105",
+     "bytes": 320000
+    },
+    {
+     "sha1": "b9fa571bdb54f0f6b4cce6fcb975fa2d39b240b6",
+     "bytes": 320000
+    },
+    {
+     "sha1": "8c1de77826db48828cb7383145c8ecf897364ee2",
+     "bytes": 320000
+    },
+    {
+     "sha1": "f8fb5b37202340f0ead4e80c17d66358adaa6f49",
+     "bytes": 320000
+    },
+    {
+     "sha1": "9775642e2468652b620978e1b81d5829d53c5e1b",
+     "bytes": 320000
+    },
+    {
+     "sha1": "bb520e8cf52fb1d5b8844fe601b1ecf713189612",
+     "bytes": 320000
+    },
+    {
+     "sha1": "c33ff9f87ad8ebbfc7d2d6c3a7327b1afd922d9e",
+     "bytes": 320000
+    },
+    {
+     "sha1": "2151983c0b1327be1ef5e775bcfa5e73796b53bd",
+     "bytes": 320000
+    },
+    {
+     "sha1": "80c9e6cc2e413146d664a5ac26cfe8472f1dc8ef",
+     "bytes": 301677
+    }
+   ]
   },
   "geo/esri_ind7.json": {
    "sha1": "aaf3cc24193f16c0e01d0776e76a67c075ea17f3",
    "bytes": 183,
-   "category": "satellite mosaic",
-   "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
-  },
-  "geo/esri_ind7_grade.jpg": {
-   "sha1": "3471c931fecc34b1cf1293dcd8825e3b39489609",
-   "bytes": 4957489,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
    "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
@@ -502,18 +1082,149 @@
    "bytes": 10816850,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md",
+   "parts": [
+    {
+     "sha1": "383dc2e188efe82a466f64342efc83e38dccf31d",
+     "bytes": 320000
+    },
+    {
+     "sha1": "5c5489c402dc596d86236bc485ea31e5774d502e",
+     "bytes": 320000
+    },
+    {
+     "sha1": "eaff4df2baae302fcb8c89128d9a0353ccc79fe6",
+     "bytes": 320000
+    },
+    {
+     "sha1": "2fd8351e188262422738a47bed53c06fcd39023a",
+     "bytes": 320000
+    },
+    {
+     "sha1": "eba6aada1bcdff2d9804f3d021ecaa290575715c",
+     "bytes": 320000
+    },
+    {
+     "sha1": "ee8510155a81a1d4a817f9b41365ebaef93c80b0",
+     "bytes": 320000
+    },
+    {
+     "sha1": "fac3c0ae282d5d16759be825e9fd52f6172df27a",
+     "bytes": 320000
+    },
+    {
+     "sha1": "fa68f889e9330098df427e1d1436fd377e2e6f41",
+     "bytes": 320000
+    },
+    {
+     "sha1": "e956e6f69209f56060821491219c79cc4d8dc18f",
+     "bytes": 320000
+    },
+    {
+     "sha1": "e66f50b270d561f3c368a08e1e6163f68722d250",
+     "bytes": 320000
+    },
+    {
+     "sha1": "4881ce7a78f47d0650a31eeff1e29087e9bd005c",
+     "bytes": 320000
+    },
+    {
+     "sha1": "1952d08f0718ed9d848f773f8e6cf04a2038d8e8",
+     "bytes": 320000
+    },
+    {
+     "sha1": "62efff71259efb56c1ea5fb2403b730fdc565e16",
+     "bytes": 320000
+    },
+    {
+     "sha1": "0d7cb78be9d9084a23bc9866fa69aa395d0e2fda",
+     "bytes": 320000
+    },
+    {
+     "sha1": "35c19487ceeaeb555d32508be0b34cf0a0708a3a",
+     "bytes": 320000
+    },
+    {
+     "sha1": "54cafa9f748041157351f0f04fb4b8c29f7f4ede",
+     "bytes": 320000
+    },
+    {
+     "sha1": "8e04be0d3b2e1ff297973ce5073c0d7eb5967a93",
+     "bytes": 320000
+    },
+    {
+     "sha1": "c806dd9bdc6011309621a203a0605bbf31d47c90",
+     "bytes": 320000
+    },
+    {
+     "sha1": "b7581ec029338ac34f7fd7b36fc3a443c347d16b",
+     "bytes": 320000
+    },
+    {
+     "sha1": "0563339af3cfafcaf6e82b36b8e90106f7f19e8d",
+     "bytes": 320000
+    },
+    {
+     "sha1": "310218df1809e0b3548cf01318b5eafd5589d27b",
+     "bytes": 320000
+    },
+    {
+     "sha1": "d62642d3ff66767bdec7ce4f353354b87ef49eae",
+     "bytes": 320000
+    },
+    {
+     "sha1": "ddbc4512fe58de28ce6c78d78afe76f6987edca5",
+     "bytes": 320000
+    },
+    {
+     "sha1": "62307ed46482d3be271a4d36f7144d5fbd818823",
+     "bytes": 320000
+    },
+    {
+     "sha1": "bba211a92b2b397c86d2345e79868da6ea257cc5",
+     "bytes": 320000
+    },
+    {
+     "sha1": "e3b6a3e478623d2ee73da07d7b6a737c31b391f9",
+     "bytes": 320000
+    },
+    {
+     "sha1": "20119ee3e4693aa73e55709dcbf7e51ea12237bb",
+     "bytes": 320000
+    },
+    {
+     "sha1": "eeeccf195641245daf91f1570675dc028e010373",
+     "bytes": 320000
+    },
+    {
+     "sha1": "d994ca2fc3fdee1541c2773213fc4962eb5050a7",
+     "bytes": 320000
+    },
+    {
+     "sha1": "dae8a072759a5830cf1cc834570805ee25e109cb",
+     "bytes": 320000
+    },
+    {
+     "sha1": "16e190fd73eda9c4f1f8299611f00c8f37c0ed0b",
+     "bytes": 320000
+    },
+    {
+     "sha1": "62fb2ef3dc914c9c7cc91f9ffb055adc0f42c650",
+     "bytes": 320000
+    },
+    {
+     "sha1": "e1b22895e5ef9065fb7d8974a78e3b152eb4394f",
+     "bytes": 320000
+    },
+    {
+     "sha1": "c2d2df65de286bfc110a0993dc43be118149d927",
+     "bytes": 256850
+    }
+   ]
   },
   "geo/esri_ind8.json": {
    "sha1": "decb774dde1735310e2ef4a702d9e489c897a8e3",
    "bytes": 185,
-   "category": "satellite mosaic",
-   "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
-  },
-  "geo/esri_ind8_grade.jpg": {
-   "sha1": "311923ff3b0b69971c8c304a8fdd71294503bd73",
-   "bytes": 12045323,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
    "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
@@ -523,18 +1234,41 @@
    "bytes": 2110576,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md",
+   "parts": [
+    {
+     "sha1": "81f83f0eb7a4fb6312c7b03ca4e8ee8e230b6ae7",
+     "bytes": 320000
+    },
+    {
+     "sha1": "d1db9f515747eb17ebfb2ade9cdf940ee4842f6c",
+     "bytes": 320000
+    },
+    {
+     "sha1": "1f6611c7474c6bb4c15e2934742dc94aad36a365",
+     "bytes": 320000
+    },
+    {
+     "sha1": "29e19cdcd670b28e535ee58f6a6ff103a72686b4",
+     "bytes": 320000
+    },
+    {
+     "sha1": "996ccd600c212e45521c75e6a42705d4677b6453",
+     "bytes": 320000
+    },
+    {
+     "sha1": "ca4bdf74b448da76f53760e032d6fe0e3ec6a34a",
+     "bytes": 320000
+    },
+    {
+     "sha1": "d6854cd707d603ecd0d793015f6ce4475cf7769b",
+     "bytes": 190576
+    }
+   ]
   },
   "geo/esri_ioc6.json": {
    "sha1": "659d44de8fd82b0ddffabe6b702571db3b675a27",
    "bytes": 185,
-   "category": "satellite mosaic",
-   "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
-  },
-  "geo/esri_ioc6_grade.jpg": {
-   "sha1": "87451ae13199bea9503d4ff4fef53f5f0ed3bca5",
-   "bytes": 2341589,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
    "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
@@ -544,18 +1278,49 @@
    "bytes": 2768535,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md",
+   "parts": [
+    {
+     "sha1": "af43870ee4ebf2bb3531f726039a14ec9e16bb51",
+     "bytes": 320000
+    },
+    {
+     "sha1": "9755e3b7c34d9c96a8bfd5054d690f702818f71e",
+     "bytes": 320000
+    },
+    {
+     "sha1": "024e0a210d64c4bc06cd7335deb7ec49cdfa26ae",
+     "bytes": 320000
+    },
+    {
+     "sha1": "a406953f58c124787121710a6e934fa72165d301",
+     "bytes": 320000
+    },
+    {
+     "sha1": "e27bbd0240d0463b464ad9dffc0aed950fcfcbb6",
+     "bytes": 320000
+    },
+    {
+     "sha1": "bb06978a4e908f8f034bbb5ab5ac8de7b2297c48",
+     "bytes": 320000
+    },
+    {
+     "sha1": "37f1255a0d87adaddae418e8857bd35c2debb7c9",
+     "bytes": 320000
+    },
+    {
+     "sha1": "e89d01f967fa78e9e52ef2716e2e2cbb8f19ba4d",
+     "bytes": 320000
+    },
+    {
+     "sha1": "00518f19b3d64f0ebb179e2854e968895b45f271",
+     "bytes": 208535
+    }
+   ]
   },
   "geo/esri_iran7.json": {
    "sha1": "2c2e6ccbcd101f518574da03af0d86364582a841",
    "bytes": 184,
-   "category": "satellite mosaic",
-   "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
-  },
-  "geo/esri_iran7_grade.jpg": {
-   "sha1": "3f7d7086cc2d4ea75b9e5ba9aa8172c17ad1c442",
-   "bytes": 3050453,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
    "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
@@ -574,13 +1339,6 @@
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
    "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
   },
-  "geo/esri_jalalabad10_grade.jpg": {
-   "sha1": "9d78fa8089d9c6181640835f52123a8a55a57aa0",
-   "bytes": 258416,
-   "category": "satellite mosaic",
-   "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
-  },
   "geo/esri_kabul10.jpg": {
    "sha1": "85834c24262a5bf96b650a2b1ed6cca6adf178a3",
    "bytes": 251706,
@@ -591,13 +1349,6 @@
   "geo/esri_kabul10.json": {
    "sha1": "6f994270181c6c569e158b92ca8a5f0ab3e48b20",
    "bytes": 192,
-   "category": "satellite mosaic",
-   "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
-  },
-  "geo/esri_kabul10_grade.jpg": {
-   "sha1": "a37dfb5a431543fde3c202c4462dab14ed917758",
-   "bytes": 284240,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
    "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
@@ -616,30 +1367,82 @@
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
    "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
   },
-  "geo/esri_kabul9_grade.jpg": {
-   "sha1": "d14f05914f27887624f943ac382a1745975f2965",
-   "bytes": 142122,
-   "category": "satellite mosaic",
-   "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
-  },
   "geo/esri_kush10.jpg": {
    "sha1": "86e7603310885ef992018a30980f040cb508ee68",
    "bytes": 4861009,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md",
+   "parts": [
+    {
+     "sha1": "41cf391186712f781b3c08aa43cdbe0287c9086a",
+     "bytes": 320000
+    },
+    {
+     "sha1": "efe4e2ba581ee28e3b8a7ad4fa160a9f33115ec4",
+     "bytes": 320000
+    },
+    {
+     "sha1": "f4cdbd290c31cf1d90621e5fe1aff133ed8f8f1e",
+     "bytes": 320000
+    },
+    {
+     "sha1": "c6f40e3b231a87d6663df01940ffabfb6b3af856",
+     "bytes": 320000
+    },
+    {
+     "sha1": "0c9bc64f46826457f17c5e1dc9e08265821b2eb3",
+     "bytes": 320000
+    },
+    {
+     "sha1": "51b22e1bc7d2dee9ba3dea837a7bd80f7d815510",
+     "bytes": 320000
+    },
+    {
+     "sha1": "46bca6d13973d1336397dbdd10cf9ed537aff76d",
+     "bytes": 320000
+    },
+    {
+     "sha1": "49a78d5d43fba7acfbd34cf944dc18aaee4564a9",
+     "bytes": 320000
+    },
+    {
+     "sha1": "c2c66f0e3c42115cf4736b0316f7b572c601e4ad",
+     "bytes": 320000
+    },
+    {
+     "sha1": "663572b53134c7859c6e8bd089255aa45d19e296",
+     "bytes": 320000
+    },
+    {
+     "sha1": "736377dc8fb1f84cb5eb0ace197d547adda3a6be",
+     "bytes": 320000
+    },
+    {
+     "sha1": "f9e1e06fceb8b73f943978bbd49f62100e7f4ea2",
+     "bytes": 320000
+    },
+    {
+     "sha1": "197177652155553fccce4ae4f4fb3f9dcd5a0642",
+     "bytes": 320000
+    },
+    {
+     "sha1": "21449a81dda6c1d7b57bde5249d968a0506e4399",
+     "bytes": 320000
+    },
+    {
+     "sha1": "828981ff7a4c26df2d30bd52b6ae061b69b89a47",
+     "bytes": 320000
+    },
+    {
+     "sha1": "acf8165fe2c69c6800c4d6810fbb5587073219b7",
+     "bytes": 61009
+    }
+   ]
   },
   "geo/esri_kush10.json": {
    "sha1": "59c6af242c03510feb0a88e68d95251594402729",
    "bytes": 190,
-   "category": "satellite mosaic",
-   "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
-  },
-  "geo/esri_kush10_grade.jpg": {
-   "sha1": "a5abba7a7b7d33178dc6998a80653bbec3e14cd2",
-   "bytes": 5437752,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
    "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
@@ -649,7 +1452,65 @@
    "bytes": 4460018,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md",
+   "parts": [
+    {
+     "sha1": "2fac183e6f77e85255b217576132ddbf2dc7dd34",
+     "bytes": 320000
+    },
+    {
+     "sha1": "5c435943edf9564d2b2bba6013170093c091c8cc",
+     "bytes": 320000
+    },
+    {
+     "sha1": "f7c4c2d6d42397cbb681e687c016fb2e7396e01d",
+     "bytes": 320000
+    },
+    {
+     "sha1": "db55cdf842c3a053535782dedbebac320ce7c944",
+     "bytes": 320000
+    },
+    {
+     "sha1": "599293c3b37bddd8022adb5794ed538d1b9dec66",
+     "bytes": 320000
+    },
+    {
+     "sha1": "e6e2ded6694b80cc59f7cbd99127c650b4862ccc",
+     "bytes": 320000
+    },
+    {
+     "sha1": "e73fb56e28a8790df55e2f24711f1ec3f6c61c77",
+     "bytes": 320000
+    },
+    {
+     "sha1": "face5ffe483144a48f3229530ce30d363ac04fb8",
+     "bytes": 320000
+    },
+    {
+     "sha1": "a08f29a135de6ec856576458b1a1c026de64f371",
+     "bytes": 320000
+    },
+    {
+     "sha1": "5f0bc646770f8b2e0ee1aa1b15a3f60ecd670a7c",
+     "bytes": 320000
+    },
+    {
+     "sha1": "f9831bb64df3a58dcda403f9a360a0675717d073",
+     "bytes": 320000
+    },
+    {
+     "sha1": "3b16c273066e59da2cd7fc6826503ffedcee807a",
+     "bytes": 320000
+    },
+    {
+     "sha1": "94856ccc466ec82a5f6716c18f703d6f2fa17250",
+     "bytes": 320000
+    },
+    {
+     "sha1": "6bcc966e233d23b6a961ca4b6729ed9752dfe1a3",
+     "bytes": 300018
+    }
+   ]
   },
   "geo/esri_ladakh10.json": {
    "sha1": "41f9260c5a06896c6c58d1ec0cbabc0fe0b51635",
@@ -663,18 +1524,57 @@
    "bytes": 3322473,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md",
+   "parts": [
+    {
+     "sha1": "68d31ef02b5c6f7c0bccef523c97d1f165c5c390",
+     "bytes": 320000
+    },
+    {
+     "sha1": "b533a64f97e9d3ea8f659b89aceddfd5ffcadfdb",
+     "bytes": 320000
+    },
+    {
+     "sha1": "180ac30a27d4043d29a89c64faeaca499b38800f",
+     "bytes": 320000
+    },
+    {
+     "sha1": "791c29072abe24bc4bce7b76b84fb7a1fa7440e2",
+     "bytes": 320000
+    },
+    {
+     "sha1": "9786853d8e01b04956c2164efb94006a9ffc82f7",
+     "bytes": 320000
+    },
+    {
+     "sha1": "398fb57a0716a918e1e8a678211b8401650498f9",
+     "bytes": 320000
+    },
+    {
+     "sha1": "13a2a4b868493393c994f0a9a73b0872b2a5d44b",
+     "bytes": 320000
+    },
+    {
+     "sha1": "6d061dac57c9c4223c9ef5b351257d10fdc4d768",
+     "bytes": 320000
+    },
+    {
+     "sha1": "6b8757a60accba0961a6a0076d6eda26afff2bde",
+     "bytes": 320000
+    },
+    {
+     "sha1": "74c5778f796af9afe5e872d07530e2570a935366",
+     "bytes": 320000
+    },
+    {
+     "sha1": "4f2c4da64696ec50922c5b34382baebcc2154c71",
+     "bytes": 122473
+    }
+   ]
   },
   "geo/esri_me6.json": {
    "sha1": "07a4278950ae2f3862b6f32d40f886d62bbdead8",
    "bytes": 182,
-   "category": "satellite mosaic",
-   "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
-  },
-  "geo/esri_me6_grade.jpg": {
-   "sha1": "ecb39922e61984c07bd8e86d2f6cc64a4548a79c",
-   "bytes": 3674139,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
    "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
@@ -684,18 +1584,25 @@
    "bytes": 648418,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md",
+   "parts": [
+    {
+     "sha1": "234888d87b07e8a52e3fba54b8b028d9e0198bf3",
+     "bytes": 320000
+    },
+    {
+     "sha1": "d54a032186eec5cede17764d81a9548d963c9b7d",
+     "bytes": 320000
+    },
+    {
+     "sha1": "bd60c853725464f2b4fd4a481d73cdb120d8a100",
+     "bytes": 8418
+    }
+   ]
   },
   "geo/esri_mumbai10.json": {
    "sha1": "de098b08cc117891134a5f38e7fd004f526ec7f1",
    "bytes": 192,
-   "category": "satellite mosaic",
-   "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
-  },
-  "geo/esri_mumbai10_grade.jpg": {
-   "sha1": "1d5d034e00774734957327eaa808ad3e4e0b727f",
-   "bytes": 734212,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
    "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
@@ -705,7 +1612,101 @@
    "bytes": 7098746,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md",
+   "parts": [
+    {
+     "sha1": "5461a7d79a5a40228936a281667d0870ef47c7fd",
+     "bytes": 320000
+    },
+    {
+     "sha1": "a5effc941575c6197d386b7bced830d1a3fbbd09",
+     "bytes": 320000
+    },
+    {
+     "sha1": "c64593cce88f27bd02b2ce297fff0b64699f96cb",
+     "bytes": 320000
+    },
+    {
+     "sha1": "5a98f6fbd106e55a89d5ea8a310703a1058079d4",
+     "bytes": 320000
+    },
+    {
+     "sha1": "38979e6a7b0ad0706e6726c4627931e6e09ad5f1",
+     "bytes": 320000
+    },
+    {
+     "sha1": "627b6d2a0fb9de78ac223dee1d87b3a80f9c36d3",
+     "bytes": 320000
+    },
+    {
+     "sha1": "97006d3fa394b11871ff19d169c9aec1bde589e4",
+     "bytes": 320000
+    },
+    {
+     "sha1": "e44247ecc42d382f9a37f83990b3d7c8d54faebd",
+     "bytes": 320000
+    },
+    {
+     "sha1": "73e9ad01ed706ee9c0c70d424e3c1038cd26df8c",
+     "bytes": 320000
+    },
+    {
+     "sha1": "f65ee9a3f2ffdaa4a2422a85a302e86abb334936",
+     "bytes": 320000
+    },
+    {
+     "sha1": "e77e90e50a56ca1e18311bf9c5ad7d2fb9bc8349",
+     "bytes": 320000
+    },
+    {
+     "sha1": "7eca6b4f4343fab2928d651fa2032367d3e7dd81",
+     "bytes": 320000
+    },
+    {
+     "sha1": "7a59da7ac5e20048d1bb7060c0e130a777e39817",
+     "bytes": 320000
+    },
+    {
+     "sha1": "52016ee2371f0c0c2b7cebb292d5e0b3ea1c72f6",
+     "bytes": 320000
+    },
+    {
+     "sha1": "6bb837da7dc05e4c16c0778a84ced63c20a5cc64",
+     "bytes": 320000
+    },
+    {
+     "sha1": "8f4c76fe99967b604bfd7a31fb4171881e3dda98",
+     "bytes": 320000
+    },
+    {
+     "sha1": "cbf81a690076a82a88aadb9124979ace24bc0b2f",
+     "bytes": 320000
+    },
+    {
+     "sha1": "a03ee19112c2e86306c534845e9bdbc35f332ef2",
+     "bytes": 320000
+    },
+    {
+     "sha1": "435487f74e3d3b6eaa3cfd40f174655457d664bd",
+     "bytes": 320000
+    },
+    {
+     "sha1": "aeceee2039baf4dfe74cba20e55aab06e3233a83",
+     "bytes": 320000
+    },
+    {
+     "sha1": "4c7bedba91c9ea2557ef3eb1f4b229db1974c2e8",
+     "bytes": 320000
+    },
+    {
+     "sha1": "efcb830bdfbd98fe82c067649177958aa877cb01",
+     "bytes": 320000
+    },
+    {
+     "sha1": "50245517cdd48f52a546d3b6acdafc17d41aee43",
+     "bytes": 58746
+    }
+   ]
   },
   "geo/esri_south10.json": {
    "sha1": "1373cc57ee26876d3efb475c8afe96d26a329bbf",
@@ -719,7 +1720,33 @@
    "bytes": 1735221,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md",
+   "parts": [
+    {
+     "sha1": "f41934dd297ea5c0202cbcbb4a35e3b9239b226a",
+     "bytes": 320000
+    },
+    {
+     "sha1": "d368a47f644b5ae7c7eb78b5c4d0bf34193ebf3f",
+     "bytes": 320000
+    },
+    {
+     "sha1": "196e1d44240286a0afe13f6a2ceda1f2b5a1daf8",
+     "bytes": 320000
+    },
+    {
+     "sha1": "97bda24b79ddd79336e1cefb839e9dcfcb117bba",
+     "bytes": 320000
+    },
+    {
+     "sha1": "08642f66d435013bc5c2605e7acba632fbb193c9",
+     "bytes": 320000
+    },
+    {
+     "sha1": "261fb5688e27f36ede3b95c66841607ca2968252",
+     "bytes": 135221
+    }
+   ]
   },
   "geo/esri_thar10.json": {
    "sha1": "a82df89effe9d7fb2ef6703a9a1a714074fce422",
@@ -733,18 +1760,37 @@
    "bytes": 1765656,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md",
+   "parts": [
+    {
+     "sha1": "d1dde168d5375468cd81ca1c9f1f48cae34378e2",
+     "bytes": 320000
+    },
+    {
+     "sha1": "9e7c7383a68d7e2b92ff32a0fdfce6cc85a7a49f",
+     "bytes": 320000
+    },
+    {
+     "sha1": "f5ccf11862922130b1108181b7bbcb313d4dfd40",
+     "bytes": 320000
+    },
+    {
+     "sha1": "420d00118165703da4530305af3686ae45909324",
+     "bytes": 320000
+    },
+    {
+     "sha1": "57828af778dece9757cfb26a4023ad2be0f193bb",
+     "bytes": 320000
+    },
+    {
+     "sha1": "29fbb0652c5702cde6fb125a907afe0f100f3150",
+     "bytes": 165656
+    }
+   ]
   },
   "geo/esri_us5.json": {
    "sha1": "6da83897f6ddf7acb88bfa5df518ed405f71edbf",
    "bytes": 183,
-   "category": "satellite mosaic",
-   "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
-  },
-  "geo/esri_us5_grade.jpg": {
-   "sha1": "4eab03c0b776b92a74cd936fec5977ca740b56dd",
-   "bytes": 1936819,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
    "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
@@ -754,18 +1800,53 @@
    "bytes": 2967013,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md",
+   "parts": [
+    {
+     "sha1": "8d088bc070f4193c58b425ded2322583cc278638",
+     "bytes": 320000
+    },
+    {
+     "sha1": "2ac287312cb6889a8a59aebfbb8cf9c3f7eb1a67",
+     "bytes": 320000
+    },
+    {
+     "sha1": "36559211c08ff3dc6542ea0e7895eb3756c7d395",
+     "bytes": 320000
+    },
+    {
+     "sha1": "19adcb71f8da17dc94a03c2463df8133d12a1e3e",
+     "bytes": 320000
+    },
+    {
+     "sha1": "d61fddd9e8eb95cb859ffb891876920fc8b1e7a0",
+     "bytes": 320000
+    },
+    {
+     "sha1": "f2ed6d74928e0ac19fe830f2d4acc14009f838e7",
+     "bytes": 320000
+    },
+    {
+     "sha1": "5a74a8dc3219def10f9d25a4651023cb720ae388",
+     "bytes": 320000
+    },
+    {
+     "sha1": "a609d20a309f18c12f30294c5afadfe03a68fe30",
+     "bytes": 320000
+    },
+    {
+     "sha1": "d7142a5905cd5fc69769974b0274315abda3e1cb",
+     "bytes": 320000
+    },
+    {
+     "sha1": "fd6194e9cdab6eb7a1f89cfc5aef62b8586aacc2",
+     "bytes": 87013
+    }
+   ]
   },
   "geo/esri_us6.json": {
    "sha1": "9e466a0b7266ac46c0b955fb45f6154cfa81fe1a",
    "bytes": 184,
-   "category": "satellite mosaic",
-   "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
-  },
-  "geo/esri_us6_grade.jpg": {
-   "sha1": "e428cec6fc0139ecb9a218b211e6795c57a01333",
-   "bytes": 3270887,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
    "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
@@ -775,18 +1856,61 @@
    "bytes": 3568812,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md",
+   "parts": [
+    {
+     "sha1": "9c300baeb4d7bd1fb3a2a20b39254060c78d1330",
+     "bytes": 320000
+    },
+    {
+     "sha1": "02f9484b75783df0594f61b607341feda3539641",
+     "bytes": 320000
+    },
+    {
+     "sha1": "a8b76a6d3d77c26556229e83f24ad5756744e44a",
+     "bytes": 320000
+    },
+    {
+     "sha1": "dcde8dfdc9bf27d874331135651e1aaab8fbd4b1",
+     "bytes": 320000
+    },
+    {
+     "sha1": "871414827a1877280c5c56ed2745bcec4b764fc1",
+     "bytes": 320000
+    },
+    {
+     "sha1": "d8bc5c4830fa1bbd34605f4e79f2ba968400b266",
+     "bytes": 320000
+    },
+    {
+     "sha1": "1005407138f8f2ceefdb4bcfd6ce35526d728283",
+     "bytes": 320000
+    },
+    {
+     "sha1": "f11ef8ef679504a7d45842cc7de01f4409ca1096",
+     "bytes": 320000
+    },
+    {
+     "sha1": "5f8c59af39f4338ce02dbd9e1a263337300088c4",
+     "bytes": 320000
+    },
+    {
+     "sha1": "5675e87ec856e1d247949769724f70d2bf557eb6",
+     "bytes": 320000
+    },
+    {
+     "sha1": "602616053c569fb369441bd0ffd1d8889aac5644",
+     "bytes": 320000
+    },
+    {
+     "sha1": "07805b264ada32a70b5f58f35d552b815a89aea0",
+     "bytes": 48812
+    }
+   ]
   },
   "geo/esri_wakhan10.json": {
    "sha1": "bd005491c333cba48b9b541169ad10232af08d50",
    "bytes": 192,
-   "category": "satellite mosaic",
-   "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
-  },
-  "geo/esri_wakhan10_grade.jpg": {
-   "sha1": "458ae4102996b790f0f2bd8024a238abb83dbf05",
-   "bytes": 4006238,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
    "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
@@ -796,18 +1920,33 @@
    "bytes": 1332156,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md",
+   "parts": [
+    {
+     "sha1": "e1cd6df2a9dd7df803db226d2e140acbc36cb4bb",
+     "bytes": 320000
+    },
+    {
+     "sha1": "761d20bebe46006b8157e893a88de70419619099",
+     "bytes": 320000
+    },
+    {
+     "sha1": "5dedb32bc620413754f314a4c5bdd6e624649e26",
+     "bytes": 320000
+    },
+    {
+     "sha1": "24018afbe4bad60dcbf851d2783e2461653670c5",
+     "bytes": 320000
+    },
+    {
+     "sha1": "86142e3320b61cbe42f6905c71b99fbb5f1d4f12",
+     "bytes": 52156
+    }
+   ]
   },
   "geo/esri_wakhan9.json": {
    "sha1": "ff5119ad2d2d79220bdd83a8103f7b65e82fa51c",
    "bytes": 190,
-   "category": "satellite mosaic",
-   "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
-  },
-  "geo/esri_wakhan9_grade.jpg": {
-   "sha1": "ca190e2dd21ca270de132df9c492b253098ac549",
-   "bytes": 1488129,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
    "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
@@ -922,7 +2061,17 @@
    "bytes": 376787,
    "category": "icon",
    "source": "project icon — see project SOURCES.md",
-   "licence": "see project SOURCES.md"
+   "licence": "see project SOURCES.md",
+   "parts": [
+    {
+     "sha1": "efe451b28bd2465f277b1a70604d037789d96ae8",
+     "bytes": 320000
+    },
+    {
+     "sha1": "f8f9c346f995da705e646d4d2baba78fbb240490",
+     "bytes": 56787
+    }
+   ]
   },
   "icons/flag_russia.png": {
    "sha1": "256f60d3e7c3b199fc396dfaa89779ca29326d7e",
@@ -950,7 +2099,17 @@
    "bytes": 595993,
    "category": "icon",
    "source": "project icon — see project SOURCES.md",
-   "licence": "see project SOURCES.md"
+   "licence": "see project SOURCES.md",
+   "parts": [
+    {
+     "sha1": "8462ae79715f115b30e2f8918a9733e615fb8e5b",
+     "bytes": 320000
+    },
+    {
+     "sha1": "11417e273cbba6a6afa0897f0ee0a54d01c09d79",
+     "bytes": 275993
+    }
+   ]
   },
   "icons/king_black.png": {
    "sha1": "fe68cce69a84bda2577fd6693c8d8ecc71a7604a",
@@ -985,14 +2144,34 @@
    "bytes": 550524,
    "category": "icon",
    "source": "project icon — see project SOURCES.md",
-   "licence": "see project SOURCES.md"
+   "licence": "see project SOURCES.md",
+   "parts": [
+    {
+     "sha1": "dcb3de90a053658f2f809a567b17209e72c96eb6",
+     "bytes": 320000
+    },
+    {
+     "sha1": "db4085584db754ed3013105326302263cf4d088c",
+     "bytes": 230524
+    }
+   ]
   },
   "icons/stopwatch.png": {
    "sha1": "8fb11f81ae6d4f9465c0ed5109845532fab41d0f",
    "bytes": 343884,
    "category": "icon",
    "source": "project icon — see project SOURCES.md",
-   "licence": "see project SOURCES.md"
+   "licence": "see project SOURCES.md",
+   "parts": [
+    {
+     "sha1": "c454d7a06047c06773a9d118e7fcf1385c9bea32",
+     "bytes": 320000
+    },
+    {
+     "sha1": "0218a15c1475e2f724479582fac6c5ecabfc6e22",
+     "bytes": 23884
+    }
+   ]
   },
   "icons/tab_activity.png": {
    "sha1": "942b685a58e13e4db7e1e954d2d0f61865d91c79",
@@ -3379,7 +4558,57 @@
    "bytes": 3527133,
    "category": "cutout",
    "source": "Derived from photos/ (see project SOURCES.md)",
-   "licence": "see project SOURCES.md"
+   "licence": "see project SOURCES.md",
+   "parts": [
+    {
+     "sha1": "e57c3354a8f46111bffd6d95a53d555fa3fce0a3",
+     "bytes": 320000
+    },
+    {
+     "sha1": "c6183fe7b75f0389d8a9e4efff6c5eb35ad2c457",
+     "bytes": 320000
+    },
+    {
+     "sha1": "1112ccbaaca7fe6fbee7be66143935dc2fca88b5",
+     "bytes": 320000
+    },
+    {
+     "sha1": "3c140e7bec31b8182d9cde34bd7174e895ba978e",
+     "bytes": 320000
+    },
+    {
+     "sha1": "d07c385574340246caf001b691e8b5bcc2baba2c",
+     "bytes": 320000
+    },
+    {
+     "sha1": "f6386c8ef2b92976b48f626245d3ef84e9f3acd4",
+     "bytes": 320000
+    },
+    {
+     "sha1": "1699dec7ed8d28cf5993ebb024baec076ad9138f",
+     "bytes": 320000
+    },
+    {
+     "sha1": "2624c60a21cbbe9378f658b608088e6a0b528f0c",
+     "bytes": 320000
+    },
+    {
+     "sha1": "42b3b0edc4c20479c0097b76ec64f1286bd2993a",
+     "bytes": 320000
+    },
+    {
+     "sha1": "ab68b27e6e7e9e7b50c55411f34f490403c2302e",
+     "bytes": 320000
+    },
+    {
+     "sha1": "969f6e6bd8f37da5c723020bd18f44f564247fa8",
+     "bytes": 320000
+    },
+    {
+     "sha1": "6d611dd24678060ff18facdaefd8c493608d83a6",
+     "bytes": 7133
+    }
+   ]
   },
   "icons_cutout/grinder.png": {
    "sha1": "695aa0bc3ae57ee9b74f5db83eda1d4f97491a44",
@@ -3393,14 +4622,66 @@
    "bytes": 2670441,
    "category": "cutout",
    "source": "Derived from photos/ (see project SOURCES.md)",
-   "licence": "see project SOURCES.md"
+   "licence": "see project SOURCES.md",
+   "parts": [
+    {
+     "sha1": "7725f1056d9a23f49f6e726594464de6edd490ea",
+     "bytes": 320000
+    },
+    {
+     "sha1": "39f649b63b15320395a26462475dd923fd408149",
+     "bytes": 320000
+    },
+    {
+     "sha1": "e8faabaec29fc53d3a8bccdc097b65850a8601cb",
+     "bytes": 320000
+    },
+    {
+     "sha1": "e6bae02e3fb5d8a5571eaec087407df5dc6b4b49",
+     "bytes": 320000
+    },
+    {
+     "sha1": "b8d16ab4868cd145902ed03670934ece7b3d0236",
+     "bytes": 320000
+    },
+    {
+     "sha1": "b619a753b203daec5fbd4c3791280fef9f96abf4",
+     "bytes": 320000
+    },
+    {
+     "sha1": "afb2093171db553cf677862d5d93566505db8263",
+     "bytes": 320000
+    },
+    {
+     "sha1": "c31c08126631b564fbf4d549ae97218e7a410e2e",
+     "bytes": 320000
+    },
+    {
+     "sha1": "84100445863a58992dee44a8724bb2c957dc3080",
+     "bytes": 110441
+    }
+   ]
   },
   "icons_cutout/king.png": {
    "sha1": "b98fa07a722aa2fc29c19b615d818112f87efd95",
    "bytes": 845829,
    "category": "cutout",
    "source": "Derived from photos/ (see project SOURCES.md)",
-   "licence": "see project SOURCES.md"
+   "licence": "see project SOURCES.md",
+   "parts": [
+    {
+     "sha1": "ea891d712d2830384d274d365b66b6db169ff91c",
+     "bytes": 320000
+    },
+    {
+     "sha1": "853c6992a6b26b7ba80e6635e4404b6d2d1445c3",
+     "bytes": 320000
+    },
+    {
+     "sha1": "2b31e380eabb831848ae745948424a4575759b7d",
+     "bytes": 205829
+    }
+   ]
   },
   "icons_cutout/padlock.png": {
    "sha1": "d4d82cec887facea21d16cd1e991e64853b2107f",
@@ -3414,14 +4695,42 @@
    "bytes": 962204,
    "category": "cutout",
    "source": "Derived from photos/ (see project SOURCES.md)",
-   "licence": "see project SOURCES.md"
+   "licence": "see project SOURCES.md",
+   "parts": [
+    {
+     "sha1": "82a51bb641f4fb63acda474bc708541642d5225a",
+     "bytes": 320000
+    },
+    {
+     "sha1": "2a5f4b90bc56dfe87af25cc9f66c93c4cfd2ff77",
+     "bytes": 320000
+    },
+    {
+     "sha1": "224a98b94c19cfceccde33a70b56cfcbef928ba9",
+     "bytes": 320000
+    },
+    {
+     "sha1": "0982aeb5d64426c41300867ecd51a3d7929ffb36",
+     "bytes": 2204
+    }
+   ]
   },
   "icons_cutout/stopwatch.png": {
    "sha1": "77b8a10c7d5137943fe837ffdfc6f1602a81cfdf",
    "bytes": 392414,
    "category": "cutout",
    "source": "Derived from photos/ (see project SOURCES.md)",
-   "licence": "see project SOURCES.md"
+   "licence": "see project SOURCES.md",
+   "parts": [
+    {
+     "sha1": "b1a1ff075b19e945abfd58ce1d488e83d4e891b1",
+     "bytes": 320000
+    },
+    {
+     "sha1": "29225e0411b9e6e40e1d2307ad3da55b5edec423",
+     "bytes": 72414
+    }
+   ]
   },
   "icons_cutout/trophy.png": {
    "sha1": "8df33d28fc124ff8dd8161e9b6740c5e1b9c92a8",
@@ -3435,7 +4744,29 @@
    "bytes": 1389450,
    "category": "icon source",
    "source": "project SVG source (see project SOURCES.md)",
-   "licence": "see project SOURCES.md"
+   "licence": "see project SOURCES.md",
+   "parts": [
+    {
+     "sha1": "d2194cc682c17c95affda1714315ec261af6c96e",
+     "bytes": 320000
+    },
+    {
+     "sha1": "0d441582d73d65de01af4f6747f0110c2c974531",
+     "bytes": 320000
+    },
+    {
+     "sha1": "8f4bea34180317aef86c2b90283c5fb6bf1041b1",
+     "bytes": 320000
+    },
+    {
+     "sha1": "0d7f019f7f43c495c07705025f707d4d1443668d",
+     "bytes": 320000
+    },
+    {
+     "sha1": "ad4a6e3c767c9a8589525cb9c84ee9d77b203dff",
+     "bytes": 109450
+    }
+   ]
   },
   "icons_src/grinder.jpg": {
    "sha1": "4ea87add4fafbe0c80485ab457b2683f0b8b898e",
@@ -3449,14 +4780,46 @@
    "bytes": 1081452,
    "category": "icon source",
    "source": "project SVG source (see project SOURCES.md)",
-   "licence": "see project SOURCES.md"
+   "licence": "see project SOURCES.md",
+   "parts": [
+    {
+     "sha1": "fb94ef62b2ca0fe3361d2409020d399d2386d49a",
+     "bytes": 320000
+    },
+    {
+     "sha1": "16aa4296a6584ec856b4b6f7c694445996ccc272",
+     "bytes": 320000
+    },
+    {
+     "sha1": "519e4987fb01fb453f60c9f74d68a8fd2a195d51",
+     "bytes": 320000
+    },
+    {
+     "sha1": "50afa7d4ae03c34d65ab4e2f77c894c041b76450",
+     "bytes": 121452
+    }
+   ]
   },
   "icons_src/king.jpg": {
    "sha1": "3dcc182e7dab1d8a1bba5131f373e89bd1d37039",
    "bytes": 647934,
    "category": "icon source",
    "source": "project SVG source (see project SOURCES.md)",
-   "licence": "see project SOURCES.md"
+   "licence": "see project SOURCES.md",
+   "parts": [
+    {
+     "sha1": "ce2b89c1b4bfd76238700fa9e29a0074c05810a1",
+     "bytes": 320000
+    },
+    {
+     "sha1": "633daca30ef02a1c1a730a1eefd385f1f206ce60",
+     "bytes": 320000
+    },
+    {
+     "sha1": "8cc6b9c56cc97b5ebc600ad2f5b51d1c351e2283",
+     "bytes": 7934
+    }
+   ]
   },
   "icons_src/padlock.jpg": {
    "sha1": "a3d76293b10acbda92cf2feae122f171a54a8731",
@@ -5899,28 +7262,132 @@
    "bytes": 2325694,
    "category": "borders",
    "source": "Natural Earth 1:50m (naturalearthdata.com)",
-   "licence": "Public domain"
+   "licence": "Public domain",
+   "parts": [
+    {
+     "sha1": "c5efc71d601fd16f0a16428be0048a6ee88907c3",
+     "bytes": 320000
+    },
+    {
+     "sha1": "65aad5ae0e13db40f9bed0ed6816f6c2d57365ea",
+     "bytes": 320000
+    },
+    {
+     "sha1": "0f7b2a7b63f39c484b61dd5e1694cfdcb9114fe9",
+     "bytes": 320000
+    },
+    {
+     "sha1": "1d36210446b39f7ea09089a42aae008b3739c1d8",
+     "bytes": 320000
+    },
+    {
+     "sha1": "df9749ec0fadd60d4bb2004c1aaa01196d40fd57",
+     "bytes": 320000
+    },
+    {
+     "sha1": "59a119b66145a04c1e0e4d68b58fb9c51cbe2fde",
+     "bytes": 320000
+    },
+    {
+     "sha1": "1ad98efa86f80fb23af1391135d7d32b7c20fc32",
+     "bytes": 320000
+    },
+    {
+     "sha1": "2711ccc4791a0fff0f24b57575b6f855d3e3608a",
+     "bytes": 85694
+    }
+   ]
   },
   "ne_50m_countries.geojson": {
    "sha1": "fc0928be6e7fdab3cf2b8e222f0e499209132d6e",
    "bytes": 3083490,
    "category": "borders",
    "source": "Natural Earth 1:50m (naturalearthdata.com)",
-   "licence": "Public domain"
+   "licence": "Public domain",
+   "parts": [
+    {
+     "sha1": "4917ec8e16e1978d10148ecfe1148faa84226e95",
+     "bytes": 320000
+    },
+    {
+     "sha1": "2bf9359d5825d127c27d1bed646ca29df2749b7a",
+     "bytes": 320000
+    },
+    {
+     "sha1": "20bd8c415a6abed597318ed57aa74f5b77f36908",
+     "bytes": 320000
+    },
+    {
+     "sha1": "6d680ee868928452235a11d322df6d0980852ebf",
+     "bytes": 320000
+    },
+    {
+     "sha1": "d205c52c7f605141f18805a9668d7d98a12a90ce",
+     "bytes": 320000
+    },
+    {
+     "sha1": "0c61a71c1828f43c7129fd7ba1e92da5fd32efb8",
+     "bytes": 320000
+    },
+    {
+     "sha1": "b9de3b97f897f4a264f8a6020e1eb29d116c7d7c",
+     "bytes": 320000
+    },
+    {
+     "sha1": "780c18b0777909535a85e51a2a4d19c2ccdd5f43",
+     "bytes": 320000
+    },
+    {
+     "sha1": "3a79b2c5499ca58c659dfc8bad8f75876593326f",
+     "bytes": 320000
+    },
+    {
+     "sha1": "8ec6c3e4afc519975c2f78c3bd619a3e01e2fedc",
+     "bytes": 203490
+    }
+   ]
   },
   "photos/Dogtags.jpg": {
    "sha1": "e0fd367b513b6434b433c4402076d75669ec903a",
    "bytes": 481587,
    "category": "photo",
    "source": "Wikimedia Commons (url, artist, licence per file in photos/meta.json)",
-   "licence": "per file — see photos/meta.json"
+   "licence": "per file — see photos/meta.json",
+   "parts": [
+    {
+     "sha1": "3ec2f425a99112a894fa01ab1e593d66fe2f27b0",
+     "bytes": 320000
+    },
+    {
+     "sha1": "57f5a7d5d47647df60a516363b150dc718d87c7b",
+     "bytes": 161587
+    }
+   ]
   },
   "photos/JASDF_C-2(78-1205)_PDS_airdrop_demonstration_at_Miho_Air_Bas.jpg": {
    "sha1": "2c2c46026bc7032b075f43ecc976955357a43459",
    "bytes": 1141723,
    "category": "photo",
    "source": "Wikimedia Commons (url, artist, licence per file in photos/meta.json)",
-   "licence": "per file — see photos/meta.json"
+   "licence": "per file — see photos/meta.json",
+   "parts": [
+    {
+     "sha1": "b0967a24ba5bd2c51b839c9b0dbb98969d84ca83",
+     "bytes": 320000
+    },
+    {
+     "sha1": "14579140d8cc299ff8fafd2f298a2d03ebcce5aa",
+     "bytes": 320000
+    },
+    {
+     "sha1": "7fba9424c4844fa5f3fefd7b2855f75aa6ece912",
+     "bytes": 320000
+    },
+    {
+     "sha1": "87a37285abb074bc0c9b6ce1e1ff75e8a344f406",
+     "bytes": 181723
+    }
+   ]
   },
   "photos/M1helmetshell.jpg": {
    "sha1": "1661d0425ec3bbe2474d56c765e86bbe7ab9ae99",
@@ -5934,7 +7401,17 @@
    "bytes": 323673,
    "category": "photo",
    "source": "Wikimedia Commons (url, artist, licence per file in photos/meta.json)",
-   "licence": "per file — see photos/meta.json"
+   "licence": "per file — see photos/meta.json",
+   "parts": [
+    {
+     "sha1": "81dcbf41cca660b4209cc52d954d07461fb9863d",
+     "bytes": 320000
+    },
+    {
+     "sha1": "053d47c286ade5446e35e77c0e55a4bee67194fc",
+     "bytes": 3673
+    }
+   ]
   },
   "photos/flag_russia_960.png": {
    "sha1": "51d4179af60360e7723413c4c755c1ff8b77c264",
@@ -6053,49 +7530,395 @@
    "bytes": 410160,
    "category": "space",
    "source": "NASA Earth Observatory — Earth at Night",
-   "licence": "Public domain (NASA)"
+   "licence": "Public domain (NASA)",
+   "parts": [
+    {
+     "sha1": "181973078bab2cd68f772daf4edb58aaeecdfad0",
+     "bytes": 320000
+    },
+    {
+     "sha1": "97553221cf9e4798fa712f0c1ea1c174c7cbf749",
+     "bytes": 90160
+    }
+   ]
   },
   "space/fair_clouds_4k.png": {
    "sha1": "abd878a15032e234b9b3401a6702c1e301bdb85c",
    "bytes": 5033486,
    "category": "space",
    "source": "NASA Visible Earth — cloud composite",
-   "licence": "Public domain (NASA)"
+   "licence": "Public domain (NASA)",
+   "parts": [
+    {
+     "sha1": "6fc6b075741bdc2a8e5f96f561e8c16030014206",
+     "bytes": 320000
+    },
+    {
+     "sha1": "0985705dcd86300380eae8ceaf8c8ae99a8dd5ea",
+     "bytes": 320000
+    },
+    {
+     "sha1": "ad1c778e25ea63e8e5bba0d6e08a7d3d2f7cf32a",
+     "bytes": 320000
+    },
+    {
+     "sha1": "0da8e8f85a47ea2f8b5b596def5a23e545825b63",
+     "bytes": 320000
+    },
+    {
+     "sha1": "cdc5c2a8badcdbb453b7ac951acf2eaab82e0971",
+     "bytes": 320000
+    },
+    {
+     "sha1": "c9a8a4cdf3ea5a3e29078b0dd6a86f83603c16e8",
+     "bytes": 320000
+    },
+    {
+     "sha1": "5e9aaea45ad3aaefbdc1ce13f08eed1eb552de9c",
+     "bytes": 320000
+    },
+    {
+     "sha1": "ea86af058c3a335168bf530bfd101cbc14bb2eea",
+     "bytes": 320000
+    },
+    {
+     "sha1": "63a93b7aa00e55c54d150a85dc28f4e97baa7a4a",
+     "bytes": 320000
+    },
+    {
+     "sha1": "9107f7ff51f8abbb6318cc3103c387476aeceb86",
+     "bytes": 320000
+    },
+    {
+     "sha1": "46701b6799d60763feb38e0b4dd858e5d5c435e5",
+     "bytes": 320000
+    },
+    {
+     "sha1": "b8195d3714dbeff67cf847c44a7b9b85bb3c9786",
+     "bytes": 320000
+    },
+    {
+     "sha1": "415346ada253efca6a2ba66089bc8cabeff38570",
+     "bytes": 320000
+    },
+    {
+     "sha1": "b778fe16c48b389545058d8303b69258a78fdac8",
+     "bytes": 320000
+    },
+    {
+     "sha1": "884396ac0cb66ca7cf23b035b124f8a72de87726",
+     "bytes": 320000
+    },
+    {
+     "sha1": "1d5b17520d1164273e6ae637cb8873fe34ab9329",
+     "bytes": 233486
+    }
+   ]
   },
   "space/m101_3840.jpg": {
    "sha1": "8d6185984575a2c6654a6b0819196f4216b9c974",
    "bytes": 3962744,
    "category": "space",
    "source": "Hubble Space Telescope — Pinwheel Galaxy M101 (STScI-PRC2006-10d)",
-   "licence": "Public domain (NASA/ESA)"
+   "licence": "Public domain (NASA/ESA)",
+   "parts": [
+    {
+     "sha1": "f3b3a2418c98058927a20b3b58abce4cf0c2010c",
+     "bytes": 320000
+    },
+    {
+     "sha1": "40c8b9d19e959876c0bd495fad3984650b5411b7",
+     "bytes": 320000
+    },
+    {
+     "sha1": "14b1c3fe44b10b1680772a8ea104f16b9d546cc0",
+     "bytes": 320000
+    },
+    {
+     "sha1": "c8f7d886345db6b0511db1e3ac515a36bc97712a",
+     "bytes": 320000
+    },
+    {
+     "sha1": "17bf760c0c2f1cfbc85fd8606cac84ba8ad38bc6",
+     "bytes": 320000
+    },
+    {
+     "sha1": "efb7fec9886ba65d012e3b9b18da4b5251356366",
+     "bytes": 320000
+    },
+    {
+     "sha1": "4f1e6f70f2a0db7c272447b0f718de6138773b8f",
+     "bytes": 320000
+    },
+    {
+     "sha1": "574a173c25a638c4c373bca2571f68234f2111c2",
+     "bytes": 320000
+    },
+    {
+     "sha1": "ea64ccf97be815f6576ea9482b20d2e15e7b327e",
+     "bytes": 320000
+    },
+    {
+     "sha1": "3abf0c58d5367f99a8f6936e82486c2c2665ec96",
+     "bytes": 320000
+    },
+    {
+     "sha1": "2873fec63db1a0d872e149534a2ed674f7f3302f",
+     "bytes": 320000
+    },
+    {
+     "sha1": "4c92fd6529d9375d904f3ad49d65f27e6befcd91",
+     "bytes": 320000
+    },
+    {
+     "sha1": "4767fb2194f707759d0b2ed492539d43f9bbf6cd",
+     "bytes": 122744
+    }
+   ]
   },
   "space/m74_3124.jpg": {
    "sha1": "9fdbd2967a5dfd86eb06f9c81fe883203452bd8f",
    "bytes": 12656617,
    "category": "space",
    "source": "Hubble Space Telescope — M74 (NASA/ESA)",
-   "licence": "Public domain (NASA/ESA)"
+   "licence": "Public domain (NASA/ESA)",
+   "parts": [
+    {
+     "sha1": "1e69d367efbc94e3d002749360f229f6f38f3a46",
+     "bytes": 320000
+    },
+    {
+     "sha1": "368a13b638a30377229d14f8cc902390911c41ad",
+     "bytes": 320000
+    },
+    {
+     "sha1": "33d5638cbe47f937eb5b796e24be6b9ab6b316bc",
+     "bytes": 320000
+    },
+    {
+     "sha1": "281914623e5f1f1496944bcb6473f22decef57a7",
+     "bytes": 320000
+    },
+    {
+     "sha1": "eec54664897a2e1c25d76130fda75e9cb20c6be1",
+     "bytes": 320000
+    },
+    {
+     "sha1": "c10ce6c1e8d2baa91cbcaf719e95444a30dd33b1",
+     "bytes": 320000
+    },
+    {
+     "sha1": "5ae02b6e16bb89a520a9fa345fc29445547a75ad",
+     "bytes": 320000
+    },
+    {
+     "sha1": "a11bd0314c12835090389eb4f0e933d72177898c",
+     "bytes": 320000
+    },
+    {
+     "sha1": "0c5493e3c612e1685d78a1fefc25f57a7332ea54",
+     "bytes": 320000
+    },
+    {
+     "sha1": "c4da5f3fe7738cdcd296c06adaae1010d879ab1a",
+     "bytes": 320000
+    },
+    {
+     "sha1": "4cc2f4e397285258b36facc6062e6c5e5e2904b9",
+     "bytes": 320000
+    },
+    {
+     "sha1": "bfdb2221c52ca2158969e81f40950e8f779a89a8",
+     "bytes": 320000
+    },
+    {
+     "sha1": "5bfb5595bd21e91770555547f4489b70ad938195",
+     "bytes": 320000
+    },
+    {
+     "sha1": "f0e18108ecf78632b35758e509e910125e49ac67",
+     "bytes": 320000
+    },
+    {
+     "sha1": "784df2998d16c1cf04d06e34a5a8e370ba62c7c4",
+     "bytes": 320000
+    },
+    {
+     "sha1": "82ef39a663717011be83903f53d8e10f6d38ec00",
+     "bytes": 320000
+    },
+    {
+     "sha1": "c28aba0ed029186961512173883d815ee708c27b",
+     "bytes": 320000
+    },
+    {
+     "sha1": "46c8b80684c5ac07b4a6c05a3cfa49156273485c",
+     "bytes": 320000
+    },
+    {
+     "sha1": "694fb15402b6d2eeb743b0d72baee69f166a5746",
+     "bytes": 320000
+    },
+    {
+     "sha1": "d6d8ff81959abe6423d4b3432bac19ed7ef77a06",
+     "bytes": 320000
+    },
+    {
+     "sha1": "8e5e138a9997673965baa3433846dea70b64379a",
+     "bytes": 320000
+    },
+    {
+     "sha1": "dcecd0992cd5f7cee0d4c09c2e88a47cd4f06d18",
+     "bytes": 320000
+    },
+    {
+     "sha1": "e34f9ff8a5f3c5cfe1e17c3caf965edf1db13a9e",
+     "bytes": 320000
+    },
+    {
+     "sha1": "5e67bd4b40258ce1100ced4bde69c247f1683d17",
+     "bytes": 320000
+    },
+    {
+     "sha1": "5ac425bf6a24b47e6cfeaf4e76e7e9e2bce2af44",
+     "bytes": 320000
+    },
+    {
+     "sha1": "1deb44960b25fd2dca684d626b0689a190cdba63",
+     "bytes": 320000
+    },
+    {
+     "sha1": "2465ca4c7cb458970ecd87183aefe95599c1925e",
+     "bytes": 320000
+    },
+    {
+     "sha1": "76d29da3ee419d7f7814054f443b51ccd4256867",
+     "bytes": 320000
+    },
+    {
+     "sha1": "3e5f2e0591a1e03e373cd69a2784001359cfb5c4",
+     "bytes": 320000
+    },
+    {
+     "sha1": "d033b3559ee96b41e54923d33fd379f920176b3f",
+     "bytes": 320000
+    },
+    {
+     "sha1": "abf748a6d8e9cc66613e29d6cb070e007ec091b2",
+     "bytes": 320000
+    },
+    {
+     "sha1": "32c5fdb7d60234369ed73edce3759599ee3ad183",
+     "bytes": 320000
+    },
+    {
+     "sha1": "94c2e5077a4f1c3fee48c2f312b29d434fd08785",
+     "bytes": 320000
+    },
+    {
+     "sha1": "b145739fe3d36e7f56937cc49b27572dfed48d27",
+     "bytes": 320000
+    },
+    {
+     "sha1": "d392c99c898cab09894ce75c0ecb91e432151edb",
+     "bytes": 320000
+    },
+    {
+     "sha1": "244e3a39d7b9fe87584f066b57cd15eb7553066b",
+     "bytes": 320000
+    },
+    {
+     "sha1": "e3666e9426fa34968134644effbc04b2ba2ed868",
+     "bytes": 320000
+    },
+    {
+     "sha1": "331f8ab992271ff9502266bf1cf2dec355f06c1f",
+     "bytes": 320000
+    },
+    {
+     "sha1": "2f01dcc5055a589c092822a4cc42e971852b9432",
+     "bytes": 320000
+    },
+    {
+     "sha1": "8e52f1941fee222fef6f99e8edf9ccd4f1de55b8",
+     "bytes": 176617
+    }
+   ]
   },
   "space/milkyway.jpg": {
    "sha1": "cd696ad677dd443ab231383eeb58fd360c2d6e0c",
    "bytes": 476112,
    "category": "space",
    "source": "Procedural galaxy plate (original artwork, scripts/make_galaxy.py)",
-   "licence": "Original artwork"
+   "licence": "Original artwork",
+   "parts": [
+    {
+     "sha1": "85d56b58ce9ac3bfa3771e4c34f4fbc816a260d2",
+     "bytes": 320000
+    },
+    {
+     "sha1": "b60859f91ee1579e4018dc146f86d1a513e97ed4",
+     "bytes": 156112
+    }
+   ]
   },
   "space/world_blue_marble_4k.jpg": {
    "sha1": "99ada4dd42a0edc1ce2d646a8877b9fe3ec50c3d",
    "bytes": 1392914,
    "category": "space",
    "source": "NASA Visible Earth — Blue Marble",
-   "licence": "Public domain (NASA)"
+   "licence": "Public domain (NASA)",
+   "parts": [
+    {
+     "sha1": "35d13832420a6a774154c0e9fef7195c1f86fad3",
+     "bytes": 320000
+    },
+    {
+     "sha1": "5b8e4ce6ffe96ce6a33214500dd1754cd2e7ffc2",
+     "bytes": 320000
+    },
+    {
+     "sha1": "ad83430f91ce1914c3f74e8df0059969744f1db6",
+     "bytes": 320000
+    },
+    {
+     "sha1": "31106eefb0b36fd7abf6f4e61fb68ec816f29acd",
+     "bytes": 320000
+    },
+    {
+     "sha1": "cb523a137fe254ee81cbfc9bdb598a372e3635f7",
+     "bytes": 112914
+    }
+   ]
   },
   "variants/india-long/geo/esri_asia5.jpg": {
    "sha1": "26c6847941f679178f325f69d76354d39f5ab0ee",
    "bytes": 1302531,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md",
+   "parts": [
+    {
+     "sha1": "e198441e1b0af8b1f45b2c0d584e046c2420d2f6",
+     "bytes": 320000
+    },
+    {
+     "sha1": "3faf17452839bebd86161ae05344fc3aca97c1ce",
+     "bytes": 320000
+    },
+    {
+     "sha1": "9f98874c57a56b909584b2ab561035238f00b4c7",
+     "bytes": 320000
+    },
+    {
+     "sha1": "10ba1e23352b4119af6bef572771b50e2c989185",
+     "bytes": 320000
+    },
+    {
+     "sha1": "0d04b50938beaf223290d2290bebf243431883bb",
+     "bytes": 22531
+    }
+   ]
   },
   "variants/india-long/geo/esri_asia5.json": {
    "sha1": "682e08e6a14ac1a5ce189412965d4647ed773919",
@@ -6109,7 +7932,125 @@
    "bytes": 9049842,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md",
+   "parts": [
+    {
+     "sha1": "3c5f5333116b331889ba4aa4698c6ad4b57c0383",
+     "bytes": 320000
+    },
+    {
+     "sha1": "b48c0ae28c6c64ad560d0e0fd7e53eaeaac5180b",
+     "bytes": 320000
+    },
+    {
+     "sha1": "7ff26ae737ff6011c0624cc73d5724be059bcdcd",
+     "bytes": 320000
+    },
+    {
+     "sha1": "a8524d4c2c2342609524077cb880fb6abde16e05",
+     "bytes": 320000
+    },
+    {
+     "sha1": "6346cfb394cc0e52662e95bcf28cdbdaa8757536",
+     "bytes": 320000
+    },
+    {
+     "sha1": "25f082b5d6de93138adc03fc4d9792f45b313c1b",
+     "bytes": 320000
+    },
+    {
+     "sha1": "f42f00d04a6893be8044d68421bde0b845741717",
+     "bytes": 320000
+    },
+    {
+     "sha1": "31f0c924357cc1ee7df309104a9b812cd40ff03e",
+     "bytes": 320000
+    },
+    {
+     "sha1": "2d2ffea0ccd4b07a6c024fb24167a0683eb4c02a",
+     "bytes": 320000
+    },
+    {
+     "sha1": "5c3b5d57f1b25401327a30b57bc257b18525c35e",
+     "bytes": 320000
+    },
+    {
+     "sha1": "e12e631a8af4b7d2d1277005b40438dfaa2f388d",
+     "bytes": 320000
+    },
+    {
+     "sha1": "7fc59eaf26424fdfe36935c33865434499261af2",
+     "bytes": 320000
+    },
+    {
+     "sha1": "39b0d9f2ce2c116484cf7030e2184317e5bfbdf4",
+     "bytes": 320000
+    },
+    {
+     "sha1": "c24c64641f7f94eb06964b0b53f5ddac34af3b7a",
+     "bytes": 320000
+    },
+    {
+     "sha1": "e20c234809d11ee93d11602c9c5d4dac9a9fa613",
+     "bytes": 320000
+    },
+    {
+     "sha1": "b94f68d1250d21e9edebce992a13001f3d72c506",
+     "bytes": 320000
+    },
+    {
+     "sha1": "534872dfc70602554cfb3fda7f4dec4437917976",
+     "bytes": 320000
+    },
+    {
+     "sha1": "2ceabf11b8fd7e78a6354c0b030eed26dc570e74",
+     "bytes": 320000
+    },
+    {
+     "sha1": "068871a32b25f6dd31506e2e0a8e635eaa829f0d",
+     "bytes": 320000
+    },
+    {
+     "sha1": "1202b3320550f735128e2b208a66679f3b6a26d4",
+     "bytes": 320000
+    },
+    {
+     "sha1": "147274640cb73b4718befd7219058891ab7d7b19",
+     "bytes": 320000
+    },
+    {
+     "sha1": "c36edd4a2de96685aba53d3816def74301cf9d96",
+     "bytes": 320000
+    },
+    {
+     "sha1": "525e45070b61143a09d538afea167a9f33256724",
+     "bytes": 320000
+    },
+    {
+     "sha1": "2b3632851dbf5ab9a5154aa9da5ac965704f109c",
+     "bytes": 320000
+    },
+    {
+     "sha1": "17224b4415666b640795df0b655923a06d3b432a",
+     "bytes": 320000
+    },
+    {
+     "sha1": "31a2e75c4256b4b830c7bd31c97c428505a70307",
+     "bytes": 320000
+    },
+    {
+     "sha1": "2d5ee9dde89fe3b973488b38e95c1699d78115ac",
+     "bytes": 320000
+    },
+    {
+     "sha1": "ef2454bd1575635a545c3c7b5d53f29f4b4316cf",
+     "bytes": 320000
+    },
+    {
+     "sha1": "96d0439a00d07dccf85b4a2b14e0d94416be82b3",
+     "bytes": 89842
+    }
+   ]
   },
   "variants/india-long/geo/esri_wakhan10.json": {
    "sha1": "8e8228e7dc4f30d2c84216011d54f13d1044b6e9",
@@ -6123,14 +8064,362 @@
    "bytes": 7171578,
    "category": "space",
    "source": "Hubble M101 Pinwheel Galaxy plate (derived from m101_3840.jpg by scripts/make_milky_plate.py)",
-   "licence": "Public domain (NASA/ESA)"
+   "licence": "Public domain (NASA/ESA)",
+   "parts": [
+    {
+     "sha1": "c95b3f4ed3db26f8e06eb6b01f248856e814b118",
+     "bytes": 320000
+    },
+    {
+     "sha1": "0ea83d4fe6e071ab62cae21b1cceb65f2d0837ab",
+     "bytes": 320000
+    },
+    {
+     "sha1": "a00ed091f44868b9c08a9188a952b6fcabd02b22",
+     "bytes": 320000
+    },
+    {
+     "sha1": "6be8ca372a8d364334681bd2dc0919668be45716",
+     "bytes": 320000
+    },
+    {
+     "sha1": "149e6fb4051d796fa06db6780d5f6f6e257fdb44",
+     "bytes": 320000
+    },
+    {
+     "sha1": "b14f764fdc405410b7a2f220b666c87dbf22e2a8",
+     "bytes": 320000
+    },
+    {
+     "sha1": "9caa88bb863b6529ecf1304074dd0c18d3d1a967",
+     "bytes": 320000
+    },
+    {
+     "sha1": "91d345ea4a4a62ab5a6f8177c8f9631de9cf9a30",
+     "bytes": 320000
+    },
+    {
+     "sha1": "dfc91ebafe2320bd8ee720a25ffcc55ecc5bce20",
+     "bytes": 320000
+    },
+    {
+     "sha1": "a1d713c7c9df82d423d9f5f25ad7bb7903d3d050",
+     "bytes": 320000
+    },
+    {
+     "sha1": "a56e0cc9ae3902e8d9b6d8bad8256799b28bd5cd",
+     "bytes": 320000
+    },
+    {
+     "sha1": "a147179b62f1d972d0fb997c38c9f5d13c9f1eba",
+     "bytes": 320000
+    },
+    {
+     "sha1": "0c8b3f85e3f7344e17eb414ebf6b48563d5a876f",
+     "bytes": 320000
+    },
+    {
+     "sha1": "343fb02cfa2ac1f826778e768f25d0b975189ed5",
+     "bytes": 320000
+    },
+    {
+     "sha1": "4b91b6a3ed0bd136f5b5c09a25c1cd59ff72354d",
+     "bytes": 320000
+    },
+    {
+     "sha1": "aa50d29a02cd84c54a49e7a3851922f500c4aac1",
+     "bytes": 320000
+    },
+    {
+     "sha1": "39391679632cbb27d0f1f46ae2fd177ef05c196e",
+     "bytes": 320000
+    },
+    {
+     "sha1": "470e615ae04300ff610dd3dee9f253c002b99efe",
+     "bytes": 320000
+    },
+    {
+     "sha1": "17d5e40cee2eb7c2415703990365e88f2880a87c",
+     "bytes": 320000
+    },
+    {
+     "sha1": "c219e1f9ebbe7dea0935dbb4db399cd4c550e49d",
+     "bytes": 320000
+    },
+    {
+     "sha1": "fafe006b4fdbb9715c1835b9e5b45cb782829c03",
+     "bytes": 320000
+    },
+    {
+     "sha1": "ce22f574947b4e8c27e11b87cc089df3c0689b45",
+     "bytes": 320000
+    },
+    {
+     "sha1": "046dafe65cf978df39d905db9bfcd498086bac2b",
+     "bytes": 131578
+    }
+   ]
   },
   "world_blue_marble.jpg": {
    "sha1": "42ff3d85110a996126a0023531fb6fdfaa96916e",
    "bytes": 20037009,
    "category": "space",
    "source": "NASA Visible Earth — Blue Marble",
-   "licence": "Public domain (NASA)"
+   "licence": "Public domain (NASA)",
+   "parts": [
+    {
+     "sha1": "35dc59c77feef8cc0c1d1fa238f91ab164efee43",
+     "bytes": 320000
+    },
+    {
+     "sha1": "e53de666ae52455a29d9397ea9f492b4bf23ed5c",
+     "bytes": 320000
+    },
+    {
+     "sha1": "f478bfb7449bc767e66dbabd1fec58484ec2dda9",
+     "bytes": 320000
+    },
+    {
+     "sha1": "db7e9448b899ae818ef3713f26d3625492b65c29",
+     "bytes": 320000
+    },
+    {
+     "sha1": "1e454667302eb84cf48b596175104631e12e6bf0",
+     "bytes": 320000
+    },
+    {
+     "sha1": "94290f92c7f5d992a51a0bc541ec623ac262fdcc",
+     "bytes": 320000
+    },
+    {
+     "sha1": "0c50b2d20785d2d81b06316b0747760c1deebfca",
+     "bytes": 320000
+    },
+    {
+     "sha1": "6506825d9ece3c4662483f59ea26d198b132c077",
+     "bytes": 320000
+    },
+    {
+     "sha1": "0a02841670507e7404e4dd67dc0b9a2bc4ae6f08",
+     "bytes": 320000
+    },
+    {
+     "sha1": "25ce1933016b55127363dbed33b9dd9c69f6c8a7",
+     "bytes": 320000
+    },
+    {
+     "sha1": "e4ff79d19e5947f1e8c86c7077491d4a49f7c782",
+     "bytes": 320000
+    },
+    {
+     "sha1": "c4543f4bd21fd05f937d1f60ec7448debd8cc9e4",
+     "bytes": 320000
+    },
+    {
+     "sha1": "2c6857d6eb1926f114bbc4dbe1d7c1984ebe3c9f",
+     "bytes": 320000
+    },
+    {
+     "sha1": "83f28baf95ac453002a870c9fbe058786f50b4c6",
+     "bytes": 320000
+    },
+    {
+     "sha1": "fdb62d41a9038618a38ea614ef536f0cbfea89fb",
+     "bytes": 320000
+    },
+    {
+     "sha1": "d63d359b0b54d4fba7f98627886f7094abaa1d22",
+     "bytes": 320000
+    },
+    {
+     "sha1": "84f255eafd8f7b58c70467c47e8e9ff6f8f4923b",
+     "bytes": 320000
+    },
+    {
+     "sha1": "f47de4d830a2dd5bdbd06e8664f5390404831a4a",
+     "bytes": 320000
+    },
+    {
+     "sha1": "6240234fd7ba44c382e3998ac46ec1fdba070f8e",
+     "bytes": 320000
+    },
+    {
+     "sha1": "d23fe6e90edecf14ff2d0cbfb07af63dc29697a9",
+     "bytes": 320000
+    },
+    {
+     "sha1": "522a1b01c3cd27a53fc788b97e6956be7fa9d924",
+     "bytes": 320000
+    },
+    {
+     "sha1": "62c25eab1e73d2324c4ac906f76c808c01db582b",
+     "bytes": 320000
+    },
+    {
+     "sha1": "833fd8986d02855bf43426496a0b0fce1f57fb9f",
+     "bytes": 320000
+    },
+    {
+     "sha1": "8cba7dd0e6a710ae689bf970844a2fc2203358a3",
+     "bytes": 320000
+    },
+    {
+     "sha1": "e0692be9b3349032696cce52efd66d823f39416f",
+     "bytes": 320000
+    },
+    {
+     "sha1": "38f5c7ed5948225dbb23b19e2f96823f6f33fd3e",
+     "bytes": 320000
+    },
+    {
+     "sha1": "4a65b32cf1a387ff31f8a368399d936921370cb9",
+     "bytes": 320000
+    },
+    {
+     "sha1": "f0574343f9cf05c0c74e13a246dab808fc442db7",
+     "bytes": 320000
+    },
+    {
+     "sha1": "b22d03f7d2c9398961ae05b3013e2962f809ac48",
+     "bytes": 320000
+    },
+    {
+     "sha1": "13019cf07407f8e5f68d602d0fed06fbd8cf381b",
+     "bytes": 320000
+    },
+    {
+     "sha1": "13d70a7db9e9d435392b1daae750648b6d27e987",
+     "bytes": 320000
+    },
+    {
+     "sha1": "4c14f83e2c53b4ad937f901ef64a799dfb701b91",
+     "bytes": 320000
+    },
+    {
+     "sha1": "44077212efd6abd26acc9dc8b616845511bab43b",
+     "bytes": 320000
+    },
+    {
+     "sha1": "193d688f7ab1fba36593fb3dab8dce94846018a9",
+     "bytes": 320000
+    },
+    {
+     "sha1": "df053f877c197417cb62691d2391a2f9c7e955a5",
+     "bytes": 320000
+    },
+    {
+     "sha1": "c7216af3be4a0f212a42326b012ced2cacce6dc6",
+     "bytes": 320000
+    },
+    {
+     "sha1": "d48e56b6e656b40efb7b7abb728b665f5100dc6e",
+     "bytes": 320000
+    },
+    {
+     "sha1": "4793b24a0e5fd4d071850f62df49ffc2757bcb19",
+     "bytes": 320000
+    },
+    {
+     "sha1": "2e9f63435916dca40f7d64c3a5913d9a281f4a15",
+     "bytes": 320000
+    },
+    {
+     "sha1": "2f88f29b7a2520e49d53b887d9db69a7fee6134f",
+     "bytes": 320000
+    },
+    {
+     "sha1": "3b2b76811cfe576ff0a0f939cf5d58d7729b4a6a",
+     "bytes": 320000
+    },
+    {
+     "sha1": "432f776ea3bc99e7e6f9d28317d6f4d9c553937b",
+     "bytes": 320000
+    },
+    {
+     "sha1": "7798c59dbe71ad692e9ac9d309f5569b0fe67f5c",
+     "bytes": 320000
+    },
+    {
+     "sha1": "068ee43655d1b914d738531835800c2364f2eead",
+     "bytes": 320000
+    },
+    {
+     "sha1": "3a6b71db61340f387b4a9b97194a091983980fea",
+     "bytes": 320000
+    },
+    {
+     "sha1": "998313fccfa96e251aac8881b3383c9ef68f972e",
+     "bytes": 320000
+    },
+    {
+     "sha1": "45ceeed831cb45dbab9147cec5988db64df1b796",
+     "bytes": 320000
+    },
+    {
+     "sha1": "cdc8c2aa1f4f82a0119f8b8632c56bc1e769d5b3",
+     "bytes": 320000
+    },
+    {
+     "sha1": "09a33ac635d8e494ce4aaf29f422f5318be3273f",
+     "bytes": 320000
+    },
+    {
+     "sha1": "6cdca06d89ba8734fb77df5f8510e61ffb4730fc",
+     "bytes": 320000
+    },
+    {
+     "sha1": "730d548e422e80cf65935e695a32ffdf8cd6f12c",
+     "bytes": 320000
+    },
+    {
+     "sha1": "56eb4c79c79c89a7ce9f7dd0bb4b01303d8f8197",
+     "bytes": 320000
+    },
+    {
+     "sha1": "941ea2f389b93e845d403b7cfb7a30cc0483783f",
+     "bytes": 320000
+    },
+    {
+     "sha1": "5d50f322e168852474e195d7d074e87f23b49603",
+     "bytes": 320000
+    },
+    {
+     "sha1": "cafc802d7422e4bad009f222c2b5a8305adeffa0",
+     "bytes": 320000
+    },
+    {
+     "sha1": "c5dc93ae3ede79b9014687f6df070d0c10fca8df",
+     "bytes": 320000
+    },
+    {
+     "sha1": "1ed5c43ecf84f08aed8763f4770def61e2be4c54",
+     "bytes": 320000
+    },
+    {
+     "sha1": "7adb89d8b586528faf1473c50b0df20479d0fe78",
+     "bytes": 320000
+    },
+    {
+     "sha1": "3f410e26028245315bb6c6b0d75b3e05e1b8846c",
+     "bytes": 320000
+    },
+    {
+     "sha1": "ac5f1d1c9277361251b0c93b4c8b5cfb0897e456",
+     "bytes": 320000
+    },
+    {
+     "sha1": "d869a589595aa124725ade4a26dba34a1487d35d",
+     "bytes": 320000
+    },
+    {
+     "sha1": "ce6092658915cf3eddcaeaa5cec1163fa456253c",
+     "bytes": 320000
+    },
+    {
+     "sha1": "5ccc802e51a7d6fb59b6c130f968621e2c465672",
+     "bytes": 197009
+    }
+   ]
   }
  },
  "projects": {
@@ -6140,42 +8429,30 @@
    "fonts/Inter[opsz,wght].ttf": "fonts/Inter[opsz,wght].ttf",
    "geo/esri_afg6.jpg": "geo/esri_afg6.jpg",
    "geo/esri_afg6.json": "geo/esri_afg6.json",
-   "geo/esri_afg6_grade.jpg": "geo/esri_afg6_grade.jpg",
    "geo/esri_afg7.jpg": "geo/esri_afg7.jpg",
    "geo/esri_afg7.json": "geo/esri_afg7.json",
-   "geo/esri_afg7_grade.jpg": "geo/esri_afg7_grade.jpg",
    "geo/esri_afg8.jpg": "geo/esri_afg8.jpg",
    "geo/esri_afg8.json": "geo/esri_afg8.json",
-   "geo/esri_afg8_grade.jpg": "geo/esri_afg8_grade.jpg",
    "geo/esri_asia5.jpg": "geo/esri_asia5.jpg",
    "geo/esri_asia5.json": "geo/esri_asia5.json",
    "geo/esri_asia6.jpg": "geo/esri_asia6.jpg",
    "geo/esri_asia6.json": "geo/esri_asia6.json",
-   "geo/esri_asia6_grade.jpg": "geo/esri_asia6_grade.jpg",
    "geo/esri_band10.jpg": "geo/esri_band10.jpg",
    "geo/esri_band10.json": "geo/esri_band10.json",
-   "geo/esri_band10_grade.jpg": "geo/esri_band10_grade.jpg",
    "geo/esri_ghazni10.jpg": "geo/esri_ghazni10.jpg",
    "geo/esri_ghazni10.json": "geo/esri_ghazni10.json",
-   "geo/esri_ghazni10_grade.jpg": "geo/esri_ghazni10_grade.jpg",
    "geo/esri_jalalabad10.jpg": "geo/esri_jalalabad10.jpg",
    "geo/esri_jalalabad10.json": "geo/esri_jalalabad10.json",
-   "geo/esri_jalalabad10_grade.jpg": "geo/esri_jalalabad10_grade.jpg",
    "geo/esri_kabul10.jpg": "geo/esri_kabul10.jpg",
    "geo/esri_kabul10.json": "geo/esri_kabul10.json",
-   "geo/esri_kabul10_grade.jpg": "geo/esri_kabul10_grade.jpg",
    "geo/esri_kabul9.jpg": "geo/esri_kabul9.jpg",
    "geo/esri_kabul9.json": "geo/esri_kabul9.json",
-   "geo/esri_kabul9_grade.jpg": "geo/esri_kabul9_grade.jpg",
    "geo/esri_kush10.jpg": "geo/esri_kush10.jpg",
    "geo/esri_kush10.json": "geo/esri_kush10.json",
-   "geo/esri_kush10_grade.jpg": "geo/esri_kush10_grade.jpg",
    "geo/esri_wakhan10.jpg": "geo/esri_wakhan10.jpg",
    "geo/esri_wakhan10.json": "geo/esri_wakhan10.json",
-   "geo/esri_wakhan10_grade.jpg": "geo/esri_wakhan10_grade.jpg",
    "geo/esri_wakhan9.jpg": "geo/esri_wakhan9.jpg",
    "geo/esri_wakhan9.json": "geo/esri_wakhan9.json",
-   "geo/esri_wakhan9_grade.jpg": "geo/esri_wakhan9_grade.jpg",
    "icons/custom_aluminium.png": "icons/custom_aluminium.png",
    "icons/custom_copper.png": "icons/custom_copper.png",
    "icons/custom_crystal.png": "icons/custom_crystal.png",
@@ -6625,27 +8902,20 @@
    "fonts/Inter[opsz,wght].ttf": "fonts/Inter[opsz,wght].ttf",
    "geo/esri_afg6.jpg": "geo/esri_afg6.jpg",
    "geo/esri_afg6.json": "geo/esri_afg6.json",
-   "geo/esri_afg6_grade.jpg": "geo/esri_afg6_grade.jpg",
    "geo/esri_afg7.jpg": "geo/esri_afg7.jpg",
    "geo/esri_afg7.json": "geo/esri_afg7.json",
-   "geo/esri_afg7_grade.jpg": "geo/esri_afg7_grade.jpg",
    "geo/esri_afg8.jpg": "geo/esri_afg8.jpg",
    "geo/esri_afg8.json": "geo/esri_afg8.json",
-   "geo/esri_afg8_grade.jpg": "geo/esri_afg8_grade.jpg",
    "geo/esri_asia5.jpg": "geo/esri_asia5.jpg",
    "geo/esri_asia5.json": "geo/esri_asia5.json",
    "geo/esri_asia6.jpg": "geo/esri_asia6.jpg",
    "geo/esri_asia6.json": "geo/esri_asia6.json",
-   "geo/esri_asia6_grade.jpg": "geo/esri_asia6_grade.jpg",
    "geo/esri_band10.jpg": "geo/esri_band10.jpg",
    "geo/esri_band10.json": "geo/esri_band10.json",
-   "geo/esri_band10_grade.jpg": "geo/esri_band10_grade.jpg",
    "geo/esri_kabul9.jpg": "geo/esri_kabul9.jpg",
    "geo/esri_kabul9.json": "geo/esri_kabul9.json",
-   "geo/esri_kabul9_grade.jpg": "geo/esri_kabul9_grade.jpg",
    "geo/esri_wakhan9.jpg": "geo/esri_wakhan9.jpg",
    "geo/esri_wakhan9.json": "geo/esri_wakhan9.json",
-   "geo/esri_wakhan9_grade.jpg": "geo/esri_wakhan9_grade.jpg",
    "icons/custom_copper.png": "icons/custom_copper.png",
    "icons/custom_crystal.png": "icons/custom_crystal.png",
    "icons/custom_drone.png": "icons/custom_drone.png",
@@ -7092,38 +9362,28 @@
    "fonts/Inter[opsz,wght].ttf": "fonts/Inter[opsz,wght].ttf",
    "geo/esri_arab7.jpg": "geo/esri_arab7.jpg",
    "geo/esri_arab7.json": "geo/esri_arab7.json",
-   "geo/esri_arab7_grade.jpg": "geo/esri_arab7_grade.jpg",
    "geo/esri_asia4.jpg": "geo/esri_asia4.jpg",
    "geo/esri_asia4.json": "geo/esri_asia4.json",
-   "geo/esri_asia4_grade.jpg": "geo/esri_asia4_grade.jpg",
    "geo/esri_asia5.jpg": "variants/india-long/geo/esri_asia5.jpg",
    "geo/esri_asia5.json": "variants/india-long/geo/esri_asia5.json",
-   "geo/esri_asia5_grade.jpg": "geo/esri_asia5_grade.jpg",
    "geo/esri_delhi10.jpg": "geo/esri_delhi10.jpg",
    "geo/esri_delhi10.json": "geo/esri_delhi10.json",
    "geo/esri_eurasia6.jpg": "geo/esri_eurasia6.jpg",
    "geo/esri_eurasia6.json": "geo/esri_eurasia6.json",
-   "geo/esri_eurasia6_grade.jpg": "geo/esri_eurasia6_grade.jpg",
    "geo/esri_ind5.jpg": "geo/esri_ind5.jpg",
    "geo/esri_ind5.json": "geo/esri_ind5.json",
-   "geo/esri_ind5_grade.jpg": "geo/esri_ind5_grade.jpg",
    "geo/esri_ind6.jpg": "geo/esri_ind6.jpg",
    "geo/esri_ind6.json": "geo/esri_ind6.json",
-   "geo/esri_ind6_grade.jpg": "geo/esri_ind6_grade.jpg",
    "geo/esri_ind7.jpg": "geo/esri_ind7.jpg",
    "geo/esri_ind7.json": "geo/esri_ind7.json",
-   "geo/esri_ind7_grade.jpg": "geo/esri_ind7_grade.jpg",
    "geo/esri_ind8.jpg": "geo/esri_ind8.jpg",
    "geo/esri_ind8.json": "geo/esri_ind8.json",
-   "geo/esri_ind8_grade.jpg": "geo/esri_ind8_grade.jpg",
    "geo/esri_ioc6.jpg": "geo/esri_ioc6.jpg",
    "geo/esri_ioc6.json": "geo/esri_ioc6.json",
-   "geo/esri_ioc6_grade.jpg": "geo/esri_ioc6_grade.jpg",
    "geo/esri_ladakh10.jpg": "geo/esri_ladakh10.jpg",
    "geo/esri_ladakh10.json": "geo/esri_ladakh10.json",
    "geo/esri_mumbai10.jpg": "geo/esri_mumbai10.jpg",
    "geo/esri_mumbai10.json": "geo/esri_mumbai10.json",
-   "geo/esri_mumbai10_grade.jpg": "geo/esri_mumbai10_grade.jpg",
    "geo/esri_south10.jpg": "geo/esri_south10.jpg",
    "geo/esri_south10.json": "geo/esri_south10.json",
    "geo/esri_thar10.jpg": "geo/esri_thar10.jpg",
@@ -7839,27 +10099,20 @@
    "fonts/Inter[opsz,wght].ttf": "fonts/Inter[opsz,wght].ttf",
    "geo/esri_dc8.jpg": "geo/esri_dc8.jpg",
    "geo/esri_dc8.json": "geo/esri_dc8.json",
-   "geo/esri_dc8_grade.jpg": "geo/esri_dc8_grade.jpg",
    "geo/esri_gulf8.jpg": "geo/esri_gulf8.jpg",
    "geo/esri_gulf8.json": "geo/esri_gulf8.json",
    "geo/esri_hormuz8.jpg": "geo/esri_hormuz8.jpg",
    "geo/esri_hormuz8.json": "geo/esri_hormuz8.json",
-   "geo/esri_hormuz8_grade.jpg": "geo/esri_hormuz8_grade.jpg",
    "geo/esri_hormuz9.jpg": "geo/esri_hormuz9.jpg",
    "geo/esri_hormuz9.json": "geo/esri_hormuz9.json",
-   "geo/esri_hormuz9_grade.jpg": "geo/esri_hormuz9_grade.jpg",
    "geo/esri_iran7.jpg": "geo/esri_iran7.jpg",
    "geo/esri_iran7.json": "geo/esri_iran7.json",
-   "geo/esri_iran7_grade.jpg": "geo/esri_iran7_grade.jpg",
    "geo/esri_me6.jpg": "geo/esri_me6.jpg",
    "geo/esri_me6.json": "geo/esri_me6.json",
-   "geo/esri_me6_grade.jpg": "geo/esri_me6_grade.jpg",
    "geo/esri_us5.jpg": "geo/esri_us5.jpg",
    "geo/esri_us5.json": "geo/esri_us5.json",
-   "geo/esri_us5_grade.jpg": "geo/esri_us5_grade.jpg",
    "geo/esri_us6.jpg": "geo/esri_us6.jpg",
    "geo/esri_us6.json": "geo/esri_us6.json",
-   "geo/esri_us6_grade.jpg": "geo/esri_us6_grade.jpg",
    "icons/custom_drone.png": "icons/custom_drone.png",
    "icons/custom_missile.png": "icons/custom_missile.png",
    "icons/custom_trap.png": "icons/custom_trap.png",
@@ -8117,5 +10370,8 @@
    "photos/meta.json": "photos/meta.json",
    "world_blue_marble.jpg": "world_blue_marble.jpg"
   }
- }
+ },
+ "total_parts": 592,
+ "chunked_files": 62,
+ "part_bytes": 320000
 }

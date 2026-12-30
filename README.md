@@ -14,7 +14,7 @@ materialises its `assets/` from this one repo — by a single command, locally o
 
 | category | files | size | what it is |
 |---|---:|---:|---|
-| satellite mosaic | 101 | 191.3 MB | Esri World Imagery mosaics z=4–10 (`esri_*.jpg` + `.json` bounds + `_grade.jpg` graded versions): `afg6–8`, `arab7`, `asia4–6`, `band10`, `dc8`, `delhi10`, `eurasia6`, `ghazni10`, `gulf8`, `hormuz8–9`, `ind5–8`, `ioc6`, `iran7`, `jalalabad10`, `kabul9–10`, `kush10`, `ladakh10`, `me6`, `mumbai10`, `south10`, `thar10`, `us5–6`, `wakhan9–10` |
+| satellite mosaic | 72 | 104.1 MB | Esri World Imagery mosaics z=4–10 (`esri_*.jpg` + `.json` bounds): `afg6–8`, `arab7`, `asia4–6`, `band10`, `dc8`, `delhi10`, `eurasia6`, `ghazni10`, `gulf8`, `hormuz8–9`, `ind5–8`, `ioc6`, `iran7`, `jalalabad10`, `kabul9–10`, `kush10`, `ladakh10`, `me6`, `mumbai10`, `south10`, `thar10`, `us5–6`, `wakhan9–10`. The graded `*_grade.jpg` versions are **not stored** — each film's `scripts/geo.py` regenerates them on first use from the plain mosaic |
 | space | 8 | 51.1 MB | NASA Blue Marble 4K + 20 MP texture, NASA cloud composite (`fair_clouds_4k.png`), NASA Earth-at-Night lights, Hubble M101 + M74, Hubble M101 16:9 plate (`variants/india-long/space/milkyway.jpg`), procedural galaxy plate (`space/milkyway.jpg`) |
 | borders | 2 | 5.4 MB | Natural Earth 1:50m countries + states/provinces GeoJSON |
 | icons | 366 | 9.1 MB | Tabler Icons (172), Twemoji (167 emoji/flag PNGs), custom series icons (10) |
@@ -23,8 +23,13 @@ materialises its `assets/` from this one repo — by a single command, locally o
 | fonts | 18 | 2.7 MB | `assets/fonts/`: Archivo Black, IBM Plex Mono, Inter; `assets/fonts_skill/`: the Edit Labs skill font pack (Archivo Narrow, Fraunces, Playfair Display, Permanent Marker + OFL licence texts) |
 | sfx | 13 | 0.9 MB | Edit Labs AI SFX kit: `pop`, `sub_boom`, `whoosh`, `swish`, `tique`, `papel`, `baque`, `glitch`, `chicote`, `clique`, `digitar`, `giz`, `obturador` |
 
-Total: **875 files, 276.6 MB**. Raw tile caches (`assets/geo/tiles_*`) and scratch folders are **not** stored — only
-the finished mosaics they were built into.
+Total: **846 files, 189.5 MB**. Raw tile caches (`assets/geo/tiles_*`), graded derivatives (`*_grade.jpg`) and scratch
+folders are **not** stored — only the finished mosaics they were built into.
+
+**Large files are stored in parts.** Because the link that filled the library had a ~65 s limit per HTTP request, every
+file larger than 320 KB is committed as `assets/<path>.part-000`, `.part-001`, … (62 files → 592 parts; 784 files are
+plain). `manifest.json` lists them under `"parts"` (sha1 + bytes each) and `tools/sync_assets.py` / `add_asset.py`
+join and split them transparently — you always see real files in the library and in your project.
 
 ### Variants
 
@@ -119,7 +124,7 @@ frames 8.7 GB + MP4 0.65 GB ≈ 9.5 GB. If a future film is longer, render it in
 
 ### `Verify asset library` — `.github/workflows/verify.yml`
 
-Runs on every push: `--list`, `--check` (all 875 sha1s) and a smoke test that syncs `india-long` into `/tmp` and
+Runs on every push: `--list`, `--check` (all 846 files incl. every part) and a smoke test that syncs `india-long` into `/tmp` and
 checks the mapped files and shims. Also runnable by hand.
 
 ## Rules for new films (established with india-long, apply to every upcoming video)

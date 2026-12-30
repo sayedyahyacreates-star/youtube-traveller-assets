@@ -1,0 +1,45 @@
+name: Verify asset library
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: List projects in manifest
+        run: python tools/sync_assets.py --list
+
+      - name: Verify every library file against manifest sha1
+        run: python tools/sync_assets.py --check
+
+      - name: Smoke test — sync india-long into a temp project and verify shims
+        run: |
+          set -e
+          rm -rf /tmp/smoke
+          python tools/sync_assets.py --project india-long --dest /tmp/smoke/india-long --verify
+          test -f /tmp/smoke/india-long/assets/geo/esri_ind7.jpg
+          test -f /tmp/smoke/india-long/assets/geo/esri_eurasia6.jpg
+          test -f /tmp/smoke/india-long/assets/geo/esri_ind8.jpg
+          test -f /tmp/smoke/india-long/assets/space/m101_3840.jpg
+          test ! -f /tmp/smoke/india-long/assets/geo/esri_ind7.jpg.part-000
+          test -f /tmp/smoke/.opencode/skills/motion-arquivo/motor/kit/sfx/pop.wav
+          test -f /tmp/smoke/.opencode/skills/motion-vox/fontes/ArchivoBlack-Regular.ttf
+          test -f /tmp/smoke/ukraine-war-short/assets/world_blue_marble.jpg
+          cmp /tmp/smoke/india-long/assets/geo/esri_asia5.jpg assets/variants/india-long/geo/esri_asia5.jpg
+          echo "second sync must be a no-op with zero conflicts"
+          python tools/sync_assets.py --project india-long --dest /tmp/smoke/india-long
+          echo "smoke OK"

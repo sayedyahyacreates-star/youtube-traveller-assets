@@ -1,0 +1,170 @@
+name: Render film (cloud)
+
+# Cloud render of a satellite-map film on a GitHub-hosted runner.
+# The film folder lives in this repo under projects/<name>/ (scripts + script.txt + audio/vo_raw.wav + optional ci/build.sh).
+# Assets are synced from this library server-side; the MP4 and sidecars are published to a GitHub Release.
+
+on:
+  workflow_dispatch:
+    inputs:
+      project:
+        description: "Film folder under projects/ (e.g. india-long)"
+        required: true
+        type: string
+      tag:
+        description: "Release tag (default: <project>-r<run_number>)"
+        required: false
+        type: string
+        default: ""
+      workers:
+        description: "Parallel render workers (GitHub runner has 4 cores)"
+        required: false
+        type: string
+        default: "4"
+      crf:
+        description: "libx264 CRF for the MP4 encode"
+        required: false
+        type: string
+        default: "19"
+      draft:
+        description: "Draft only: render frames and QA sheet, skip encode and release"
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: render-${{ inputs.project }}
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Free disk space and check runner
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL /usr/local/share/boost "$AGENT_TOOLSDIRECTORY" || true
+          df -h /
+          nproc
+          ffmpeg -version | head -1
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install Python dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install numpy opencv-python-headless pillow
+
+      - name: Resolve project paths and release tag
+        id: proj
+        run: |
+          P="${{ inputs.project }}"
+          if [ ! -d "projects/$P" ]; then
+            echo "::error::projects/$P not found in this repo (push the film folder first)"
+            exit 1
+          fi
+          TAG="${{ inputs.tag }}"
+          [ -n "$TAG" ] || TAG="$P-r${{ github.run_number }}"
+          echo "name=$P" >> "$GITHUB_OUTPUT"
+          echo "dir=projects/$P" >> "$GITHUB_OUTPUT"
+          echo "tag=$TAG" >> "$GITHUB_OUTPUT"
+          echo "project=$P tag=$TAG"
+
+      - name: Sync assets from shared library
+        run: python tools/sync_assets.py --project "${{ steps.proj.outputs.name }}" --dest "${{ steps.proj.outputs.dir }}"
+
+      - name: Build film (ci/build.sh or default pipeline)
+        env:
+          WORKERS: ${{ inputs.workers }}
+          CRF: ${{ inputs.crf }}
+          PROJECT: ${{ steps.proj.outputs.name }}
+          DIR: ${{ steps.proj.outputs.dir }}
+          DRAFT: ${{ inputs.draft }}
+        run: |
+          set -euo pipefail
+          cd "$DIR"
+          mkdir -p out time
+          if [ -f ci/build.sh ]; then
+            echo "== using ci/build.sh"
+            bash ci/build.sh
+          else
+            echo "== default pipeline"
+            python scripts/music.py
+            python scripts/make_cues.py
+            python scripts/audio_mix.py
+            python scripts/render.py --workers "$WORKERS"
+            if [ "$DRAFT" = "true" ]; then
+              echo "draft run: frames rendered, skipping encode/release"
+              tail -3 time/render.log 2>/dev/null || true
+            else
+              ffmpeg -y -framerate 30 -i frames/video/f_%05d.jpg -i audio/mix_master.wav \
+                -vf "scale=in_range=full:out_range=tv,format=yuv420p" \
+                -c:v libx264 -preset slow -crf "$CRF" -profile:v high -level 4.1 \
+                -x264-params colorprim=bt709:transfer=bt709:colormatrix=bt709:range=tv -color_range tv \
+                -c:a aac -b:a 320k -ar 48000 -shortest \
+                -movflags +faststart -r 30 \
+                -color_primaries bt709 -color_trc bt709 -colorspace bt709 "out/${PROJECT}.mp4"
+              python scripts/make_deliverables.py
+            fi
+          fi
+          echo "== outputs"; ls -la out/ || true
+          df -h /
+
+      - name: Remove scratch frames before publishing
+        if: always()
+        run: |
+          rm -rf "${{ steps.proj.outputs.dir }}/frames/video" || true
+          rm -rf "${{ steps.proj.outputs.dir }}/frames"/still_*.jpg "${{ steps.proj.outputs.dir }}/frames"/test_*.jpg || true
+          df -h /
+
+      - name: Publish GitHub Release (MP4 + sidecars)
+        if: ${{ !inputs.draft && success() }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ steps.proj.outputs.tag }}
+          DIR: ${{ steps.proj.outputs.dir }}
+          PROJECT: ${{ steps.proj.outputs.name }}
+        run: |
+          set -euo pipefail
+          shopt -s nullglob
+          FILES=()
+          for f in "$DIR"/out/*.mp4 "$DIR"/out/*.srt "$DIR"/out/*.md "$DIR"/README.md "$DIR"/time/qa_final.jpg; do
+            [ -f "$f" ] && FILES+=("$f")
+          done
+          if [ ${#FILES[@]} -eq 0 ]; then echo "::error::no deliverables found in $DIR/out"; exit 1; fi
+          printf '  %s\n' "${FILES[@]}"
+          NOTES="Cloud render of **$PROJECT** (run #${{ github.run_number }}, commit \`${GITHUB_SHA::7}\`).
+          Automated build on a GitHub-hosted runner; assets synced from the shared library; see README.md and out/SOURCES.md inside."
+          if ! gh release view "$TAG" -R "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            gh release create "$TAG" -R "$GITHUB_REPOSITORY" --title "$TAG" --notes "$NOTES"
+          fi
+          gh release upload "$TAG" "${FILES[@]}" -R "$GITHUB_REPOSITORY" --clobber
+          gh release view "$TAG" -R "$GITHUB_REPOSITORY" --json url,assets --jq '.url, (.assets[] | "  \(.name) \(.size) bytes")'
+
+      - name: Upload logs artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: logs-${{ inputs.project }}-${{ github.run_number }}
+          path: projects/**/time/*.log
+          if-no-files-found: ignore
+          retention-days: 14
+
+      - name: Upload QA sheet artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: qa-${{ inputs.project }}-${{ github.run_number }}
+          path: |
+            projects/*/time/qa_final.jpg
+            projects/*/out/*.srt
+            projects/*/out/*.md
+          if-no-files-found: ignore
+          retention-days: 14
