@@ -5,6 +5,14 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
+# The GitHub-hosted runner image does not ship ffmpeg; install it if missing.
+if ! command -v ffmpeg >/dev/null 2>&1; then
+  echo "== installing ffmpeg"
+  sudo apt-get update -qq
+  sudo apt-get install -y -qq ffmpeg >/dev/null
+fi
+ffmpeg -version | head -1
+
 WORKERS="${WORKERS:-4}"
 CRF="${CRF:-19}"
 X264="colorprim=bt709:transfer=bt709:colormatrix=bt709:range=tv:keyint=60:min-keyint=30"
