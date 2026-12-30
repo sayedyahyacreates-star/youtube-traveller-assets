@@ -146,7 +146,10 @@ Borders: Natural Earth. Globe: NASA Blue Marble, NASA clouds, NASA Earth at Nigh
 procedural illustration. Closing galaxy: Hubble image of the Pinwheel Galaxy M101 (NASA/ESA,
 STScI-PRC2006-10d, public domain, via WikiSky / Wikimedia Commons). Icons: Tabler Icons (MIT), Twemoji v14.0.2
 (CC-BY 4.0), plus custom icons. Flags: Twemoji (China, Afghanistan, Japan, South Korea, Vietnam, Singapore) +
-procedural simplified India flag. Type: Archivo Black, IBM Plex Mono, Inter (all SIL OFL 1.1).
+procedural simplified India flag. Type: titles/headings in Avenir Next Condensed + Avenir Next (Apple system
+fonts, rendered locally on macOS; not redistributed); Barlow Condensed (SIL OFL 1.1) stands in automatically when
+the Apple fonts are absent (Linux / cloud runner); captions and labels in Inter, IBM Plex Mono and Archivo Black
+(SIL OFL 1.1).
 
 ## Cloud & shared assets (2026-12-30)
 
@@ -167,6 +170,10 @@ procedural simplified India flag. Type: Archivo Black, IBM Plex Mono, Inter (all
   `china-long-r<N>` (`out/china-long.mp4`, `captions.srt`, `description.md`, `SOURCES.md`, `README.md`,
   `time/qa_final.jpg`). `ci/build.sh` renders two halves (0–312 s, 312–621.9 s), encodes and deletes each
   before the next, then stitches and muxes the final mix.
+- Typography: the Apple system faces Avenir Next Condensed / Avenir Next are used on macOS only and are not
+  redistributed. `scripts/core.py` falls back automatically (non-macOS or `CHINA_FONTS_OPEN=1`) to Barlow Condensed
+  Black / Bold (SIL OFL 1.1, `assets/fonts/BarlowCondensed-*.ttf`, in the library) + Inter — near-identical
+  condensed italic look, so the cloud build matches the local master.
 - Local scratch removed after delivery: `frames/`, `scripts/__pycache__`. `out/china-long.mp4` is kept locally
   (1.06 GB); `music/` and `audio/` scratch WAVs are regenerable from `audio/vo_raw.wav` + scripts.
   See `../CLOUD-WORKFLOW.md`.

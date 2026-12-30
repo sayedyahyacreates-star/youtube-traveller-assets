@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import math
+import os
 import sys
 from functools import lru_cache
 from pathlib import Path
@@ -98,28 +99,34 @@ def _font(face, size, weight=800):
         except Exception:
             pass
         return f
-    if face == "cond":
-        return ImageFont.truetype("/System/Library/Fonts/Avenir Next Condensed.ttc", size, index=9)
-    if face == "cond_h":
-        return ImageFont.truetype("/System/Library/Fonts/Avenir Next Condensed.ttc", size, index=8)
-    if face == "cond_bi":
-        return ImageFont.truetype("/System/Library/Fonts/Avenir Next Condensed.ttc", size, index=1)
-    if face == "cond_b":
-        return ImageFont.truetype("/System/Library/Fonts/Avenir Next Condensed.ttc", size, index=0)
-    if face == "cond_demi":
-        return ImageFont.truetype("/System/Library/Fonts/Avenir Next Condensed.ttc", size, index=2)
+    # Avenir Next / Avenir Next Condensed are macOS system fonts (not redistributable).
+    # On a machine without them (Linux cloud runner), or with CHINA_FONTS_OPEN=1, the
+    # open-licensed Barlow Condensed (SIL OFL 1.1) + Inter stand in with the same
+    # weights; the local macOS master keeps Avenir Next.
+    apple = Path("/System/Library/Fonts")
+    open_cond = os.environ.get("CHINA_FONTS_OPEN") == "1" or not (apple / "Avenir Next Condensed.ttc").exists()
+    if face in ("cond", "cond_h", "cond_bi", "cond_b", "cond_demi"):
+        if open_cond:
+            fmap = {"cond": "BarlowCondensed-BlackItalic.ttf", "cond_h": "BarlowCondensed-Black.ttf",
+                    "cond_bi": "BarlowCondensed-BoldItalic.ttf", "cond_b": "BarlowCondensed-Bold.ttf",
+                    "cond_demi": "BarlowCondensed-SemiBold.ttf"}
+            return ImageFont.truetype(str(FONT_DIR / fmap[face]), size)
+        idx = {"cond": 9, "cond_h": 8, "cond_bi": 1, "cond_b": 0, "cond_demi": 2}[face]
+        return ImageFont.truetype(str(apple / "Avenir Next Condensed.ttc"), size, index=idx)
     if face == "archivo":
         return ImageFont.truetype(str(FONT_DIR / "ArchivoBlack-Regular.ttf"), size)
     if face == "mono":
         return ImageFont.truetype(str(FONT_DIR / "IBMPlexMono-Medium.ttf"), size)
-    if face == "av":
-        return ImageFont.truetype("/System/Library/Fonts/Avenir Next.ttc", size, index=0)
-    if face == "av_demi":
-        return ImageFont.truetype("/System/Library/Fonts/Avenir Next.ttc", size, index=2)
-    if face == "av_med":
-        return ImageFont.truetype("/System/Library/Fonts/Avenir Next.ttc", size, index=5)
-    if face == "av_bi":
-        return ImageFont.truetype("/System/Library/Fonts/Avenir Next.ttc", size, index=3)
+    if face in ("av", "av_demi", "av_med", "av_bi"):
+        if open_cond or not (apple / "Avenir Next.ttc").exists():
+            f = ImageFont.truetype(str(FONT_DIR / "Inter[opsz,wght].ttf"), size)
+            try:
+                f.set_variation_by_axes([32, {"av": 700, "av_demi": 600, "av_med": 500, "av_bi": 600}[face]])
+            except Exception:
+                pass
+            return f
+        idx = {"av": 0, "av_demi": 2, "av_med": 5, "av_bi": 3}[face]
+        return ImageFont.truetype(str(apple / "Avenir Next.ttc"), size, index=idx)
     raise KeyError(face)
 
 

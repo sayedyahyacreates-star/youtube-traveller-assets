@@ -4,14 +4,49 @@
  "branch": "main",
  "built": "2026-12-30",
  "note": "Shared reusable asset library for the YouTube Traveller satellite-map films. Maintain with tools/add_asset.py (never edit by hand). Files larger than part_bytes are stored as assets/<path>.part-NNN and joined automatically by tools/sync_assets.py. Derived geo/*_grade.jpg files are not stored: scripts/geo.py regenerates them from the plain mosaic.",
- "total_files": 846,
- "total_bytes": 189476477,
+ "total_files": 852,
+ "total_bytes": 190035810,
  "files": {
   "fonts/ArchivoBlack-Regular.ttf": {
    "sha1": "fe9f8f64a6ca450a1196a3f08c3986f42f22a905",
    "bytes": 90988,
    "category": "font",
    "source": "Google Fonts (Archivo Black, IBM Plex Mono, Inter)",
+   "licence": "SIL Open Font License 1.1"
+  },
+  "fonts/BarlowCondensed-Black.ttf": {
+   "sha1": "1d8beedd39c7b89174017592a2573cc24b5d29c2",
+   "bytes": 110828,
+   "category": "font",
+   "source": "Barlow Condensed — The Barlow Project Authors (Google Fonts, github.com/jpt/barlow)",
+   "licence": "SIL Open Font License 1.1"
+  },
+  "fonts/BarlowCondensed-BlackItalic.ttf": {
+   "sha1": "f5fcb16580ac237dd2aeb6f32ef69237d67b0735",
+   "bytes": 112592,
+   "category": "font",
+   "source": "Barlow Condensed — The Barlow Project Authors (Google Fonts, github.com/jpt/barlow)",
+   "licence": "SIL Open Font License 1.1"
+  },
+  "fonts/BarlowCondensed-Bold.ttf": {
+   "sha1": "5cd05c03686a635d32e78e5ddbdb4b18c7fb206a",
+   "bytes": 109912,
+   "category": "font",
+   "source": "Barlow Condensed — The Barlow Project Authors (Google Fonts, github.com/jpt/barlow)",
+   "licence": "SIL Open Font License 1.1"
+  },
+  "fonts/BarlowCondensed-BoldItalic.ttf": {
+   "sha1": "6a7c6b2b211dcffafcc703291c35b58f33c57250",
+   "bytes": 112196,
+   "category": "font",
+   "source": "Barlow Condensed — The Barlow Project Authors (Google Fonts, github.com/jpt/barlow)",
+   "licence": "SIL Open Font License 1.1"
+  },
+  "fonts/BarlowCondensed-SemiBold.ttf": {
+   "sha1": "3ee10e25a4f8ebbc8c00fa79bf790f5816c519d5",
+   "bytes": 109428,
+   "category": "font",
+   "source": "Barlow Condensed — The Barlow Project Authors (Google Fonts, github.com/jpt/barlow)",
    "licence": "SIL Open Font License 1.1"
   },
   "fonts/IBMPlexMono-Medium.ttf": {
@@ -41,6 +76,13 @@
      "bytes": 236576
     }
    ]
+  },
+  "fonts/OFL-BarlowCondensed.txt": {
+   "sha1": "d0dbf6e88cdad08b4270220f0c92fbd7c9fc1c6b",
+   "bytes": 4377,
+   "category": "font",
+   "source": "Barlow Condensed — The Barlow Project Authors (Google Fonts, github.com/jpt/barlow)",
+   "licence": "SIL Open Font License 1.1"
   },
   "fonts_skill/ArchivoBlack-Regular.ttf": {
    "sha1": "fe9f8f64a6ca450a1196a3f08c3986f42f22a905",
@@ -9358,8 +9400,14 @@
   },
   "china-long": {
    "fonts/ArchivoBlack-Regular.ttf": "fonts/ArchivoBlack-Regular.ttf",
+   "fonts/BarlowCondensed-Black.ttf": "fonts/BarlowCondensed-Black.ttf",
+   "fonts/BarlowCondensed-BlackItalic.ttf": "fonts/BarlowCondensed-BlackItalic.ttf",
+   "fonts/BarlowCondensed-Bold.ttf": "fonts/BarlowCondensed-Bold.ttf",
+   "fonts/BarlowCondensed-BoldItalic.ttf": "fonts/BarlowCondensed-BoldItalic.ttf",
+   "fonts/BarlowCondensed-SemiBold.ttf": "fonts/BarlowCondensed-SemiBold.ttf",
    "fonts/IBMPlexMono-Medium.ttf": "fonts/IBMPlexMono-Medium.ttf",
    "fonts/Inter[opsz,wght].ttf": "fonts/Inter[opsz,wght].ttf",
+   "fonts/OFL-BarlowCondensed.txt": "fonts/OFL-BarlowCondensed.txt",
    "geo/esri_asia4.jpg": "geo/esri_asia4.jpg",
    "geo/esri_asia4.json": "geo/esri_asia4.json",
    "geo/esri_asia5.jpg": "geo/esri_asia5.jpg",
