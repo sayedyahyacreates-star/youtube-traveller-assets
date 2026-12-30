@@ -39,7 +39,7 @@ jobs:
           test -f /tmp/smoke/.opencode/skills/motion-arquivo/motor/kit/sfx/pop.wav
           test -f /tmp/smoke/.opencode/skills/motion-vox/fontes/ArchivoBlack-Regular.ttf
           test -f /tmp/smoke/ukraine-war-short/assets/world_blue_marble.jpg
-          cmp /tmp/smoke/india-long/assets/geo/esri_asia5.jpg assets/variants/india-long/geo/esri_asia5.jpg
+          cat assets/variants/india-long/geo/esri_asia5.jpg.part-* | cmp - /tmp/smoke/india-long/assets/geo/esri_asia5.jpg
           echo "second sync must be a no-op with zero conflicts"
           python tools/sync_assets.py --project india-long --dest /tmp/smoke/india-long
           echo "smoke OK"
