@@ -51,10 +51,10 @@ rm -rf frames/video
 
 echo "== 5. stitch + mux final mix"
 printf "file '_part1.mp4'\nfile '_part2.mp4'\n" > out/_list.txt
-# alimiter (peak ceiling −1.4 dBFS, no auto-level) keeps the AAC-decoded true peak at −1.2 dBFS
+# alimiter (peak ceiling −2.2 dBFS, no auto-level) keeps the AAC-decoded true peak below −1.2 dBFS
 ffmpeg -v error -y -f concat -safe 0 -i out/_list.txt -i audio/mix_master.wav \
   -map 0:v:0 -map 1:a:0 -c:v copy \
-  -af "alimiter=limit=0.85:attack=1:release=40:level=disabled" \
+  -af "alimiter=limit=0.78:attack=1:release=40:level=disabled" \
   -c:a aac -b:a 320k -ar 48000 -t 661.0 -movflags +faststart out/uzebistan-long.mp4
 rm -f out/_part1.mp4 out/_part2.mp4 out/_list.txt
 
