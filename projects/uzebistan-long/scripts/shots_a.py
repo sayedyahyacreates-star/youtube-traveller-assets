@@ -24,17 +24,9 @@ GOLD_CORE = (255, 246, 210)
 
 # ================================================================== S01 0.00–7.98  space -> tilted wide map -> UZBEKISTAN
 def s01_open(t, lt):
-    if t < 2.08:
-        return sp.space_intro(t)
-    prog = sm(t, 2.08, 3.05)
-    cam = Cam(lon=64.6, lat=41.8, z=5.30)
-    fr = mapshot("uzb5", cam, GOLD_MAP, dark=0.10, l=0.86, lf=0.56, t=0.30, b=0.44, prog=prog,
-                 border_alpha=0.24, clouds=0.85, cloud_t=t, cloud_amt=0.12, cloud_zoom=2.7,
-                 cloud_lon=64.6, cloud_lat=41.8)
-    if t < 2.38:
-        a = sp.space_intro(t)
-        w = sm(t, 2.08, 2.38)
-        fr = (a.astype(np.float32) * (1 - w) + fr.astype(np.float32) * w).astype(np.uint8)
+    # One continuous perspective flight from space to a tilted 3D satellite view of Uzbekistan —
+    # no cut, no crossfade, no flattening to 2D.
+    fr = sp.space_intro(t)
     kicker(fr, "A COUNTRY SITTING ON", 96, 162, t, 2.30, size=28)
     words(fr, "UZBEKISTAN", 90, 308, t, 2.52, stagger=0.07, size=172, col=WHITE)
     tag(fr, "GOLD RESERVES", 150, 470, t, 3.42, col=GOLD, size=36, icon="custom_goldbar", anchor="lm")
@@ -44,9 +36,8 @@ def s01_open(t, lt):
 
 # ================================================================== S02 7.98–11.54  natural gas
 def s02_gas(t, lt):
-    cam = wcam(lon=63.4, lat=42.6, z=5.30, cx=1180, cy=560)
-    fr = mapshot("uzb5", cam, GOLD_MAP, dark=0.12, l=0.86, lf=0.56, t=0.25, b=0.44, border_alpha=0.24,
-                 clouds=0.85, cloud_t=t, cloud_amt=0.12, cloud_zoom=2.7)
+    # Same tilted 3D camera as the end of S01: continuous flight, no cut.
+    fr = sp.intro_earth(t)
     kicker(fr, "AND HOLDING VAST STORES OF", 96, 300, t, 7.99, size=28)
     tag(fr, "NATURAL GAS", 150, 412, t, 8.02, col=ICE_C, size=48, icon="tab_flame", anchor="lm")
     line_in(fr, "PROVEN RESERVES IN THE GROUND", 152, 492, t, 8.55, size=27, col=(214, 232, 250), t1=11.4)
@@ -61,7 +52,7 @@ NEIGH5 = ["Kazakhstan", "Kyrgyzstan", "Tajikistan", "Turkmenistan", "Afghanistan
 
 
 def s03_cross(t, lt):
-    fr, gc = gshot(t, CROSS_KEYS, phase=0.3, s=0.9, scale=0.6)
+    fr, gc = gshot(t, CROSS_KEYS, phase=0.3, s=0.9, scale=1.0)
     globe_country(fr, gc, "Uzbekistan", col=GOLD, fill_a=0.22, line_w=4.2, glow=12, core=GOLD_CORE)
     # surrounding landlocked neighbours
     pn = sm(t, 15.75, 16.75)
@@ -90,7 +81,7 @@ DOUBLY_KEYS = [(20.73, 49.0, 38.5, 404.0, 1190.0, 552.0, 0.0),
 
 
 def s04_doubly(t, lt):
-    fr, gc = gshot(t, DOUBLY_KEYS, phase=0.2, s=0.9, scale=0.6)
+    fr, gc = gshot(t, DOUBLY_KEYS, phase=0.2, s=0.9, scale=1.0)
     globe_country(fr, gc, "Uzbekistan", col=GOLD, fill_a=0.22, line_w=4.0, glow=11, core=GOLD_CORE)
     # pulse rings on the only two doubly landlocked states
     for (lon, lat, col, t0) in [(64.6, 41.6, GOLD, 21.7), (9.52, 47.14, VIOLET, 22.2)]:
@@ -118,7 +109,7 @@ LIECH_KEYS = [(30.81, 12.5, 47.2, 404.0, 1170.0, 552.0, 0.0),
 
 
 def s05_liech(t, lt):
-    fr, gc = gshot(t, LIECH_KEYS, phase=0.6, s=0.9, scale=0.6, n_sats=1)
+    fr, gc = gshot(t, LIECH_KEYS, phase=0.6, s=0.9, scale=1.0, n_sats=1)
     for nm in ("Switzerland", "Austria"):
         globe_country(fr, gc, nm, col=ICE_C, line_w=2.0, glow=5, alpha=0.55, core=(230, 244, 255))
     x, y = gc.project(VADUZ[0], VADUZ[1])
@@ -142,7 +133,7 @@ UZB_KEYS = [(33.65, 58.0, 37.5, 560.0, 1260.0, 552.0, 0.0),
 
 
 def s06_uzbek(t, lt):
-    fr, gc = gshot(t, UZB_KEYS, phase=0.1, s=0.9, scale=0.6)
+    fr, gc = gshot(t, UZB_KEYS, phase=0.1, s=0.9, scale=1.0)
     globe_country(fr, gc, "Uzbekistan", col=GOLD, fill_a=0.24, line_w=4.4, glow=12, core=GOLD_CORE)
     for nm in NEIGH5:
         globe_country(fr, gc, nm, col=ICE_C, line_w=1.8, glow=4, alpha=0.45, core=(224, 242, 255))
@@ -164,7 +155,7 @@ SILK_KEYS = [(42.27, 62.0, 33.0, 372.0, 1130.0, 552.0, 0.0),
 
 
 def s07_silk(t, lt):
-    fr, gc = gshot(t, SILK_KEYS, phase=0.45, s=0.9, scale=0.6)
+    fr, gc = gshot(t, SILK_KEYS, phase=0.45, s=0.9, scale=1.0)
     globe_country(fr, gc, "Uzbekistan", col=GOLD, fill_a=0.24, line_w=4.0, glow=11, core=GOLD_CORE)
     # hubs
     glabel(fr, gc, SAMARKAND[0], SAMARKAND[1], t, 44.75, 53.0, "SAMARKAND", col=GOLD, size=27, dx=54, dy=-112)

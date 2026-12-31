@@ -36,7 +36,9 @@ scripts/
   scenekit.py     palette, cards, pins, bars, dot grids, grades, snow
   kit.py          icons, chips, flags, flashes, sparks
   captions.py     word-synced landscape captions over time/phrases.json + time/words_aligned.json
-  space.py        space_frame, globe_fly, space_intro, render_globe, orbit_sats, outro_map, space_outro (OUT_START 652.00)
+  earth3d.py      high-resolution perspective 3D Earth camera (NASA Blue Marble hi-res + Esri mosaic)
+  intro_outro.py  continuous space -> tilted-3D country flight, real 3D orbits, CTA Earth & outro
+  space.py        starfield, full-res globe renderer, 3D satellite orbits, re-exports intro_outro (OUT_START 652.00)
   gkit.py         globe + map helpers (ck, mcam, globe cam, orbit sats, garc, glabel, brand_line) + ev() registry
   lkit.py         landscape scene vocabulary (kicker/head/line_in/counter/tag/panel/tile/arc/apop/badge/ripple/checkrow/row_card)
   shotkit.py      map helpers (poly_ll, arrow_ll, hl, pulse_pt, halo_pt, mapshot, moon_disc)
@@ -99,6 +101,10 @@ rm -rf frames/video out/_part1.mp4 out/_part2.mp4 out/_list.txt
 
 ## Look & rules
 
+- Continuous perspective camera: `earth3d.EarthCam` + `intro_outro.INTRO_KEYS` fly from space to an oblique
+  tilted-3D satellite view without cuts or crossfades; high-resolution `world_blue_marble_hi.png` (3840×1920)
+  rendered at full 1920×1080 with Lanczos sampling; satellites on physically projected 3D circular orbits
+  with limb occultation and distance fade. See `../SERIES-RULES.md` §2.
 - Real Esri mosaics only, 11 used on screen: `uzb5`, `uzb7`, `tashkent11`, `samarkand11`, `bukhara11`,
   `fergana9`, `aral9`, `aral10`, `kyzylkum8`, `muruntau12`, `tianshan8` (z = 5–12).
 - Natural, true-to-life satellite world: coloured clouds drift over the map and the globe, satellites are visible

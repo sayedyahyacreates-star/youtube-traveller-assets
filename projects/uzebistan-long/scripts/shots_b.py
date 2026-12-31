@@ -29,7 +29,7 @@ INLAND_KEYS = [(133.89, 52.0, 36.0, 386.0, 1180.0, 552.0, 0.0),
 
 
 def s15_inland(t, lt):
-    fr, gc = gshot(t, INLAND_KEYS, phase=0.35, s=0.9, scale=0.6)
+    fr, gc = gshot(t, INLAND_KEYS, phase=0.35, s=0.9, scale=1.0)
     globe_country(fr, gc, "Uzbekistan", col=GOLD, fill_a=0.22, line_w=4.0, glow=11, core=GOLD_CORE)
     # pulse at the heart of the landmass
     if t >= 136.3:

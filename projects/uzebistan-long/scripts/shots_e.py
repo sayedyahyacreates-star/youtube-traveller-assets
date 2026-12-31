@@ -64,7 +64,7 @@ BRIDGE_KEYS = [(557.31, 60.0, 39.0, 412.0, 1260.0, 550.0, 0.0),
 
 
 def s47_bridge(t, lt):
-    fr, gc = gshot(t, BRIDGE_KEYS, phase=0.65, s=0.9, scale=0.6)
+    fr, gc = gshot(t, BRIDGE_KEYS, phase=0.65, s=0.9, scale=1.0)
     globe_country(fr, gc, "Uzbekistan", col=GOLD, fill_a=0.24, line_w=4.2, glow=12, core=GOLD_CORE)
     look = sm(t, 560.8, 561.7) * (1 - sm(t, 568.2, 569.2))
     if look > 0.004:
@@ -88,7 +88,7 @@ CORR_KEYS = [(574.73, 72.0, 36.0, 424.0, 1265.0, 548.0, 0.0),
 
 
 def s48_corridors(t, lt):
-    fr, gc = gshot(t, CORR_KEYS, phase=0.85, s=0.9, scale=0.6)
+    fr, gc = gshot(t, CORR_KEYS, phase=0.85, s=0.9, scale=1.0)
     globe_country(fr, gc, "Uzbekistan", col=GOLD, fill_a=0.24, line_w=4.2, glow=12, core=GOLD_CORE)
     # conceptual dashed corridors (illustrative only)
     garc(fr, gc, TASHKENT, XI_AN, bend=0.18, col=GOLD, t=t, t0=580.7, dur=1.0, w=4.6, arrow=True, gain=-8.0,
@@ -207,8 +207,7 @@ def s51_final(t, lt):
 
 # ================================================================== S52 637.71–652.00  CTA
 def s52_cta(t, lt):
-    cam = mcam("uzb5", 64.6, 41.4, 5.30)
-    fr = mapshot("uzb5", cam, None, dark=0.86, border_alpha=0.05, clouds=0.5, cloud_t=t, cloud_amt=0.05, cloud_zoom=2.3)
+    fr = sp.cta_earth(t)
     kicker(fr, "SHARE YOUR THOUGHTS IN THE COMMENTS BELOW", 96, 152, t, 637.9, size=28)
     kicker(fr, "AND THE NEXT VIDEO IS ABOUT", 96, 236, t, 639.95, size=27, col=GOLD)
     words(fr, "YOUR COUNTRY", 92, 430, t, 640.45, stagger=0.10, size=196, max_w=1280, col=WHITE)

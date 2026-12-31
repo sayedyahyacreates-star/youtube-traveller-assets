@@ -4,8 +4,8 @@
  "branch": "main",
  "built": "2026-12-30",
  "note": "Shared reusable asset library for the YouTube Traveller satellite-map films. Maintain with tools/add_asset.py (never edit by hand). Files larger than part_bytes are stored as assets/<path>.part-NNN and joined automatically by tools/sync_assets.py. Derived geo/*_grade.jpg files are not stored: scripts/geo.py regenerates them from the plain mosaic.",
- "total_files": 874,
- "total_bytes": 213973893,
+ "total_files": 875,
+ "total_bytes": 219243838,
  "files": {
   "fonts/ArchivoBlack-Regular.ttf": {
    "sha1": "fe9f8f64a6ca450a1196a3f08c3986f42f22a905",
@@ -18,35 +18,35 @@
    "sha1": "1d8beedd39c7b89174017592a2573cc24b5d29c2",
    "bytes": 110828,
    "category": "font",
-   "source": "Barlow Condensed \u2014 The Barlow Project Authors (Google Fonts, github.com/jpt/barlow)",
+   "source": "Barlow Condensed — The Barlow Project Authors (Google Fonts, github.com/jpt/barlow)",
    "licence": "SIL Open Font License 1.1"
   },
   "fonts/BarlowCondensed-BlackItalic.ttf": {
    "sha1": "f5fcb16580ac237dd2aeb6f32ef69237d67b0735",
    "bytes": 112592,
    "category": "font",
-   "source": "Barlow Condensed \u2014 The Barlow Project Authors (Google Fonts, github.com/jpt/barlow)",
+   "source": "Barlow Condensed — The Barlow Project Authors (Google Fonts, github.com/jpt/barlow)",
    "licence": "SIL Open Font License 1.1"
   },
   "fonts/BarlowCondensed-Bold.ttf": {
    "sha1": "5cd05c03686a635d32e78e5ddbdb4b18c7fb206a",
    "bytes": 109912,
    "category": "font",
-   "source": "Barlow Condensed \u2014 The Barlow Project Authors (Google Fonts, github.com/jpt/barlow)",
+   "source": "Barlow Condensed — The Barlow Project Authors (Google Fonts, github.com/jpt/barlow)",
    "licence": "SIL Open Font License 1.1"
   },
   "fonts/BarlowCondensed-BoldItalic.ttf": {
    "sha1": "6a7c6b2b211dcffafcc703291c35b58f33c57250",
    "bytes": 112196,
    "category": "font",
-   "source": "Barlow Condensed \u2014 The Barlow Project Authors (Google Fonts, github.com/jpt/barlow)",
+   "source": "Barlow Condensed — The Barlow Project Authors (Google Fonts, github.com/jpt/barlow)",
    "licence": "SIL Open Font License 1.1"
   },
   "fonts/BarlowCondensed-SemiBold.ttf": {
    "sha1": "3ee10e25a4f8ebbc8c00fa79bf790f5816c519d5",
    "bytes": 109428,
    "category": "font",
-   "source": "Barlow Condensed \u2014 The Barlow Project Authors (Google Fonts, github.com/jpt/barlow)",
+   "source": "Barlow Condensed — The Barlow Project Authors (Google Fonts, github.com/jpt/barlow)",
    "licence": "SIL Open Font License 1.1"
   },
   "fonts/IBMPlexMono-Medium.ttf": {
@@ -81,7 +81,7 @@
    "sha1": "d0dbf6e88cdad08b4270220f0c92fbd7c9fc1c6b",
    "bytes": 4377,
    "category": "font",
-   "source": "Barlow Condensed \u2014 The Barlow Project Authors (Google Fonts, github.com/jpt/barlow)",
+   "source": "Barlow Condensed — The Barlow Project Authors (Google Fonts, github.com/jpt/barlow)",
    "licence": "SIL Open Font License 1.1"
   },
   "fonts_skill/ArchivoBlack-Regular.ttf": {
@@ -228,7 +228,7 @@
    "bytes": 1592901,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md",
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md",
    "parts": [
     {
      "sha1": "520c458d68223832107e3265192f2e712ec3c9be",
@@ -257,14 +257,14 @@
    "bytes": 183,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md"
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
   },
   "geo/esri_afg7.jpg": {
    "sha1": "ad4ee7da752f7f86730e923c0609451f5fb72b5e",
    "bytes": 2904050,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md",
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md",
    "parts": [
     {
      "sha1": "a43e828621909d688a1d4bdc277c356626004aff",
@@ -313,14 +313,14 @@
    "bytes": 183,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md"
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
   },
   "geo/esri_afg8.jpg": {
    "sha1": "d70bf7d56d4d4f74d16a04f22f6cc0cd41f36c29",
    "bytes": 7354117,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md",
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md",
    "parts": [
     {
      "sha1": "5efdfaf96ee6dfe1b8bc180147e48845620ecbac",
@@ -421,14 +421,14 @@
    "bytes": 186,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md"
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
   },
   "geo/esri_arab7.jpg": {
    "sha1": "65c97124c9de17728266feb0b68b8a31cef95a82",
    "bytes": 4457870,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md",
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md",
    "parts": [
     {
      "sha1": "dd6dd1937dd432f44e0f211e34a9600d62da0b7f",
@@ -493,14 +493,102 @@
    "bytes": 183,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md"
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
+  },
+  "geo/esri_aral10.jpg": {
+   "sha1": "22c036d535950b3b8c94f6e16ade34c2142dd9d4",
+   "bytes": 2878756,
+   "category": "satellite mosaic",
+   "source": "Esri World Imagery (built server-side)",
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md",
+   "parts": [
+    {
+     "sha1": "8bf1dc316b23ac623d05f19965a32177e3ffc5bb",
+     "bytes": 320000
+    },
+    {
+     "sha1": "e77b685cb25f1697b835ef331fba70ba63e197b8",
+     "bytes": 320000
+    },
+    {
+     "sha1": "00c44b9648fc6bc28d86be8d716f0933fb16acf9",
+     "bytes": 320000
+    },
+    {
+     "sha1": "78a7d06d60ae8d48ddb1efd834393cb763578f56",
+     "bytes": 320000
+    },
+    {
+     "sha1": "95085f180b60db4d22b2f572a763560b95084c1c",
+     "bytes": 320000
+    },
+    {
+     "sha1": "cefba35a0e03310e56833e7be3eb3195d14e3eee",
+     "bytes": 320000
+    },
+    {
+     "sha1": "22fcff44dfe047e85c6ddd6040e9890a570c4a93",
+     "bytes": 320000
+    },
+    {
+     "sha1": "ec00ce46732d721a2d22ddc002657eccb243438a",
+     "bytes": 320000
+    },
+    {
+     "sha1": "b605616139a485423597f12ee5f57d9b109d988d",
+     "bytes": 318756
+    }
+   ]
+  },
+  "geo/esri_aral10.json": {
+   "sha1": "146fd24e2c79a776b168a981d3a3820baa2dda07",
+   "bytes": 190,
+   "category": "satellite mosaic",
+   "source": "Esri World Imagery (built server-side)",
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
+  },
+  "geo/esri_aral9.jpg": {
+   "sha1": "060f610355d5df6cd33780c441bdf35451e6426c",
+   "bytes": 1316829,
+   "category": "satellite mosaic",
+   "source": "Esri World Imagery (built server-side)",
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md",
+   "parts": [
+    {
+     "sha1": "4e15dd32be864e9d95b69128384cbd0fd92bec94",
+     "bytes": 320000
+    },
+    {
+     "sha1": "b3c10223bb3c555ddcf4582edc24496cc9ee3c2c",
+     "bytes": 320000
+    },
+    {
+     "sha1": "1f95db57be5eb6af91ca9c28b5da70a8a3c3f641",
+     "bytes": 320000
+    },
+    {
+     "sha1": "f3edbdff6839a3a30a42ff6fe49a2fbf11c8c538",
+     "bytes": 320000
+    },
+    {
+     "sha1": "013663ce89b70e09a8f12d23f522e669ebd798c2",
+     "bytes": 36829
+    }
+   ]
+  },
+  "geo/esri_aral9.json": {
+   "sha1": "d713735013c5d713237d9f8dbe8ed8877e09ff05",
+   "bytes": 188,
+   "category": "satellite mosaic",
+   "source": "Esri World Imagery (built server-side)",
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
   },
   "geo/esri_asia4.jpg": {
    "sha1": "948b6747c85e40173a16117894f4b7c2502aeccf",
    "bytes": 510671,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md",
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md",
    "parts": [
     {
      "sha1": "abb248fb29cf7b2f2b1ad22f641a0fd313e99f35",
@@ -517,14 +605,14 @@
    "bytes": 183,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md"
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
   },
   "geo/esri_asia5.jpg": {
    "sha1": "2de4aa59bcde0f87a4b50163164ab495156897b7",
    "bytes": 1187135,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md",
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md",
    "parts": [
     {
      "sha1": "842ed2f638fbf6ead9d7593adce102bede8759cb",
@@ -549,14 +637,14 @@
    "bytes": 183,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md"
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
   },
   "geo/esri_asia6.jpg": {
    "sha1": "baf2b0451c54f5569d5a18950136d7621c96b4d9",
    "bytes": 2767516,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md",
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md",
    "parts": [
     {
      "sha1": "c6d2174cd03894f8cf32d3c634aadbbdd39e9931",
@@ -601,14 +689,14 @@
    "bytes": 184,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md"
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
   },
   "geo/esri_band10.jpg": {
    "sha1": "54104fabc6f63f851d7616a8b308989f72050415",
    "bytes": 352535,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md",
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md",
    "parts": [
     {
      "sha1": "87863a3b04dd30d43b9fe0a067298d712d143e71",
@@ -625,14 +713,62 @@
    "bytes": 191,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md"
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
+  },
+  "geo/esri_bukhara11.jpg": {
+   "sha1": "599d1055b8d054b019bee36d762911cd09c750da",
+   "bytes": 2398180,
+   "category": "satellite mosaic",
+   "source": "Esri World Imagery (built server-side)",
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md",
+   "parts": [
+    {
+     "sha1": "915131dfdb31ddca7699f1793637da5791686bbf",
+     "bytes": 320000
+    },
+    {
+     "sha1": "766c35ec7a158a7ae0c2e756000f4e7da19e420b",
+     "bytes": 320000
+    },
+    {
+     "sha1": "366f4addc347f8b54568f5327068e5c81354e884",
+     "bytes": 320000
+    },
+    {
+     "sha1": "e1cb688b1f60be58cada82b5b25c803064d24972",
+     "bytes": 320000
+    },
+    {
+     "sha1": "36c9aab358049a8de6dbd5e3994866a87973d12a",
+     "bytes": 320000
+    },
+    {
+     "sha1": "8bf54d7c932679a3ddeb121fecd55ab5c318a7a1",
+     "bytes": 320000
+    },
+    {
+     "sha1": "24d9b6a3a35a9cccb5886b9ec0b92d229fdc374c",
+     "bytes": 320000
+    },
+    {
+     "sha1": "5afa44a75b4f55ad9c674474abd6a23fe15d24ba",
+     "bytes": 158180
+    }
+   ]
+  },
+  "geo/esri_bukhara11.json": {
+   "sha1": "de2942984df9dfb509197a828172f3c838d3c01b",
+   "bytes": 195,
+   "category": "satellite mosaic",
+   "source": "Esri World Imagery (built server-side)",
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
   },
   "geo/esri_dc8.jpg": {
    "sha1": "93bb365d85f2cdd7dd6950fd9ba3a04d8ca0330a",
    "bytes": 740816,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md",
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md",
    "parts": [
     {
      "sha1": "ca66d59370594b5dacc0f81cd9169341e8c6cfc7",
@@ -653,14 +789,14 @@
    "bytes": 185,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md"
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
   },
   "geo/esri_delhi10.jpg": {
    "sha1": "f46c53975f4ea7fa317c17bd94c949f459bb7f74",
    "bytes": 1327762,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md",
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md",
    "parts": [
     {
      "sha1": "29bc984ad1450cecdeb0bdb2b2b57d4e9fbe57cd",
@@ -689,14 +825,14 @@
    "bytes": 191,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md"
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
   },
   "geo/esri_eurasia6.jpg": {
    "sha1": "8ed5012d67df92c3175b58009c1dddb65e1a8e65",
    "bytes": 5198879,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md",
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md",
    "parts": [
     {
      "sha1": "a0b0eeb6980d29ef4102855fb6f7cfc0e57d7fb9",
@@ -773,14 +909,42 @@
    "bytes": 187,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md"
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
+  },
+  "geo/esri_fergana9.jpg": {
+   "sha1": "e13e347225e992877af4b9e0afe1aef3d8d2bc00",
+   "bytes": 924452,
+   "category": "satellite mosaic",
+   "source": "Esri World Imagery (built server-side)",
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md",
+   "parts": [
+    {
+     "sha1": "a5fb4ac290f0df1cbbae171f17e47f5411fd7a5a",
+     "bytes": 320000
+    },
+    {
+     "sha1": "bbc52cd9bac366788ac478e2fdd0a132258d3276",
+     "bytes": 320000
+    },
+    {
+     "sha1": "08d83d35dde863284c1abcad2a127fa288e40da7",
+     "bytes": 284452
+    }
+   ]
+  },
+  "geo/esri_fergana9.json": {
+   "sha1": "ecbdff34d7c5c4e4c96e39a8300dcdaa40d50652",
+   "bytes": 191,
+   "category": "satellite mosaic",
+   "source": "Esri World Imagery (built server-side)",
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
   },
   "geo/esri_ghazni10.jpg": {
    "sha1": "5bc5cee95ad5403d7aa2a1f8e9fe5d47eb014bb8",
    "bytes": 349568,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md",
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md",
    "parts": [
     {
      "sha1": "fdc7252a6e51d5a69e73cb0dab1d3b7bcdda0cbb",
@@ -797,14 +961,14 @@
    "bytes": 192,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md"
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
   },
   "geo/esri_gulf8.jpg": {
    "sha1": "648397aa4dadca6450284340e11262a92d20ed60",
    "bytes": 786895,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md",
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md",
    "parts": [
     {
      "sha1": "fbb2a9c3e662c73f558d2417609c4505876223a9",
@@ -825,14 +989,14 @@
    "bytes": 188,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md"
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
   },
   "geo/esri_hormuz8.jpg": {
    "sha1": "508434874930606fed22e079b78e8304418d922d",
    "bytes": 3540844,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md",
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md",
    "parts": [
     {
      "sha1": "9ba874bf9717d844af591476fd01487e0979aac7",
@@ -889,14 +1053,14 @@
    "bytes": 189,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md"
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
   },
   "geo/esri_hormuz9.jpg": {
    "sha1": "72b58caf9f10ef27e16431968eaa69fe0302c90e",
    "bytes": 4687559,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md",
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md",
    "parts": [
     {
      "sha1": "a76c35d65dd320fed61b8753e122298a5659f086",
@@ -965,14 +1129,14 @@
    "bytes": 190,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md"
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
   },
   "geo/esri_ind5.jpg": {
    "sha1": "353caac7eef4871f3802756644df9fd7717c83b5",
    "bytes": 1932855,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md",
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md",
    "parts": [
     {
      "sha1": "60969e90c6e08c949d8212bb303df0edeb1a76a9",
@@ -1009,14 +1173,14 @@
    "bytes": 184,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md"
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
   },
   "geo/esri_ind6.jpg": {
    "sha1": "48855c45a36c83a29448e19a6d1177261a6e70bb",
    "bytes": 1567753,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md",
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md",
    "parts": [
     {
      "sha1": "942333489f79fa4807a4f493c8aece3c53c11ad2",
@@ -1045,14 +1209,14 @@
    "bytes": 184,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md"
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
   },
   "geo/esri_ind7.jpg": {
    "sha1": "76217b426283ce58d3b0bbb45cbe2932b8edf2b4",
    "bytes": 4461677,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md",
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md",
    "parts": [
     {
      "sha1": "4a834d8bebdffd60b12bc4eaba78a8923ddde113",
@@ -1117,14 +1281,14 @@
    "bytes": 183,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md"
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
   },
   "geo/esri_ind8.jpg": {
    "sha1": "bac1629f2de54009a0e2d771d9d6708b71ece4b7",
    "bytes": 10816850,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md",
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md",
    "parts": [
     {
      "sha1": "383dc2e188efe82a466f64342efc83e38dccf31d",
@@ -1269,14 +1433,14 @@
    "bytes": 185,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md"
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
   },
   "geo/esri_ioc6.jpg": {
    "sha1": "2915f8a2c854aef473833bb23e1b50839e4c6880",
    "bytes": 2110576,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md",
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md",
    "parts": [
     {
      "sha1": "81f83f0eb7a4fb6312c7b03ca4e8ee8e230b6ae7",
@@ -1313,14 +1477,14 @@
    "bytes": 185,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md"
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
   },
   "geo/esri_iran7.jpg": {
    "sha1": "3b924f5ec2afd325365913baa251a4c1440cc0e6",
    "bytes": 2768535,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md",
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md",
    "parts": [
     {
      "sha1": "af43870ee4ebf2bb3531f726039a14ec9e16bb51",
@@ -1365,56 +1529,56 @@
    "bytes": 184,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md"
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
   },
   "geo/esri_jalalabad10.jpg": {
    "sha1": "ae6aadabd13294754b3904980ac5fdf8684f884c",
    "bytes": 230295,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md"
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
   },
   "geo/esri_jalalabad10.json": {
    "sha1": "a335af8a449ecd6679931167c4356cf30baa7366",
    "bytes": 193,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md"
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
   },
   "geo/esri_kabul10.jpg": {
    "sha1": "85834c24262a5bf96b650a2b1ed6cca6adf178a3",
    "bytes": 251706,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md"
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
   },
   "geo/esri_kabul10.json": {
    "sha1": "6f994270181c6c569e158b92ca8a5f0ab3e48b20",
    "bytes": 192,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md"
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
   },
   "geo/esri_kabul9.jpg": {
    "sha1": "5021a0857a0201af8a66492c38bcb35da82fcf00",
    "bytes": 125688,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md"
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
   },
   "geo/esri_kabul9.json": {
    "sha1": "65e1041ba7287c013490ea01572470a1a491ba70",
    "bytes": 187,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md"
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
   },
   "geo/esri_kush10.jpg": {
    "sha1": "86e7603310885ef992018a30980f040cb508ee68",
    "bytes": 4861009,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md",
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md",
    "parts": [
     {
      "sha1": "41cf391186712f781b3c08aa43cdbe0287c9086a",
@@ -1487,14 +1651,38 @@
    "bytes": 190,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md"
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
+  },
+  "geo/esri_kyzylkum8.jpg": {
+   "sha1": "bbc2d5420823c162068b74ebc4c6662a56e5c17f",
+   "bytes": 517216,
+   "category": "satellite mosaic",
+   "source": "Esri World Imagery (built server-side)",
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md",
+   "parts": [
+    {
+     "sha1": "9345ef319538c77c0e3cb548a71ececf40f2b829",
+     "bytes": 320000
+    },
+    {
+     "sha1": "4a4895695c3ec80518d8200adede6d70d6460577",
+     "bytes": 197216
+    }
+   ]
+  },
+  "geo/esri_kyzylkum8.json": {
+   "sha1": "5f7a1bcf77ef667f7d5f38a4f7ebab40a1681990",
+   "bytes": 190,
+   "category": "satellite mosaic",
+   "source": "Esri World Imagery (built server-side)",
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
   },
   "geo/esri_ladakh10.jpg": {
    "sha1": "00d7206cc2673cb604bb8c33d4649de1f3050131",
    "bytes": 4460018,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md",
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md",
    "parts": [
     {
      "sha1": "2fac183e6f77e85255b217576132ddbf2dc7dd34",
@@ -1559,14 +1747,14 @@
    "bytes": 192,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md"
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
   },
   "geo/esri_me6.jpg": {
    "sha1": "83fc6dec082951986b0f4c36442e6267f66c2372",
    "bytes": 3322473,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md",
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md",
    "parts": [
     {
      "sha1": "68d31ef02b5c6f7c0bccef523c97d1f165c5c390",
@@ -1619,14 +1807,14 @@
    "bytes": 182,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md"
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
   },
   "geo/esri_mumbai10.jpg": {
    "sha1": "fa6d14bb821d5b517351d942c0afc85bc9b5c470",
    "bytes": 648418,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md",
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md",
    "parts": [
     {
      "sha1": "234888d87b07e8a52e3fba54b8b028d9e0198bf3",
@@ -1647,14 +1835,92 @@
    "bytes": 192,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md"
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
+  },
+  "geo/esri_muruntau12.jpg": {
+   "sha1": "e42e178b49e0b59daa786381970996bca991c82a",
+   "bytes": 309111,
+   "category": "satellite mosaic",
+   "source": "Esri World Imagery (built server-side)",
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
+  },
+  "geo/esri_muruntau12.json": {
+   "sha1": "7a0171ff3b86d1b5e61ddc029e823b1436d6c6cf",
+   "bytes": 199,
+   "category": "satellite mosaic",
+   "source": "Esri World Imagery (built server-side)",
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
+  },
+  "geo/esri_samarkand11.jpg": {
+   "sha1": "13a90a3e9cdae9694481b7bc8e79d2ddfbed311b",
+   "bytes": 3791151,
+   "category": "satellite mosaic",
+   "source": "Esri World Imagery (built server-side)",
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md",
+   "parts": [
+    {
+     "sha1": "341aaf1efde26593222f3d9f4d09796b8ecaaca8",
+     "bytes": 320000
+    },
+    {
+     "sha1": "5dd8a608377c489182f7a7086a67ce3a8ea98f21",
+     "bytes": 320000
+    },
+    {
+     "sha1": "7c95c1aae6fff2e05d7eaf5d2156be6e34369eb1",
+     "bytes": 320000
+    },
+    {
+     "sha1": "bf8cf1584d5644990449e062c8c45daf1e8ce752",
+     "bytes": 320000
+    },
+    {
+     "sha1": "9a95185169c54f7cfe6fb511dd4c8ee55fbe8a5c",
+     "bytes": 320000
+    },
+    {
+     "sha1": "b6059af5944f555080db05af4b3710cf71532730",
+     "bytes": 320000
+    },
+    {
+     "sha1": "a0d6e32f314502ad90eded1f411efa83a0955e58",
+     "bytes": 320000
+    },
+    {
+     "sha1": "f993d2ab02d5c9581547e2e54c5d5c9d1bccf843",
+     "bytes": 320000
+    },
+    {
+     "sha1": "c45cc0fb98f14d0443826a413c2c21575a97ec50",
+     "bytes": 320000
+    },
+    {
+     "sha1": "880f0b34e28eae2826f0631d3bf3f9e51410b57a",
+     "bytes": 320000
+    },
+    {
+     "sha1": "27854b9a63b0c6f288f362260384f9f17b8256b4",
+     "bytes": 320000
+    },
+    {
+     "sha1": "141f9ddae99161797d84df57c68ae861419a04fb",
+     "bytes": 271151
+    }
+   ]
+  },
+  "geo/esri_samarkand11.json": {
+   "sha1": "53ac81c26d7c306329becd26003397508dc5b56d",
+   "bytes": 197,
+   "category": "satellite mosaic",
+   "source": "Esri World Imagery (built server-side)",
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
   },
   "geo/esri_south10.jpg": {
    "sha1": "65470b2ec6defdf2029156bb5770548bda1daa4d",
    "bytes": 7098746,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md",
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md",
    "parts": [
     {
      "sha1": "5461a7d79a5a40228936a281667d0870ef47c7fd",
@@ -1755,14 +2021,122 @@
    "bytes": 191,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md"
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
+  },
+  "geo/esri_tashkent11.jpg": {
+   "sha1": "df449b1d05551bde9e657c54221d21408c52b9ac",
+   "bytes": 7125592,
+   "category": "satellite mosaic",
+   "source": "Esri World Imagery (built server-side)",
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md",
+   "parts": [
+    {
+     "sha1": "43699f97f5abe12d1575dfb384ebe3cde17ae1ba",
+     "bytes": 320000
+    },
+    {
+     "sha1": "85245721f745ef7146077ffc2dccb7f0ee9d899f",
+     "bytes": 320000
+    },
+    {
+     "sha1": "36c36cb40a2cbcfad20844d1ecbf40e4d7c0cf18",
+     "bytes": 320000
+    },
+    {
+     "sha1": "d394d8d0eff1f1d32690ae911a8ab284a491cd80",
+     "bytes": 320000
+    },
+    {
+     "sha1": "8048e9a7bea806d1d04022f105af225fd50f18eb",
+     "bytes": 320000
+    },
+    {
+     "sha1": "6408f34824fda351da2b411f29ce6985e8194c60",
+     "bytes": 320000
+    },
+    {
+     "sha1": "06ea8ff5377b98e4992fb7bf18460cb8ece37d56",
+     "bytes": 320000
+    },
+    {
+     "sha1": "267b7a86c87b3767dae779889893b874020ab75a",
+     "bytes": 320000
+    },
+    {
+     "sha1": "8b6d17c88b854d0f3837f7f61cd13d86fc5ded8f",
+     "bytes": 320000
+    },
+    {
+     "sha1": "da1fbb7aad46d350c458562dc27ba493c7f436a6",
+     "bytes": 320000
+    },
+    {
+     "sha1": "5010d3e74b7544fce31581399c2957250015661b",
+     "bytes": 320000
+    },
+    {
+     "sha1": "d40f60c92b6c45d6d4f5537d39550407926a522d",
+     "bytes": 320000
+    },
+    {
+     "sha1": "1b59354756f66a439a81057e8af137315687848e",
+     "bytes": 320000
+    },
+    {
+     "sha1": "15fdc4b57a28d5c3caeef44392b2793c4893cd9b",
+     "bytes": 320000
+    },
+    {
+     "sha1": "432d314d281f33d7a0aceb9dce8ef9d505c4a00b",
+     "bytes": 320000
+    },
+    {
+     "sha1": "003d0cbe80722a0a28fd6746bafff66a6421eb66",
+     "bytes": 320000
+    },
+    {
+     "sha1": "939a3641eff5a23048405b0bfec38e7811d54970",
+     "bytes": 320000
+    },
+    {
+     "sha1": "0ab7d97fa4dece8c8250a3e6c1bfd8e3d3b467c7",
+     "bytes": 320000
+    },
+    {
+     "sha1": "61b9007cdd328750ac98656fc1e413f9b14aa1a2",
+     "bytes": 320000
+    },
+    {
+     "sha1": "2ab045a75acad21e37387536043334096747a2e9",
+     "bytes": 320000
+    },
+    {
+     "sha1": "f31e6a645b12ee33ff318923b98b5c49a2123ef8",
+     "bytes": 320000
+    },
+    {
+     "sha1": "2a4dd65ad678ed7fb0822dec432bb3014f04a15c",
+     "bytes": 320000
+    },
+    {
+     "sha1": "5c73a26e89a3c0e5aa279534709fb5cdd4c116e9",
+     "bytes": 85592
+    }
+   ]
+  },
+  "geo/esri_tashkent11.json": {
+   "sha1": "e6381c1e6ff53cea576668e6b6d4ce8991b11d85",
+   "bytes": 196,
+   "category": "satellite mosaic",
+   "source": "Esri World Imagery (built server-side)",
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
   },
   "geo/esri_thar10.jpg": {
    "sha1": "be91948ba78d62f192cfa74dac3ce83d16a6c7c4",
    "bytes": 1735221,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md",
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md",
    "parts": [
     {
      "sha1": "f41934dd297ea5c0202cbcbb4a35e3b9239b226a",
@@ -1795,14 +2169,46 @@
    "bytes": 190,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md"
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
+  },
+  "geo/esri_tianshan8.jpg": {
+   "sha1": "4ad4eeb4996e543cba8b365c8404ebf12098d315",
+   "bytes": 1224840,
+   "category": "satellite mosaic",
+   "source": "Esri World Imagery (built server-side)",
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md",
+   "parts": [
+    {
+     "sha1": "8a01ce923811fb55fc4c70783c184c27ee334c22",
+     "bytes": 320000
+    },
+    {
+     "sha1": "3e4b3329bf2800a081ab1b086c1f58265737d870",
+     "bytes": 320000
+    },
+    {
+     "sha1": "4baaa54036f947f854cb9fd89e0b5f4d899738a0",
+     "bytes": 320000
+    },
+    {
+     "sha1": "5ed3fe94e64ba63b3bfb4448e0485560f4128a0f",
+     "bytes": 264840
+    }
+   ]
+  },
+  "geo/esri_tianshan8.json": {
+   "sha1": "ad4bc9ce630b63bae0bf1d1faa2359e4fd7c79d9",
+   "bytes": 190,
+   "category": "satellite mosaic",
+   "source": "Esri World Imagery (built server-side)",
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
   },
   "geo/esri_us5.jpg": {
    "sha1": "034adea3159e3d6d9d983444bb1731116ce40790",
    "bytes": 1765656,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md",
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md",
    "parts": [
     {
      "sha1": "d1dde168d5375468cd81ca1c9f1f48cae34378e2",
@@ -1835,14 +2241,14 @@
    "bytes": 183,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md"
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
   },
   "geo/esri_us6.jpg": {
    "sha1": "78bd0952aa14529b646e23cc364199d5697b6faf",
    "bytes": 2967013,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md",
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md",
    "parts": [
     {
      "sha1": "8d088bc070f4193c58b425ded2322583cc278638",
@@ -1891,14 +2297,94 @@
    "bytes": 184,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md"
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
+  },
+  "geo/esri_uzb5.jpg": {
+   "sha1": "906353fa91c1f5fc1ec1ea3421350a43c2e56a0d",
+   "bytes": 1117046,
+   "category": "satellite mosaic",
+   "source": "Esri World Imagery (built server-side)",
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md",
+   "parts": [
+    {
+     "sha1": "946c40cf49f51d6440f2c2e432687ae9b47e842b",
+     "bytes": 320000
+    },
+    {
+     "sha1": "c76fe7aa2c847fee1337a662f0fe4d33cd0720d4",
+     "bytes": 320000
+    },
+    {
+     "sha1": "32c23efb5dc62299e05c605d5637aba5b0e92b55",
+     "bytes": 320000
+    },
+    {
+     "sha1": "649b399b67104f8bcf286963ef51793e2225a662",
+     "bytes": 157046
+    }
+   ]
+  },
+  "geo/esri_uzb5.json": {
+   "sha1": "05c44f291f462607bb74fc75f77ad0ffe3c0aec5",
+   "bytes": 183,
+   "category": "satellite mosaic",
+   "source": "Esri World Imagery (built server-side)",
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
+  },
+  "geo/esri_uzb7.jpg": {
+   "sha1": "c2f4e717410299ccd0984ddb8eb9af5dd74b99ca",
+   "bytes": 2332808,
+   "category": "satellite mosaic",
+   "source": "Esri World Imagery (built server-side)",
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md",
+   "parts": [
+    {
+     "sha1": "0cb3bf3b048771787bae028e9a5c2f6ff8d4c24b",
+     "bytes": 320000
+    },
+    {
+     "sha1": "d3a15fa4d0749169d0b3d349705025cb599c3c8f",
+     "bytes": 320000
+    },
+    {
+     "sha1": "84c199a1cebe3ad7185906deefd38d6fb3b984e2",
+     "bytes": 320000
+    },
+    {
+     "sha1": "508878df064590feab43992c46ac489fd59fa311",
+     "bytes": 320000
+    },
+    {
+     "sha1": "6df6c93f05079f9cbe1f91521f54f4eed5a3446f",
+     "bytes": 320000
+    },
+    {
+     "sha1": "acef6b96a8ee7fac0a9a35a9a2c6a97b8bb92f7b",
+     "bytes": 320000
+    },
+    {
+     "sha1": "45dcd28fe9d1508c4a0a3a569871f6aa5dfd1232",
+     "bytes": 320000
+    },
+    {
+     "sha1": "433c24ef4f8aceba2696a03fae98b9bb69969205",
+     "bytes": 92808
+    }
+   ]
+  },
+  "geo/esri_uzb7.json": {
+   "sha1": "594afc0cd091a65c6a661ecaf5d4ded45d778098",
+   "bytes": 183,
+   "category": "satellite mosaic",
+   "source": "Esri World Imagery (built server-side)",
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
   },
   "geo/esri_wakhan10.jpg": {
    "sha1": "3637c225f8aaf30412bd2c7bc69df4db57f110a2",
    "bytes": 3568812,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md",
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md",
    "parts": [
     {
      "sha1": "9c300baeb4d7bd1fb3a2a20b39254060c78d1330",
@@ -1955,14 +2441,14 @@
    "bytes": 192,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md"
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
   },
   "geo/esri_wakhan9.jpg": {
    "sha1": "357d3548b1d926ba9e7f4fb08f4bc644a48e5160",
    "bytes": 1332156,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md",
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md",
    "parts": [
     {
      "sha1": "e1cd6df2a9dd7df803db226d2e140acbc36cb4bb",
@@ -1991,41 +2477,41 @@
    "bytes": 190,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md"
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
   },
   "icons/_check.jpg": {
    "sha1": "477cd69a6c2d4e72cf5c7ede636281c3a9831bee",
    "bytes": 28052,
    "category": "icon",
-   "source": "project icon \u2014 see project SOURCES.md",
+   "source": "project icon — see project SOURCES.md",
    "licence": "see project SOURCES.md"
   },
   "icons/_grinder_grid.jpg": {
    "sha1": "c1cbbe4bfba85cf87fd9a258d49a38c361a4222d",
    "bytes": 100895,
    "category": "icon",
-   "source": "project icon \u2014 see project SOURCES.md",
+   "source": "project icon — see project SOURCES.md",
    "licence": "see project SOURCES.md"
   },
   "icons/blood_drop.png": {
    "sha1": "281d3fe45f62552b3164cc5c8fcd4f1960422ddc",
    "bytes": 82235,
    "category": "icon",
-   "source": "project icon \u2014 see project SOURCES.md",
+   "source": "project icon — see project SOURCES.md",
    "licence": "see project SOURCES.md"
   },
   "icons/calendar.png": {
    "sha1": "7b8e71ff9b097c853792b9a9c6df72d44990c1e9",
    "bytes": 38310,
    "category": "icon",
-   "source": "project icon \u2014 see project SOURCES.md",
+   "source": "project icon — see project SOURCES.md",
    "licence": "see project SOURCES.md"
   },
   "icons/crate.png": {
    "sha1": "8bec0c4ae9c98e4bf9cf78670fe97302c2e5c3fe",
    "bytes": 31645,
    "category": "icon",
-   "source": "project icon \u2014 see project SOURCES.md",
+   "source": "project icon — see project SOURCES.md",
    "licence": "see project SOURCES.md"
   },
   "icons/custom_aluminium.png": {
@@ -2102,7 +2588,7 @@
    "sha1": "1365ad28c266dea79ed281d5adc551dfb98e100f",
    "bytes": 376787,
    "category": "icon",
-   "source": "project icon \u2014 see project SOURCES.md",
+   "source": "project icon — see project SOURCES.md",
    "licence": "see project SOURCES.md",
    "parts": [
     {
@@ -2119,28 +2605,28 @@
    "sha1": "256f60d3e7c3b199fc396dfaa89779ca29326d7e",
    "bytes": 93233,
    "category": "icon",
-   "source": "project icon \u2014 see project SOURCES.md",
+   "source": "project icon — see project SOURCES.md",
    "licence": "see project SOURCES.md"
   },
   "icons/flag_ukraine.png": {
    "sha1": "ef10a39bfdc0848356cf4fa5e764ce172e396246",
    "bytes": 107067,
    "category": "icon",
-   "source": "project icon \u2014 see project SOURCES.md",
+   "source": "project icon — see project SOURCES.md",
    "licence": "see project SOURCES.md"
   },
   "icons/grinder.png": {
    "sha1": "6ac78b9f85ecafc5b0b35fa2361c9aba6209ad6a",
    "bytes": 255791,
    "category": "icon",
-   "source": "project icon \u2014 see project SOURCES.md",
+   "source": "project icon — see project SOURCES.md",
    "licence": "see project SOURCES.md"
   },
   "icons/helmet.png": {
    "sha1": "753a9e38a2cdfd56f9eb81b59cd207af0e6bdf73",
    "bytes": 595993,
    "category": "icon",
-   "source": "project icon \u2014 see project SOURCES.md",
+   "source": "project icon — see project SOURCES.md",
    "licence": "see project SOURCES.md",
    "parts": [
     {
@@ -2157,35 +2643,35 @@
    "sha1": "fe68cce69a84bda2577fd6693c8d8ecc71a7604a",
    "bytes": 210919,
    "category": "icon",
-   "source": "project icon \u2014 see project SOURCES.md",
+   "source": "project icon — see project SOURCES.md",
    "licence": "see project SOURCES.md"
   },
   "icons/king_white.png": {
    "sha1": "e0c478abf828bb37e3e48ca9e4cb754cfc6cf9ba",
    "bytes": 267572,
    "category": "icon",
-   "source": "project icon \u2014 see project SOURCES.md",
+   "source": "project icon — see project SOURCES.md",
    "licence": "see project SOURCES.md"
   },
   "icons/map_pin.png": {
    "sha1": "e609c64d2907184289d9fa95c7b9fc3eeae59ddd",
    "bytes": 85118,
    "category": "icon",
-   "source": "project icon \u2014 see project SOURCES.md",
+   "source": "project icon — see project SOURCES.md",
    "licence": "see project SOURCES.md"
   },
   "icons/padlock.png": {
    "sha1": "70f3c00a5ab99c8b1b31b03388de97d1e778082e",
    "bytes": 134147,
    "category": "icon",
-   "source": "project icon \u2014 see project SOURCES.md",
+   "source": "project icon — see project SOURCES.md",
    "licence": "see project SOURCES.md"
   },
   "icons/shells.png": {
    "sha1": "6f092d83a6f6f8149e59ee39f9ea611fe19ae7ce",
    "bytes": 550524,
    "category": "icon",
-   "source": "project icon \u2014 see project SOURCES.md",
+   "source": "project icon — see project SOURCES.md",
    "licence": "see project SOURCES.md",
    "parts": [
     {
@@ -2202,7 +2688,7 @@
    "sha1": "8fb11f81ae6d4f9465c0ed5109845532fab41d0f",
    "bytes": 343884,
    "category": "icon",
-   "source": "project icon \u2014 see project SOURCES.md",
+   "source": "project icon — see project SOURCES.md",
    "licence": "see project SOURCES.md",
    "parts": [
     {
@@ -3423,7 +3909,7 @@
    "sha1": "1596ed3023a5c543842b1a167a192987779e9fe2",
    "bytes": 182472,
    "category": "icon",
-   "source": "project icon \u2014 see project SOURCES.md",
+   "source": "project icon — see project SOURCES.md",
    "licence": "see project SOURCES.md"
   },
   "icons/tw_1f1e6-1f1ea.png": {
@@ -3431,1169 +3917,1169 @@
    "bytes": 4749,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f1e6-1f1eb.png": {
    "sha1": "c00627cacac07e633645d86a88418ed752cd9cb5",
    "bytes": 46872,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f1e7-1f1e9.png": {
    "sha1": "454f9769488c7a739e4eb8607085c942d77a8bc5",
    "bytes": 8715,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f1e8-1f1e6.png": {
    "sha1": "bda3d19c8221e83fc9b06a5ff5ff27c4dc1a50de",
    "bytes": 11330,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f1e8-1f1f3.png": {
    "sha1": "cf76e7e46b90b92b23b137fab2a6b53fa5ae294d",
    "bytes": 10011,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f1e9-1f1ea.png": {
    "sha1": "e03eb403949f6b904a3ff7b3d2d8ea65971ba090",
    "bytes": 4525,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f1ea-1f1fa.png": {
    "sha1": "3a6b634d31b14c221ea5d9e61267f1014abcf40f",
    "bytes": 15242,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f1ee-1f1f7.png": {
    "sha1": "6eda07430a295ad0a968be418c1792a8f9db157f",
    "bytes": 11990,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f1ef-1f1f5.png": {
    "sha1": "78d633d8bfed23f328efbd4a761cfa5933e5c70b",
    "bytes": 8772,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f1f0-1f1ec.png": {
    "sha1": "a20297de3506f8435d5bb853fce9df7087040c6d",
    "bytes": 39028,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f1f0-1f1f7.png": {
    "sha1": "dda6cbb71c0fa119fda28af9c65c762e3e5f516e",
    "bytes": 33891,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f1f0-1f1ff.png": {
    "sha1": "f59a609212118ffbc67d1c1e55a17f2c89b95a14",
    "bytes": 45385,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f1f1-1f1f7.png": {
    "sha1": "b502859c3bec784c19553dca6023bda13b9d04c3",
    "bytes": 7336,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f1f2-1f1fe.png": {
    "sha1": "59a6b37ebfd99c969651a137e69ed356a153b9a3",
    "bytes": 13842,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f1f3-1f1f5.png": {
    "sha1": "99c2816a4046f4157472a56c5a9a12c8c5f465c6",
    "bytes": 16751,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f1f5-1f1f0.png": {
    "sha1": "53be0b60645e3007422d845f5a941eca206e1a6f",
    "bytes": 15099,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f1f8-1f1e6.png": {
    "sha1": "942927e6443594dfbee8fe573625c5ce6a830034",
    "bytes": 30877,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f1f8-1f1ec.png": {
    "sha1": "96f2a06224d3585a8759133c2b1c97d94838db6f",
    "bytes": 11370,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f1f9-1f1ed.png": {
    "sha1": "a7ab4eec3efa40ba5fca4aded636a02d0bad0d55",
    "bytes": 4719,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f1f9-1f1ef.png": {
    "sha1": "6752add7c882a9edb28234c94e9644a606290e6e",
    "bytes": 12720,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f1f9-1f1f2.png": {
    "sha1": "7b549df79c3504cca45249481b758d851fb04358",
    "bytes": 29898,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f1fa-1f1ff.png": {
    "sha1": "135bd559ee14d93863a0d58937fd26ba1bedc320",
    "bytes": 11075,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f1fb-1f1f3.png": {
    "sha1": "8cb72c6af4a17c454b89d0d1222e8d5fdb7317de",
    "bytes": 8919,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f304.png": {
    "sha1": "635355620c0b4c5e91d4f902fc12585f1a255d95",
    "bytes": 24662,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f305.png": {
    "sha1": "480c6f3b22e59197e31f2b4f7fd735331153f4c6",
    "bytes": 26145,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f306.png": {
    "sha1": "dd37e68356a4f67c3665619af9c81d7b328ec056",
    "bytes": 7654,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f307.png": {
    "sha1": "a0791466160f28f69e4d4c36dbab9da9e34ad0ec",
    "bytes": 21369,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f309.png": {
    "sha1": "16a35f39819d94e2b8f1152f85e13fb8561a579f",
    "bytes": 22056,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f30a.png": {
    "sha1": "b1784745044b33c84d9881781cd68e5a2bc1b231",
    "bytes": 17203,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f30b.png": {
    "sha1": "5c9849ae24e13ab053d1353ebeaf08f28293d3df",
    "bytes": 41679,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f30c.png": {
    "sha1": "de59b5e295dd5e17f6af266b972afbc2e0b0248f",
    "bytes": 30430,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f30d.png": {
    "sha1": "7ec26a6b76ea5f5515b5285bc320eb763b2f007f",
    "bytes": 29657,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f30f.png": {
    "sha1": "b4e3c7a27245ba60958259030a331ce682ecd8fc",
    "bytes": 30512,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f319.png": {
    "sha1": "66c607399ff6d856914b07d663625a187a6e3fa8",
    "bytes": 14907,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f321.png": {
    "sha1": "3ae1f297fe424a4ff97b6b417d6dc9e1ca20ac64",
    "bytes": 19376,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f327.png": {
    "sha1": "6e8608656d116c5503fd83b9a970104feefde08f",
    "bytes": 19747,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f331.png": {
    "sha1": "73684491169033233e65cf80f8a6ebfe77b883a1",
    "bytes": 13140,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f336.png": {
    "sha1": "0a4e08314c19d41afdb078e902aeeeec9f4c1bf8",
    "bytes": 15002,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f33e.png": {
    "sha1": "173e4f1e9343f5b5b1185f5625d74f5a4e4bd3f6",
    "bytes": 26844,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f33f.png": {
    "sha1": "7c719448a8f111000cadea829231b096ff9cc76b",
    "bytes": 32245,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f343.png": {
    "sha1": "fe631202d5ee5b2641eab6368631d151d7fb7e71",
    "bytes": 33413,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f356.png": {
    "sha1": "1924cd9560a0be27ae102dfca71ae0c34f7a781d",
    "bytes": 19677,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f35b.png": {
    "sha1": "b1fed1c438bc6051e32aea6dd2d8ca342da972b8",
    "bytes": 27735,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f35c.png": {
    "sha1": "2bad691332361e2ccb8ed126a14a411eca2482e3",
    "bytes": 42512,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f36f.png": {
    "sha1": "c993ff9f12fb165fa56756fbc8ceb0e653c4bb5f",
    "bytes": 28100,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f372.png": {
    "sha1": "94eb0b7bda074d947ee31fbf4251222a9e2291d7",
    "bytes": 29819,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f375.png": {
    "sha1": "d7b8ef11780777cb96b163083983b6e88df6d314",
    "bytes": 36172,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f393.png": {
    "sha1": "4e1d3de714a95c82d7d0f17eb541764ee3d870ce",
    "bytes": 22152,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f3ac.png": {
    "sha1": "c5077d67cbed662e97ff9bc01366b9c780e16b47",
    "bytes": 17433,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f3ad.png": {
    "sha1": "86673734ed73f404bcf541f414140881c75c7454",
    "bytes": 27678,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f3af.png": {
    "sha1": "64dacea883171b2ccbb4f169ef4042e339458926",
    "bytes": 41768,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f3be.png": {
    "sha1": "4885594205d083515d8553c85e39067c38e64412",
    "bytes": 25108,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f3cf.png": {
    "sha1": "a91b34a51752b3b3c854d530d8d5fb64036cda31",
    "bytes": 14465,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f3d4.png": {
    "sha1": "41d4b3221b8eb8a2c689390020fc5bee2ee2ee3e",
    "bytes": 34286,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f3d5.png": {
    "sha1": "f1cf5ce43de6398f8933a42eb8fbc1252211c878",
    "bytes": 30960,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f3d6.png": {
    "sha1": "22c63e18c0ef2cc1d3cac584c81e24a028106fe6",
    "bytes": 28951,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f3d7.png": {
    "sha1": "fde1b515dbfda522e43c73b86fa14ba5538d23c4",
    "bytes": 24932,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f3d9.png": {
    "sha1": "8e0d7d649a30227c4a28974720be3f59de2e3d12",
    "bytes": 7693,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f3da.png": {
    "sha1": "2210fd9e9ccc07dd312c42e06b784b841e16287f",
    "bytes": 17668,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f3db.png": {
    "sha1": "4b86c7ab121281f6a609cb37058ceb0542f2caed",
    "bytes": 11262,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f3dc.png": {
    "sha1": "e668076c1cd36c507e5cdeba659ea27d80057803",
    "bytes": 26285,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f3dd.png": {
    "sha1": "929101305efdb71e96f971488f9234517fddf795",
    "bytes": 33293,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f3df.png": {
    "sha1": "d32ef8081a289d05fefaf28b9f32004bb82a8709",
    "bytes": 37546,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f3e6.png": {
    "sha1": "792b3110be5aa6f8be58a0ac92d69a0497836846",
    "bytes": 8398,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f3ed.png": {
    "sha1": "3fd8ca5dce4aee8c4efb8caa0115af0a4f0e173c",
    "bytes": 13673,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f3ee.png": {
    "sha1": "1f7ea12de4673c7fb628ad423b9842e1b3f3fb24",
    "bytes": 11502,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f3ef.png": {
    "sha1": "4bf20ae19b10c5f4ca2125a97695967434ed46e4",
    "bytes": 6262,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f3f0.png": {
    "sha1": "0eb32b13b391117c1e0b66d733ee31fab0531c29",
    "bytes": 10727,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f3f9.png": {
    "sha1": "cb7b68fd72964f6b9ebb5269ecad533957b13348",
    "bytes": 22815,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f440.png": {
    "sha1": "72b3733027dba685d8552537c786d0376ec839e7",
    "bytes": 34499,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f446.png": {
    "sha1": "6d49a87be61ca1c2e774043e3c35c2d38ad88993",
    "bytes": 11268,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f447.png": {
    "sha1": "728986ae3afd9ebd700a003103389a2910b3c3a3",
    "bytes": 11137,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f448.png": {
    "sha1": "29b4e26157892115ed76ee320b093cf6d8345984",
    "bytes": 10488,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f449.png": {
    "sha1": "6cad5d914d9f07d2a50ca60551b7aa345f57a3b5",
    "bytes": 10600,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f451.png": {
    "sha1": "f3951cbe4c524d86dcda8d30c02d7960a30763bf",
    "bytes": 26283,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f465.png": {
    "sha1": "ee747c1629e42580ff1fb0cbc9084fb542c8a9e1",
    "bytes": 14999,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f46a.png": {
    "sha1": "4f974a199b05f0bbcae9fdf51d852699beeb6fcd",
    "bytes": 29954,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f48e.png": {
    "sha1": "b769d9cb78ec829f115c8fe3be07538742a7c60d",
    "bytes": 12177,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f494.png": {
    "sha1": "52a3cc64f07a0f6cbb7fa8bd0bb66f19e1c19269",
    "bytes": 18326,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f4a1.png": {
    "sha1": "6ed4aafb266b0a25d55fc59adfe5d852c44c3103",
    "bytes": 13295,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f4a2.png": {
    "sha1": "eec51d88b8be7eeca5bdf0b2f2bf9bd728c38dc3",
    "bytes": 24033,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f4a3.png": {
    "sha1": "d0d13c6f3756fbf51bc2fdb71408b2539128e183",
    "bytes": 15062,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f4a5.png": {
    "sha1": "94a20897c38cdc70a1d9f3e4e8bfb680b0f109d7",
    "bytes": 27686,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f4a7.png": {
    "sha1": "4d4e2655c78255ed364c9f85c09a8e5b2b8a6ec2",
    "bytes": 12109,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f4a8.png": {
    "sha1": "06cefc222a95b737235feb13a5ad6af8a68091df",
    "bytes": 17054,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f4aa.png": {
    "sha1": "6d96ed38988968e228b7879231d411144e076fd6",
    "bytes": 19317,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f4ac.png": {
    "sha1": "f6c69156aa054a18b10689c36367a868a68fb850",
    "bytes": 17374,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f4b0.png": {
    "sha1": "65bb2c15c14af0648a7591b42b2d073fcbb0923d",
    "bytes": 20661,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f4b5.png": {
    "sha1": "9d3c8b1c2352a6970502be70892f653d9215a21b",
    "bytes": 14121,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f4b8.png": {
    "sha1": "dd091de93a50013c8b7b3ee958c3f76b13142231",
    "bytes": 52393,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f4b9.png": {
    "sha1": "af9ac4d16f5cf780f9659e1a70f27e2cd4d6f25d",
    "bytes": 18379,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f4bb.png": {
    "sha1": "233741720325b6328617774cbb6b857ddc2d8b92",
    "bytes": 9397,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f4bc.png": {
    "sha1": "33957979893dd3f8bcf54b5f4756dff0a46fd911",
    "bytes": 10945,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f4c4.png": {
    "sha1": "97dc3098438cb29bfd33b2614a63a1153e4128af",
    "bytes": 10369,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f4c5.png": {
    "sha1": "a02fd1998e5a86d2e3b92f0e4d8b119636f60907",
    "bytes": 20439,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f4c8.png": {
    "sha1": "a3ad103b06de83fef1cd6c15b30e0c32b4f14bcc",
    "bytes": 16293,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f4c9.png": {
    "sha1": "2de515dbdfb4aa91241a1118737792534b8a18ad",
    "bytes": 15743,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f4ca.png": {
    "sha1": "12d6df1f2d9cefd99a704d0607157a333241d35e",
    "bytes": 9105,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f4d6.png": {
    "sha1": "74bece404577a5d396c105a2b2b640a6cd051a78",
    "bytes": 12874,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f4dc.png": {
    "sha1": "128c48de6036071938f400f6857f258e097dcd27",
    "bytes": 13436,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f4e3.png": {
    "sha1": "8ca230321bd6e3b9b063fb8dcb0a81d8ae1fff40",
    "bytes": 14726,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f4e6.png": {
    "sha1": "1c4376a0a74697e1b67ed0f5b6b60f35702578fe",
    "bytes": 20018,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f4f1.png": {
    "sha1": "99da3faa6b921e08a7784312e28f0690a12b949f",
    "bytes": 5097,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f50b.png": {
    "sha1": "f8f0a6f8a7e35d6732819a3edd40b44dd2ce38e5",
    "bytes": 15287,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f512.png": {
    "sha1": "0473ea13c294d27fa06126df7f13c95882dc56fd",
    "bytes": 9978,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f513.png": {
    "sha1": "7042118cc0b3af64c17d305a410ffeae6cfab719",
    "bytes": 10053,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f525.png": {
    "sha1": "44ebd72b341fed2e4d6002488a61928f118fe0e3",
    "bytes": 22524,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f549.png": {
    "sha1": "331164111a3ba31567c1d03092e8ef9d0caffdb1",
    "bytes": 26590,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f54a.png": {
    "sha1": "7ff066ba087831df4512af897271abab417a7130",
    "bytes": 28207,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f54b.png": {
    "sha1": "0d3737e173e3b9da47dcf34d9d6ab86b41f69849",
    "bytes": 13485,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f54c.png": {
    "sha1": "cd7924266f6f60abcea753ccc1ce2a5d0c98b502",
    "bytes": 15063,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f573.png": {
    "sha1": "319ff3219077e7c2a109a2778ffb0c8cd6d2231a",
    "bytes": 14273,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f5dd.png": {
    "sha1": "ae4d982e49a8be2e3eb8b7150255d710cd01c0cb",
    "bytes": 21535,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f5f3.png": {
    "sha1": "33b37df43eace0cba576a41cb4b541fc308e28ad",
    "bytes": 13108,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f5fa.png": {
    "sha1": "7939cc9efe9c3a44d994a69eb2c105e3d70a77c0",
    "bytes": 29857,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f5fb.png": {
    "sha1": "506564dd99976dd03097d26c80c7c7652d78923c",
    "bytes": 26769,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f5fc.png": {
    "sha1": "c0d9cd17039e76b68c280be2a68090d6392b45a4",
    "bytes": 14202,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f5fd.png": {
    "sha1": "d7e0c1a7296be94a4a038b5e72880db56bce2e9a",
    "bytes": 33115,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f680.png": {
    "sha1": "bc96c81e1b6050a7bd4ebb73a947f16d224fdde3",
    "bytes": 26096,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f682.png": {
    "sha1": "3a957e13550803214e881c6b3dae548c9d0dd4a8",
    "bytes": 21854,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f697.png": {
    "sha1": "61d81ac3d6fd3043b5da35ebaca67af223a4ccaa",
    "bytes": 17584,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f69b.png": {
    "sha1": "d0080403cedf12e6efbe3583b6b76d081e7db331",
    "bytes": 18225,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f6a2.png": {
    "sha1": "7c4c3fa4c697837465e9b94917f35a6d79d59692",
    "bytes": 6952,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f6a5.png": {
    "sha1": "e4d4fdc20ac95effd38aabc6789285598bc10836",
    "bytes": 11338,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f6a6.png": {
    "sha1": "4337258ec7a9cf5b0d9f1a32117c2c19a24ab775",
    "bytes": 12496,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f6a7.png": {
    "sha1": "8db8a46e7e21e68f52bfe562d90baeb3765522ef",
    "bytes": 10245,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f6aa.png": {
    "sha1": "59d8bfbe4e5fbb7ee6adfefcbea833bbda0e12d3",
    "bytes": 7883,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f6ab.png": {
    "sha1": "0537aed77f5db148bcdd38608c2a75ae26dd4eb6",
    "bytes": 21212,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f6b6.png": {
    "sha1": "04fee340dcfa62ba9906db29e60707800990c576",
    "bytes": 19604,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f6b7.png": {
    "sha1": "9befedf055f1fe14619fd2a772fcce7f5ea2174e",
    "bytes": 31252,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f6d5.png": {
    "sha1": "9370542dd14bf078f48551ba834db8c78b1c50d6",
    "bytes": 16272,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f6e1.png": {
    "sha1": "3f2330eb721decbb32302675348efd9973d41aeb",
    "bytes": 20106,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f6e2.png": {
    "sha1": "476edf4bb00fe803904fdbc2f9919fa96991aeb9",
    "bytes": 5606,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f6e3.png": {
    "sha1": "274d02ce3d5a12cfbc96e84b09e7308cb822deee",
    "bytes": 23224,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f6e4.png": {
    "sha1": "85c0daeea26f4bae9571ba5721db8eeb65afc341",
    "bytes": 25077,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f6eb.png": {
    "sha1": "bdce4c8b26b6c55e6c2b76c8a4dd6a72b1abdae5",
    "bytes": 21302,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f6f0.png": {
    "sha1": "380da9ca45a47e9056c2a89f64262c3199c17b46",
    "bytes": 22950,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f6f3.png": {
    "sha1": "898f484af3f0622109e92c89a38050b52221f69d",
    "bytes": 8725,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f91d.png": {
    "sha1": "366f5d067cde6cf7112beead118c1e23bd6eb783",
    "bytes": 25106,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f932.png": {
    "sha1": "02daddd7dc979a091bd6fab23df2d927f73a3074",
    "bytes": 27413,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f941.png": {
    "sha1": "ba31e5297d22e622bd3d4f21ffca9ccd3694ae8b",
    "bytes": 38995,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f955.png": {
    "sha1": "122e0a503cb3ac651f6910860b9710a36c93fb32",
    "bytes": 23118,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f964.png": {
    "sha1": "9ff261a54efb0428371df4bc995ecd881e5a5edf",
    "bytes": 33511,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f9d1-200d-1f4bb.png": {
    "sha1": "20ca62ae4c72c030370b2fc1ddbb9e43a994b3fc",
    "bytes": 23645,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f9d1-200d-1f91d-200d-1f9d1.png": {
    "sha1": "7bf0c9f175db783c1853900968b7001be5832b3d",
    "bytes": 35022,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f9d8.png": {
    "sha1": "bf134190367381b22e48392c71827246a8afe165",
    "bytes": 25010,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f9e0.png": {
    "sha1": "229a0dc62313b6af0435a18bb9f2f0ef6d3b6e8e",
    "bytes": 33886,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f9e8.png": {
    "sha1": "d53edf762cd6db321011b73f7f3a116a321d2f9f",
    "bytes": 17342,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f9ed.png": {
    "sha1": "655155b7aca64135e3001a955ee0c2c1f6055f3f",
    "bytes": 39893,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f9f1.png": {
    "sha1": "44800c386540b338907dc95e3dffef6531c70f25",
    "bytes": 19942,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f9f3.png": {
    "sha1": "7e8f89f04de6422e6330ce02de8e11e1f5207237",
    "bytes": 8712,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1f9fe.png": {
    "sha1": "ea2400eda95bc3c022cd96e859081b79a633fd2b",
    "bytes": 14345,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1fa99.png": {
    "sha1": "56a97e6ea0fa121192751d57cd448109d0a2171b",
    "bytes": 31044,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1faa8.png": {
    "sha1": "a423be8a2df7f62179f2dd0eaa14473e39ca7284",
    "bytes": 40743,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1fad3.png": {
    "sha1": "2de080dc678d49f7357f64a2b7a71e215eb36c3d",
    "bytes": 49743,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_1fad6.png": {
    "sha1": "968fefc4fd280d664d57f798b26e2e830511d639",
    "bytes": 23574,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_2600.png": {
    "sha1": "1be1ca4ccf2cf6929c167426a9d1e83141c68380",
    "bytes": 18635,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_2615.png": {
    "sha1": "97794ba14f0f09d99af7ea6805ff7b2c74b29e84",
    "bytes": 36365,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_262a.png": {
    "sha1": "e22fcfdadf40b155110c1e82ea4e1dcdb171cb95",
    "bytes": 20529,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_2638.png": {
    "sha1": "e536f32a3257ce04ed62a3b5a1153ec0fa2a688d",
    "bytes": 25775,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_2699.png": {
    "sha1": "6c028f8acbbd631ac337ef7919d5321530c733cf",
    "bytes": 17726,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_26cf.png": {
    "sha1": "03e984b4f2107d2b52dc79ff9ad6a83e49ce3e8c",
    "bytes": 13546,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_26f0.png": {
    "sha1": "74d00fa503e6aca008787b74b7234ee95bc70114",
    "bytes": 24805,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_26fa.png": {
    "sha1": "c1b974eab6166c55ab769ac0d23363c69b926fd9",
    "bytes": 13958,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_26fd.png": {
    "sha1": "f9fe3e24d05d502647bb9dcce74522bfb857e7c3",
    "bytes": 18848,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_2744.png": {
    "sha1": "5878af492c2b88b0c9224da024d087a826b40d07",
    "bytes": 27115,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons/tw_2764.png": {
    "sha1": "6c66acb712463f2928dff2b84aebe0c121f7b4a9",
    "bytes": 13824,
    "category": "icon",
    "source": "Twemoji v14.0.2 (github.com/twitter/twemoji)",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_cutout/drone.png": {
    "sha1": "7f8b62339ac08650d86dc0266f972f84cef08323",
@@ -6135,1169 +6621,1169 @@
    "bytes": 309,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f1e6-1f1eb.svg": {
    "sha1": "021e19b5f160dbe8160f5cda09ce5bd1015b014f",
    "bytes": 24130,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f1e7-1f1e9.svg": {
    "sha1": "260e2c278f394b2f23c7b622c9ee0be48fca98c1",
    "bytes": 239,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f1e8-1f1e6.svg": {
    "sha1": "c8257e62c3f91fb0b0a2486d43bcd87d016510ca",
    "bytes": 910,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f1e8-1f1f3.svg": {
    "sha1": "11fb0d75502abe17cc325fc4c77fe0d3f507236d",
    "bytes": 696,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f1e9-1f1ea.svg": {
    "sha1": "1a8edb7520cb812fd35996134ae823fe8ade03d9",
    "bytes": 271,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f1ea-1f1fa.svg": {
    "sha1": "bdf20eb823e0207e0dea8b11ad82ea3f7e34ab96",
    "bytes": 1280,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f1ee-1f1f7.svg": {
    "sha1": "79a52a66cb60ebe04305873a5b1b45da40c45f03",
    "bytes": 1084,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f1ef-1f1f5.svg": {
    "sha1": "66489712a0cfaa93876ebc7168a32c729fcec066",
    "bytes": 234,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f1f0-1f1ec.svg": {
    "sha1": "f7a706f695327de25d7027d0a6bd2fb2355a9302",
    "bytes": 4981,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f1f0-1f1f7.svg": {
    "sha1": "80100720aae2017e911dab7726ce4eeb73851661",
    "bytes": 1457,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f1f0-1f1ff.svg": {
    "sha1": "dc3d46cb3a00270db1446fe5afc7d83a2c5fd83a",
    "bytes": 26578,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f1f1-1f1f7.svg": {
    "sha1": "1a9ac5c625076c42e56a8c6281cc1aa9372ad57d",
    "bytes": 759,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f1f2-1f1fe.svg": {
    "sha1": "1689dc803b1a0405fd6fa5813875fdec1cf9b91e",
    "bytes": 1046,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f1f3-1f1f5.svg": {
    "sha1": "7618ed245238be358b7cad0ef9b38522b81c06b0",
    "bytes": 726,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f1f5-1f1f0.svg": {
    "sha1": "63477dae4882728909f66438eee5762593a090cc",
    "bytes": 894,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f1f8-1f1e6.svg": {
    "sha1": "a1b7982c829b356d1af7e0023ac589203ce55c3a",
    "bytes": 12286,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f1f8-1f1ec.svg": {
    "sha1": "9b25e688e474917d6a4bb731bec735458a0ecca7",
    "bytes": 881,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f1f9-1f1ed.svg": {
    "sha1": "a9413d56f898ff290c738b8d07ccccf96f20ab46",
    "bytes": 382,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f1f9-1f1ef.svg": {
    "sha1": "d422fb26658581e69fa67afbbd8a26f3c304cee7",
    "bytes": 2052,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f1f9-1f1f2.svg": {
    "sha1": "7855a6925a37d10ca1855d8e12d6352a1980afff",
    "bytes": 5125,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f1fa-1f1ff.svg": {
    "sha1": "ed83e3cbaed67cf44c549de96971cfb65139c776",
    "bytes": 1555,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f1fb-1f1f3.svg": {
    "sha1": "59f29b4f274ac6db6ed60636e383d25145985e07",
    "bytes": 328,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f304.svg": {
    "sha1": "daecba5300341db6a7b44fe35d96c6f50d20e40e",
    "bytes": 1988,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f305.svg": {
    "sha1": "c345c7fa1291366b81e364c9e8a248301ca186d1",
    "bytes": 2763,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f306.svg": {
    "sha1": "161562041e00d076b7d5ed821db147e0fca869c6",
    "bytes": 580,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f307.svg": {
    "sha1": "add21f4fdaa9c7366f04dda198eb536411613edc",
    "bytes": 2127,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f309.svg": {
    "sha1": "b3645d7cf9dd6a7697b2a5a55da4d1474014d79b",
    "bytes": 1160,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f30a.svg": {
    "sha1": "db6c885af397d02cf13f4009d001d58f66b537ef",
    "bytes": 687,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f30b.svg": {
    "sha1": "bf5d238738b717779f4b53702d9c93a7387b6afb",
    "bytes": 6140,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f30c.svg": {
    "sha1": "7a8b8fe395d642a8e779dd2b7ce09d1abf47896f",
    "bytes": 3775,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f30d.svg": {
    "sha1": "41440d6a845cff94f3f0096c7946fc6419354d98",
    "bytes": 1156,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f30f.svg": {
    "sha1": "a6d7932e3a9c50d1a96eb856b489f50623ce0624",
    "bytes": 2094,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f319.svg": {
    "sha1": "74e0cd612841b7e62da015d8395abe9ded3f153c",
    "bytes": 622,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f321.svg": {
    "sha1": "aee2f274b6b020ffd0281f46a7386349eb23e7b8",
    "bytes": 1748,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f327.svg": {
    "sha1": "a3983f3549a01ff56bff754cb84bbaf0458ba47f",
    "bytes": 1327,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f331.svg": {
    "sha1": "f8affcafd09e5e9569912942cfc43140eb3b4599",
    "bytes": 515,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f336.svg": {
    "sha1": "09edf0d744cbf2586d1caa9d235f796541c5ecd9",
    "bytes": 602,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f33e.svg": {
    "sha1": "33d35a40ad863492293c7b8e10eb4206bc39230c",
    "bytes": 1676,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f33f.svg": {
    "sha1": "ad3915423d92984ac3c55d2c6430280d92d2c596",
    "bytes": 1788,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f343.svg": {
    "sha1": "068e911c0e825687d508fb097c93d604f8733e78",
    "bytes": 1724,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f356.svg": {
    "sha1": "e7d524b7addb6cb679c8edc56ab38b76e9fbeb0d",
    "bytes": 1127,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f35b.svg": {
    "sha1": "a1d2dc451b9e8f979333eb3c636b3cbe3cdf0205",
    "bytes": 1537,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f35c.svg": {
    "sha1": "ac86183eab4a994aae0a08ccc973cf4b663c12ba",
    "bytes": 3537,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f36f.svg": {
    "sha1": "a0bdfaec43628c34a489f64f651b6592b3f48d0c",
    "bytes": 1149,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f372.svg": {
    "sha1": "97aa48ae44043146da8f521675abaf651084ae16",
    "bytes": 1339,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f375.svg": {
    "sha1": "b321e0c66ecf741b6aa98ecbd544704e2e699f52",
    "bytes": 1131,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f393.svg": {
    "sha1": "e26973e895e349ce3b06f5e3e48b0d2e6910efa9",
    "bytes": 958,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f3ac.svg": {
    "sha1": "38c53c41571aed0e2738b8cee3737d773746b0a7",
    "bytes": 622,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f3ad.svg": {
    "sha1": "d08e092f571c6851dad890acef229c6faab32cea",
    "bytes": 1680,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f3af.svg": {
    "sha1": "61b30d8748b949a6feeb744f34b454c21e972f43",
    "bytes": 1029,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f3be.svg": {
    "sha1": "f1bc91d44fb221fce2b9abbb53dd01de889970e5",
    "bytes": 857,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f3cf.svg": {
    "sha1": "4aae708882be014dfc61c083af5f5fc829ac22a9",
    "bytes": 667,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f3d4.svg": {
    "sha1": "1f23b37a490357e4e375d02ab64f9f0248de8e97",
    "bytes": 1911,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f3d5.svg": {
    "sha1": "f6c6d51ab6351986951638bbfacf18b3903c6997",
    "bytes": 3035,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f3d6.svg": {
    "sha1": "9124dabce0316a6bc7dc3ddae4ffe735dca5dd3b",
    "bytes": 1388,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f3d7.svg": {
    "sha1": "05a940713231da8929be3e74e728389a977869b4",
    "bytes": 1753,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f3d9.svg": {
    "sha1": "bcd1a03caa185cbf2deef8166b39bd234ae86dde",
    "bytes": 580,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f3da.svg": {
    "sha1": "6556babf7d10f5d792c62b0b283b747ea4f455d8",
    "bytes": 1152,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f3db.svg": {
    "sha1": "95e183009c938f3822c41aed09781e5ff3b04ede",
    "bytes": 1490,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f3dc.svg": {
    "sha1": "e3ce8c908c209d7545f0ec829704e9989baf4673",
    "bytes": 2390,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f3dd.svg": {
    "sha1": "73ce89cac18524302f783a4181f761daaa0db9aa",
    "bytes": 3201,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f3df.svg": {
    "sha1": "38115c30a75706b62ffaa9736ba682c98264cf49",
    "bytes": 3430,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f3e6.svg": {
    "sha1": "ec0d6b9cbc617211d13ea2daf0622343749bffd1",
    "bytes": 878,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f3ed.svg": {
    "sha1": "2ef392739de2f11b96adcfcd50b5f5769ca41f09",
    "bytes": 1401,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f3ee.svg": {
    "sha1": "96d593786afe81c502dc62300477990061dd8354",
    "bytes": 903,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f3ef.svg": {
    "sha1": "c5c7e2dfcbdbe38cfe70775ccc2551d8d526afe0",
    "bytes": 659,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f3f0.svg": {
    "sha1": "37dbf79df5011ec1cd4d43ab80e743a3b5a7eb55",
    "bytes": 1010,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f3f9.svg": {
    "sha1": "068e73edd9793987957b9abe354256afd89e836b",
    "bytes": 1974,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f440.svg": {
    "sha1": "504e124d8e2156265efb67909ebb1331620daf0a",
    "bytes": 1060,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f446.svg": {
    "sha1": "cffa2d86290c27f5de370cf54937cd7a28917fb8",
    "bytes": 553,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f447.svg": {
    "sha1": "b80d789cda8d53693bee8a83bb8a921a3978895e",
    "bytes": 558,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f448.svg": {
    "sha1": "edcc59fa2a8650eca57be95a4b8e25d8b460504d",
    "bytes": 571,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f449.svg": {
    "sha1": "e6620a7b4e00326c5b527ceae7d3c62b6b243059",
    "bytes": 563,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f451.svg": {
    "sha1": "c3e9e36269cdd7663a437584cc54097e979c2818",
    "bytes": 1311,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f465.svg": {
    "sha1": "4775308a4dd10f510f37aab032776e536248f5db",
    "bytes": 1092,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f46a.svg": {
    "sha1": "f3080a89f2886fe00748c02efc9fbe9f5fa4d534",
    "bytes": 4292,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f48e.svg": {
    "sha1": "6ac2f699a69f5be83bd5fc7e80d57c979e35d501",
    "bytes": 301,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f494.svg": {
    "sha1": "e27c117f875f235272223eebcf4e3c08facc9ca4",
    "bytes": 626,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f4a1.svg": {
    "sha1": "0310db58ae88d05e673f251788805cf6f0f38a57",
    "bytes": 1078,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f4a2.svg": {
    "sha1": "05c2db139920865ccc1d117534479bf65ea737e6",
    "bytes": 994,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f4a3.svg": {
    "sha1": "705a3335a37e5d5da1cfb56a55de95323e3c2246",
    "bytes": 349,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f4a5.svg": {
    "sha1": "54f1411190c04bf031e3f3a551eba6692e32d45f",
    "bytes": 842,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f4a7.svg": {
    "sha1": "57bf439b15e39b70f59f374f6cda70b403e17e67",
    "bytes": 239,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f4a8.svg": {
    "sha1": "e8111bf87aab374e9cdecd300cefbacf583b5e2c",
    "bytes": 625,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f4aa.svg": {
    "sha1": "9c1b26321f0d917e6ea3858ed5aa9e6c08be19d6",
    "bytes": 1205,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f4ac.svg": {
    "sha1": "ca7bbecac6ddf71ccc896cc6c9d00fcb085b08dc",
    "bytes": 423,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f4b0.svg": {
    "sha1": "5f37ed0a81327de49993e83998af7ccf27736192",
    "bytes": 1314,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f4b5.svg": {
    "sha1": "e5da1104ea33cf32846132d7f4e595a39c7466c6",
    "bytes": 1163,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f4b8.svg": {
    "sha1": "394e6746f8df722cb6178aa9e826d8ba37a61b59",
    "bytes": 4954,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f4b9.svg": {
    "sha1": "23c755cde6e2c55e7a6c16007a1a77bf95ea9ac4",
    "bytes": 1272,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f4bb.svg": {
    "sha1": "a1cbd41f1628aee91610a3480e3506bbcd6d7cdb",
    "bytes": 1188,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f4bc.svg": {
    "sha1": "08f6139e131b9a0be5342ff255e072346ce9ef7b",
    "bytes": 651,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f4c4.svg": {
    "sha1": "f503e291d084b4f6e4347aab9de4675bdfd40856",
    "bytes": 972,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f4c5.svg": {
    "sha1": "b41658d39d59680d745809d0f47d9bcad34b7df4",
    "bytes": 1923,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f4c8.svg": {
    "sha1": "c2d2846e1d2976364397f5b8d74b2bf3d3ac22da",
    "bytes": 993,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f4c9.svg": {
    "sha1": "b793d0e210e99c9b3c1b2d08b41e404bb0da0d6a",
    "bytes": 990,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f4ca.svg": {
    "sha1": "d9f3686ce16cb5bceccf65c77ae2ab0e274c07e7",
    "bytes": 872,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f4d6.svg": {
    "sha1": "68ab4c4c296d4bd268b6fb157e1210a6b13e3831",
    "bytes": 853,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f4dc.svg": {
    "sha1": "83ef1c547580e53ee880c12ff2e31ad08230d7de",
    "bytes": 912,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f4e3.svg": {
    "sha1": "342e222ce4850334e61f30c095dafdd6b4eb269a",
    "bytes": 404,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f4e6.svg": {
    "sha1": "35b216941d2706c46621800b344edc990c1f4d4d",
    "bytes": 1556,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f4f1.svg": {
    "sha1": "043a33225b0a8096f9287daccc07c3eea95c3974",
    "bytes": 184,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f50b.svg": {
    "sha1": "b2a3fa5d21b6fd7438c2abd9133f52c07c61d325",
    "bytes": 992,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f512.svg": {
    "sha1": "d131271ebf9535c540de16468048bbd3f74bab14",
    "bytes": 318,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f513.svg": {
    "sha1": "b7ccda753a83770188a173591d1c7987311b8acf",
    "bytes": 347,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f525.svg": {
    "sha1": "fc3cdd9222c027f1b41f9b3d872a31f263e8d6f2",
    "bytes": 822,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f549.svg": {
    "sha1": "fdbef1c847899f8abec73fafe811bf0b2083c3c2",
    "bytes": 1209,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f54a.svg": {
    "sha1": "f14ffc30b1a34d2c8edad099f740c24e021ccc54",
    "bytes": 1186,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f54b.svg": {
    "sha1": "8661a60e6b8a73827603db8fdf3ea68a0b48eb74",
    "bytes": 1973,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f54c.svg": {
    "sha1": "d4d07fbced256226f4b74a20e0c26fe347ca7119",
    "bytes": 1179,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f573.svg": {
    "sha1": "6e81e533ed2c1e243c4d476cf95605db6ac775de",
    "bytes": 575,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f5dd.svg": {
    "sha1": "f7b6e6b65bf111f332e6767de3e964a3c9a812ce",
    "bytes": 1630,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f5f3.svg": {
    "sha1": "b77638aa03e7defe9677250c657fe2c7a9fd2b21",
    "bytes": 1216,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f5fa.svg": {
    "sha1": "0ebaa6e80c4d7c7274dced433f011e2b6dae5c93",
    "bytes": 5682,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f5fb.svg": {
    "sha1": "b436b7a058ce1ed142880b63be7dd6479d921341",
    "bytes": 3047,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f5fc.svg": {
    "sha1": "64fdf85ba597fb338c40e326bdd8cb21a1d74ebe",
    "bytes": 1652,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f5fd.svg": {
    "sha1": "46507e6dafb16a66d19b6d4f370a985c71af7681",
    "bytes": 1401,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f680.svg": {
    "sha1": "aa0d4e6225e9c5ecf65488ac43b9484226a798e8",
    "bytes": 677,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f682.svg": {
    "sha1": "cf2e7e40300e0afd10a34c175321fc93a2efde4a",
    "bytes": 1747,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f697.svg": {
    "sha1": "4648f06133e4937956174c18fe42a2b5251b992f",
    "bytes": 526,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f69b.svg": {
    "sha1": "ab2711f287f6362c8ec4c7bbaca599adef7865c8",
    "bytes": 704,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f6a2.svg": {
    "sha1": "34984e4200e8176351172ccfbb451874623c3ca7",
    "bytes": 889,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f6a5.svg": {
    "sha1": "1f2edbd588e2bac4dcd924313bbb7e29e748203c",
    "bytes": 329,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f6a6.svg": {
    "sha1": "70e5f1a03060094cc3ffd23cae679071fca540ac",
    "bytes": 476,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f6a7.svg": {
    "sha1": "7161b1c6f81f1adbd0d67087a17f55201f4c2502",
    "bytes": 462,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f6aa.svg": {
    "sha1": "eec520dd05ad3d06200bd49820e6ec021c140329",
    "bytes": 948,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f6ab.svg": {
    "sha1": "6d87aae6e20b017dbb84961ec0de63b0377349bf",
    "bytes": 363,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f6b6.svg": {
    "sha1": "65f60cea6d1bc5335cd705b47cc098008e6878de",
    "bytes": 3395,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f6b7.svg": {
    "sha1": "476e169bfd245a2e0fc359d5bda49a0bc305a8b2",
    "bytes": 1174,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f6d5.svg": {
    "sha1": "f614b6d549a2e204fd7aa11df110058f4abb1871",
    "bytes": 2324,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f6e1.svg": {
    "sha1": "0d534b09038847fc79497ac76aa3e122e9897921",
    "bytes": 433,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f6e2.svg": {
    "sha1": "85dca885a7ffd24d1ec5804108944f16d91c861b",
    "bytes": 841,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f6e3.svg": {
    "sha1": "8d46cb0d8d4bd70f61584caf6da366f4cdf8cbf3",
    "bytes": 1800,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f6e4.svg": {
    "sha1": "45037f1543aa86c7b956b752418367cc8c5d0964",
    "bytes": 1777,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f6eb.svg": {
    "sha1": "9f942b03f970c036f916cae46de210b60fbdb6e2",
    "bytes": 1744,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f6f0.svg": {
    "sha1": "f3b1fa12e77c2d5577389a8671ce256350922697",
    "bytes": 2310,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f6f3.svg": {
    "sha1": "b6bac4d7cc29fc78f38ec3ed65e7bef1e6693819",
    "bytes": 1051,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f91d.svg": {
    "sha1": "a04d286b0ccf434f410838d350bedac75f80f55c",
    "bytes": 2982,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f932.svg": {
    "sha1": "d1d5410d91904951898b940ab2603c9c868299eb",
    "bytes": 3312,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f941.svg": {
    "sha1": "d34837b447353ac44856e994337a5864b0064f95",
    "bytes": 1531,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f955.svg": {
    "sha1": "45af58ff868f7f2981a69651d72d54104a1f16ed",
    "bytes": 1035,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f964.svg": {
    "sha1": "55bf11e67c41cf9c060d810705fd81885d088af5",
    "bytes": 2616,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f9d1-200d-1f4bb.svg": {
    "sha1": "180fac507265eb6884fce92bf5c6875bfe68bdb9",
    "bytes": 2392,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f9d1-200d-1f91d-200d-1f9d1.svg": {
    "sha1": "4c2921aa1a0cb03ff3870ddad0f39257375c9736",
    "bytes": 5028,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f9d8.svg": {
    "sha1": "e7772e30e78c2a0d83cdff8f3792182b26382984",
    "bytes": 4110,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f9e0.svg": {
    "sha1": "9ca0f1a505ddc0c01c448197109e1102291bcf6f",
    "bytes": 5320,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f9e8.svg": {
    "sha1": "fc466b77dc7732a044af2be719bbdb641e8887c3",
    "bytes": 1226,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f9ed.svg": {
    "sha1": "76c66a62f88f1d66a09bd4664a7e6e9f190a6758",
    "bytes": 636,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f9f1.svg": {
    "sha1": "af8390c4e7e0d9aeaab9bfdbdc7653ad0781eae2",
    "bytes": 1514,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f9f3.svg": {
    "sha1": "f62ce091903aa93642ef15732d83a74b72004859",
    "bytes": 1275,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1f9fe.svg": {
    "sha1": "e78618d7752d90c000f5e89b4c9af74e6c72314e",
    "bytes": 704,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1fa99.svg": {
    "sha1": "1030e8c4d03acd97161df5e36ef43b51686a3fa5",
    "bytes": 2721,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1faa8.svg": {
    "sha1": "e392535a72345460e6e791747b24c9b3ab1f69c2",
    "bytes": 3579,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1fad3.svg": {
    "sha1": "d5102ef5cea9f600d2af44a2b19f0ccf9b16950b",
    "bytes": 2555,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_1fad6.svg": {
    "sha1": "01e2f91e4ee5316f044849a2339a3757b42cde88",
    "bytes": 2044,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_2600.svg": {
    "sha1": "2224ffe86a6a61d7ba854435ac6f2d3ea7c12253",
    "bytes": 759,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_2615.svg": {
    "sha1": "32821530a2a30e36a7424e211a093583a9b7a8ab",
    "bytes": 1294,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_262a.svg": {
    "sha1": "87e2668d847aba798ccb5f3e3d5af52d23f06503",
    "bytes": 1414,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_2638.svg": {
    "sha1": "5ce347ef3dd8d0f854f90e2d9f6861a95b08386b",
    "bytes": 1819,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_2699.svg": {
    "sha1": "be79bc36f03c5d54d4bcb266338f8a314177b6e3",
    "bytes": 1014,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_26cf.svg": {
    "sha1": "8aaf7d267a0e08955fdd94239ac73fc72a13d000",
    "bytes": 597,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_26f0.svg": {
    "sha1": "1e77e796f9658655d5c522ff8da56034baf6aa88",
    "bytes": 1188,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_26fa.svg": {
    "sha1": "6eb1399f193b55080cb281b9c6e53c831f26d2d5",
    "bytes": 826,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_26fd.svg": {
    "sha1": "19b45a97472a4884ea0934521ea4d9936c19f251",
    "bytes": 1644,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_2744.svg": {
    "sha1": "0e29553aa4c644bba552563be4f819b1354f0b36",
    "bytes": 1445,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "icons_svg/tw_2764.svg": {
    "sha1": "61bd815f1497863265a76d92623042835e5e7fe2",
    "bytes": 368,
    "category": "icon source",
    "source": "Twemoji SVG",
-   "licence": "CC-BY 4.0 (\u00a9 Twitter/X)"
+   "licence": "CC-BY 4.0 (© Twitter/X)"
   },
   "ne_50m_admin_1_states_provinces.geojson": {
    "sha1": "9dc46fc9dc36cf322dd14c245ef18be8fbf97ed0",
@@ -7394,7 +7880,7 @@
    "bytes": 481587,
    "category": "photo",
    "source": "Wikimedia Commons (url, artist, licence per file in photos/meta.json)",
-   "licence": "per file \u2014 see photos/meta.json",
+   "licence": "per file — see photos/meta.json",
    "parts": [
     {
      "sha1": "3ec2f425a99112a894fa01ab1e593d66fe2f27b0",
@@ -7411,7 +7897,7 @@
    "bytes": 1141723,
    "category": "photo",
    "source": "Wikimedia Commons (url, artist, licence per file in photos/meta.json)",
-   "licence": "per file \u2014 see photos/meta.json",
+   "licence": "per file — see photos/meta.json",
    "parts": [
     {
      "sha1": "b0967a24ba5bd2c51b839c9b0dbb98969d84ca83",
@@ -7436,14 +7922,14 @@
    "bytes": 21736,
    "category": "photo",
    "source": "Wikimedia Commons (url, artist, licence per file in photos/meta.json)",
-   "licence": "per file \u2014 see photos/meta.json"
+   "licence": "per file — see photos/meta.json"
   },
   "photos/Mk_VII_Helmet_MOD_45150536.jpg": {
    "sha1": "cd9c6cb6c9d9f4c836922a3c4a78e3c200952630",
    "bytes": 323673,
    "category": "photo",
    "source": "Wikimedia Commons (url, artist, licence per file in photos/meta.json)",
-   "licence": "per file \u2014 see photos/meta.json",
+   "licence": "per file — see photos/meta.json",
    "parts": [
     {
      "sha1": "81dcbf41cca660b4209cc52d954d07461fb9863d",
@@ -7460,14 +7946,14 @@
    "bytes": 1077,
    "category": "photo",
    "source": "Wikimedia Commons (url, artist, licence per file in photos/meta.json)",
-   "licence": "per file \u2014 see photos/meta.json"
+   "licence": "per file — see photos/meta.json"
   },
   "photos/flag_ukraine_960.png": {
    "sha1": "55cd5a24a3dd1c24f6d468eedecc7ff6a8503620",
    "bytes": 704,
    "category": "photo",
    "source": "Wikimedia Commons (url, artist, licence per file in photos/meta.json)",
-   "licence": "per file \u2014 see photos/meta.json"
+   "licence": "per file — see photos/meta.json"
   },
   "photos/meta.json": {
    "sha1": "fa1e05c2d7a94a435467ed39167713723fdb7df9",
@@ -7481,97 +7967,97 @@
    "bytes": 61484,
    "category": "sfx",
    "source": "Edit Labs AI SFX kit (.opencode/skills/motion-arquivo/motor/kit/sfx)",
-   "licence": "Edit Labs AI production kit \u2014 see NOTICE.md"
+   "licence": "Edit Labs AI production kit — see NOTICE.md"
   },
   "sfx/chicote.wav": {
    "sha1": "0ba34a67b3520240ca2f244067c0d7b15a42ba02",
    "bytes": 65324,
    "category": "sfx",
    "source": "Edit Labs AI SFX kit (.opencode/skills/motion-arquivo/motor/kit/sfx)",
-   "licence": "Edit Labs AI production kit \u2014 see NOTICE.md"
+   "licence": "Edit Labs AI production kit — see NOTICE.md"
   },
   "sfx/clique.wav": {
    "sha1": "5ef1de49de0e8f218e3e853da401583785cab4fb",
    "bytes": 23084,
    "category": "sfx",
    "source": "Edit Labs AI SFX kit (.opencode/skills/motion-arquivo/motor/kit/sfx)",
-   "licence": "Edit Labs AI production kit \u2014 see NOTICE.md"
+   "licence": "Edit Labs AI production kit — see NOTICE.md"
   },
   "sfx/digitar.wav": {
    "sha1": "3ec226466f18d32740fafb0641e5bf80144db0e3",
    "bytes": 96044,
    "category": "sfx",
    "source": "Edit Labs AI SFX kit (.opencode/skills/motion-arquivo/motor/kit/sfx)",
-   "licence": "Edit Labs AI production kit \u2014 see NOTICE.md"
+   "licence": "Edit Labs AI production kit — see NOTICE.md"
   },
   "sfx/giz.wav": {
    "sha1": "37c62f13f7d499582f90a96ce6235ce304f9bd19",
    "bytes": 69164,
    "category": "sfx",
    "source": "Edit Labs AI SFX kit (.opencode/skills/motion-arquivo/motor/kit/sfx)",
-   "licence": "Edit Labs AI production kit \u2014 see NOTICE.md"
+   "licence": "Edit Labs AI production kit — see NOTICE.md"
   },
   "sfx/glitch.wav": {
    "sha1": "68e6e81a625bc390332c5c410cd091efa4e2a75e",
    "bytes": 119084,
    "category": "sfx",
    "source": "Edit Labs AI SFX kit (.opencode/skills/motion-arquivo/motor/kit/sfx)",
-   "licence": "Edit Labs AI production kit \u2014 see NOTICE.md"
+   "licence": "Edit Labs AI production kit — see NOTICE.md"
   },
   "sfx/obturador.wav": {
    "sha1": "0e58afa66b4f558bb3513fe563fc658195f29ba5",
    "bytes": 30764,
    "category": "sfx",
    "source": "Edit Labs AI SFX kit (.opencode/skills/motion-arquivo/motor/kit/sfx)",
-   "licence": "Edit Labs AI production kit \u2014 see NOTICE.md"
+   "licence": "Edit Labs AI production kit — see NOTICE.md"
   },
   "sfx/papel.wav": {
    "sha1": "c448bb11c841a268c1c82ae8ec006fcf00a49b33",
    "bytes": 80684,
    "category": "sfx",
    "source": "Edit Labs AI SFX kit (.opencode/skills/motion-arquivo/motor/kit/sfx)",
-   "licence": "Edit Labs AI production kit \u2014 see NOTICE.md"
+   "licence": "Edit Labs AI production kit — see NOTICE.md"
   },
   "sfx/pop.wav": {
    "sha1": "aed10ce9062ad18d7b7a746e2e921d2d497a60a7",
    "bytes": 26924,
    "category": "sfx",
    "source": "Edit Labs AI SFX kit (.opencode/skills/motion-arquivo/motor/kit/sfx)",
-   "licence": "Edit Labs AI production kit \u2014 see NOTICE.md"
+   "licence": "Edit Labs AI production kit — see NOTICE.md"
   },
   "sfx/sub_boom.wav": {
    "sha1": "c2ba41bc09c7623691541315ff6af1d2318ff66d",
    "bytes": 211244,
    "category": "sfx",
    "source": "Edit Labs AI SFX kit (.opencode/skills/motion-arquivo/motor/kit/sfx)",
-   "licence": "Edit Labs AI production kit \u2014 see NOTICE.md"
+   "licence": "Edit Labs AI production kit — see NOTICE.md"
   },
   "sfx/swish.wav": {
    "sha1": "4602f94ffb05c7de6fe362868847626b0d685432",
    "bytes": 53804,
    "category": "sfx",
    "source": "Edit Labs AI SFX kit (.opencode/skills/motion-arquivo/motor/kit/sfx)",
-   "licence": "Edit Labs AI production kit \u2014 see NOTICE.md"
+   "licence": "Edit Labs AI production kit — see NOTICE.md"
   },
   "sfx/tique.wav": {
    "sha1": "c022aba39ea79ff4a7bb134d0c1b4d6d306c15f2",
    "bytes": 7724,
    "category": "sfx",
    "source": "Edit Labs AI SFX kit (.opencode/skills/motion-arquivo/motor/kit/sfx)",
-   "licence": "Edit Labs AI production kit \u2014 see NOTICE.md"
+   "licence": "Edit Labs AI production kit — see NOTICE.md"
   },
   "sfx/whoosh.wav": {
    "sha1": "e26846a4b700df7804123d23135e13fa99b10f7a",
    "bytes": 96044,
    "category": "sfx",
    "source": "Edit Labs AI SFX kit (.opencode/skills/motion-arquivo/motor/kit/sfx)",
-   "licence": "Edit Labs AI production kit \u2014 see NOTICE.md"
+   "licence": "Edit Labs AI production kit — see NOTICE.md"
   },
   "space/earth_lights_2048.png": {
    "sha1": "7553dd60d854f548ee527d0a4a4da56dc7229bad",
    "bytes": 410160,
    "category": "space",
-   "source": "NASA Earth Observatory \u2014 Earth at Night",
+   "source": "NASA Earth Observatory — Earth at Night",
    "licence": "Public domain (NASA)",
    "parts": [
     {
@@ -7588,7 +8074,7 @@
    "sha1": "abd878a15032e234b9b3401a6702c1e301bdb85c",
    "bytes": 5033486,
    "category": "space",
-   "source": "NASA Visible Earth \u2014 cloud composite",
+   "source": "NASA Visible Earth — cloud composite",
    "licence": "Public domain (NASA)",
    "parts": [
     {
@@ -7661,7 +8147,7 @@
    "sha1": "8d6185984575a2c6654a6b0819196f4216b9c974",
    "bytes": 3962744,
    "category": "space",
-   "source": "Hubble Space Telescope \u2014 Pinwheel Galaxy M101 (STScI-PRC2006-10d)",
+   "source": "Hubble Space Telescope — Pinwheel Galaxy M101 (STScI-PRC2006-10d)",
    "licence": "Public domain (NASA/ESA)",
    "parts": [
     {
@@ -7722,7 +8208,7 @@
    "sha1": "9fdbd2967a5dfd86eb06f9c81fe883203452bd8f",
    "bytes": 12656617,
    "category": "space",
-   "source": "Hubble Space Telescope \u2014 M74 (NASA/ESA)",
+   "source": "Hubble Space Telescope — M74 (NASA/ESA)",
    "licence": "Public domain (NASA/ESA)",
    "parts": [
     {
@@ -7908,7 +8394,7 @@
    "sha1": "99ada4dd42a0edc1ce2d646a8877b9fe3ec50c3d",
    "bytes": 1392914,
    "category": "space",
-   "source": "NASA Visible Earth \u2014 Blue Marble",
+   "source": "NASA Visible Earth — Blue Marble",
    "licence": "Public domain (NASA)",
    "parts": [
     {
@@ -7933,12 +8419,89 @@
     }
    ]
   },
+  "space/world_blue_marble_hi.png": {
+   "sha1": "cc7a9130afae4a5d98061edeb221700da34c335f",
+   "bytes": 5269945,
+   "category": "Earth texture",
+   "source": "NASA Blue Marble 2002 (public domain, via Wikimedia Commons 3840px lossless PNG)",
+   "licence": "Public domain (NASA)",
+   "parts": [
+    {
+     "sha1": "9e232ea04fe1bd56002f3be364f054f58a95fe38",
+     "bytes": 320000
+    },
+    {
+     "sha1": "c19834250bd0a5205237c542cad7881849f06b32",
+     "bytes": 320000
+    },
+    {
+     "sha1": "63b98dc00f835fe60c3abd6292559effcfc8e6b6",
+     "bytes": 320000
+    },
+    {
+     "sha1": "933141248e2305c24756cac960a9d8766d85649b",
+     "bytes": 320000
+    },
+    {
+     "sha1": "a0c65f1e6e4ff991fbcb3b26243aa47b2767e883",
+     "bytes": 320000
+    },
+    {
+     "sha1": "b48b1df7acf2cdfb7bd7a99ccf4fcd36059b7a04",
+     "bytes": 320000
+    },
+    {
+     "sha1": "2fda0314db01ba51a3dcdbe8884f1ee2d5b48a5e",
+     "bytes": 320000
+    },
+    {
+     "sha1": "698819270a420ba918d043327a2647441f4a3320",
+     "bytes": 320000
+    },
+    {
+     "sha1": "d72b17ba81c260b1beeaa31acf196efedb251b27",
+     "bytes": 320000
+    },
+    {
+     "sha1": "0c3447292d93f549914b253b078ed2c2707e5427",
+     "bytes": 320000
+    },
+    {
+     "sha1": "646a5b07b1791fb4b4e24765772e9382a1c6b20d",
+     "bytes": 320000
+    },
+    {
+     "sha1": "a362c8a6acbe8eecf6723ca768aa209376fd103d",
+     "bytes": 320000
+    },
+    {
+     "sha1": "65c25b1a2710e1638147efae7d31fdfd155b9b58",
+     "bytes": 320000
+    },
+    {
+     "sha1": "82bba24f71d3d0e4d3fd7c29e874ec27e4469875",
+     "bytes": 320000
+    },
+    {
+     "sha1": "d5d418671bdf7d5653f50fe9cc3cc441a95e9168",
+     "bytes": 320000
+    },
+    {
+     "sha1": "a7d670420c6baa1db13924edae76df721a5fc548",
+     "bytes": 320000
+    },
+    {
+     "sha1": "f4d0d1d158fae2b06039459c17075e45aafe3ee2",
+     "bytes": 149945
+    }
+   ]
+  },
   "variants/india-long/geo/esri_asia5.jpg": {
    "sha1": "26c6847941f679178f325f69d76354d39f5ab0ee",
    "bytes": 1302531,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md",
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md",
    "parts": [
     {
      "sha1": "e198441e1b0af8b1f45b2c0d584e046c2420d2f6",
@@ -7967,14 +8530,14 @@
    "bytes": 185,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md"
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
   },
   "variants/india-long/geo/esri_wakhan10.jpg": {
    "sha1": "c67ad9cb62cd66b2d63318cc910ea7b71e98dbd3",
    "bytes": 9049842,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md",
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md",
    "parts": [
     {
      "sha1": "3c5f5333116b331889ba4aa4698c6ad4b57c0383",
@@ -8099,7 +8662,7 @@
    "bytes": 192,
    "category": "satellite mosaic",
    "source": "Esri World Imagery tile cache / mosaic (built by scripts/fetch_tiles.py)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md"
+   "licence": "© Esri, Maxar, Earthstar Geographics, and the GIS User Community — see NOTICE.md"
   },
   "variants/india-long/space/milkyway.jpg": {
    "sha1": "9fbb02d9c787036d3ecf425ab768b86a8c645c20",
@@ -8206,7 +8769,7 @@
    "sha1": "42ff3d85110a996126a0023531fb6fdfaa96916e",
    "bytes": 20037009,
    "category": "space",
-   "source": "NASA Visible Earth \u2014 Blue Marble",
+   "source": "NASA Visible Earth — Blue Marble",
    "licence": "Public domain (NASA)",
    "parts": [
     {
@@ -8462,492 +9025,6 @@
      "bytes": 197009
     }
    ]
-  },
-  "geo/esri_uzb5.jpg": {
-   "sha1": "906353fa91c1f5fc1ec1ea3421350a43c2e56a0d",
-   "bytes": 1117046,
-   "category": "satellite mosaic",
-   "source": "Esri World Imagery (built server-side)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md",
-   "parts": [
-    {
-     "sha1": "946c40cf49f51d6440f2c2e432687ae9b47e842b",
-     "bytes": 320000
-    },
-    {
-     "sha1": "c76fe7aa2c847fee1337a662f0fe4d33cd0720d4",
-     "bytes": 320000
-    },
-    {
-     "sha1": "32c23efb5dc62299e05c605d5637aba5b0e92b55",
-     "bytes": 320000
-    },
-    {
-     "sha1": "649b399b67104f8bcf286963ef51793e2225a662",
-     "bytes": 157046
-    }
-   ]
-  },
-  "geo/esri_uzb5.json": {
-   "sha1": "05c44f291f462607bb74fc75f77ad0ffe3c0aec5",
-   "bytes": 183,
-   "category": "satellite mosaic",
-   "source": "Esri World Imagery (built server-side)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md"
-  },
-  "geo/esri_uzb7.jpg": {
-   "sha1": "c2f4e717410299ccd0984ddb8eb9af5dd74b99ca",
-   "bytes": 2332808,
-   "category": "satellite mosaic",
-   "source": "Esri World Imagery (built server-side)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md",
-   "parts": [
-    {
-     "sha1": "0cb3bf3b048771787bae028e9a5c2f6ff8d4c24b",
-     "bytes": 320000
-    },
-    {
-     "sha1": "d3a15fa4d0749169d0b3d349705025cb599c3c8f",
-     "bytes": 320000
-    },
-    {
-     "sha1": "84c199a1cebe3ad7185906deefd38d6fb3b984e2",
-     "bytes": 320000
-    },
-    {
-     "sha1": "508878df064590feab43992c46ac489fd59fa311",
-     "bytes": 320000
-    },
-    {
-     "sha1": "6df6c93f05079f9cbe1f91521f54f4eed5a3446f",
-     "bytes": 320000
-    },
-    {
-     "sha1": "acef6b96a8ee7fac0a9a35a9a2c6a97b8bb92f7b",
-     "bytes": 320000
-    },
-    {
-     "sha1": "45dcd28fe9d1508c4a0a3a569871f6aa5dfd1232",
-     "bytes": 320000
-    },
-    {
-     "sha1": "433c24ef4f8aceba2696a03fae98b9bb69969205",
-     "bytes": 92808
-    }
-   ]
-  },
-  "geo/esri_uzb7.json": {
-   "sha1": "594afc0cd091a65c6a661ecaf5d4ded45d778098",
-   "bytes": 183,
-   "category": "satellite mosaic",
-   "source": "Esri World Imagery (built server-side)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md"
-  },
-  "geo/esri_tashkent11.jpg": {
-   "sha1": "df449b1d05551bde9e657c54221d21408c52b9ac",
-   "bytes": 7125592,
-   "category": "satellite mosaic",
-   "source": "Esri World Imagery (built server-side)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md",
-   "parts": [
-    {
-     "sha1": "43699f97f5abe12d1575dfb384ebe3cde17ae1ba",
-     "bytes": 320000
-    },
-    {
-     "sha1": "85245721f745ef7146077ffc2dccb7f0ee9d899f",
-     "bytes": 320000
-    },
-    {
-     "sha1": "36c36cb40a2cbcfad20844d1ecbf40e4d7c0cf18",
-     "bytes": 320000
-    },
-    {
-     "sha1": "d394d8d0eff1f1d32690ae911a8ab284a491cd80",
-     "bytes": 320000
-    },
-    {
-     "sha1": "8048e9a7bea806d1d04022f105af225fd50f18eb",
-     "bytes": 320000
-    },
-    {
-     "sha1": "6408f34824fda351da2b411f29ce6985e8194c60",
-     "bytes": 320000
-    },
-    {
-     "sha1": "06ea8ff5377b98e4992fb7bf18460cb8ece37d56",
-     "bytes": 320000
-    },
-    {
-     "sha1": "267b7a86c87b3767dae779889893b874020ab75a",
-     "bytes": 320000
-    },
-    {
-     "sha1": "8b6d17c88b854d0f3837f7f61cd13d86fc5ded8f",
-     "bytes": 320000
-    },
-    {
-     "sha1": "da1fbb7aad46d350c458562dc27ba493c7f436a6",
-     "bytes": 320000
-    },
-    {
-     "sha1": "5010d3e74b7544fce31581399c2957250015661b",
-     "bytes": 320000
-    },
-    {
-     "sha1": "d40f60c92b6c45d6d4f5537d39550407926a522d",
-     "bytes": 320000
-    },
-    {
-     "sha1": "1b59354756f66a439a81057e8af137315687848e",
-     "bytes": 320000
-    },
-    {
-     "sha1": "15fdc4b57a28d5c3caeef44392b2793c4893cd9b",
-     "bytes": 320000
-    },
-    {
-     "sha1": "432d314d281f33d7a0aceb9dce8ef9d505c4a00b",
-     "bytes": 320000
-    },
-    {
-     "sha1": "003d0cbe80722a0a28fd6746bafff66a6421eb66",
-     "bytes": 320000
-    },
-    {
-     "sha1": "939a3641eff5a23048405b0bfec38e7811d54970",
-     "bytes": 320000
-    },
-    {
-     "sha1": "0ab7d97fa4dece8c8250a3e6c1bfd8e3d3b467c7",
-     "bytes": 320000
-    },
-    {
-     "sha1": "61b9007cdd328750ac98656fc1e413f9b14aa1a2",
-     "bytes": 320000
-    },
-    {
-     "sha1": "2ab045a75acad21e37387536043334096747a2e9",
-     "bytes": 320000
-    },
-    {
-     "sha1": "f31e6a645b12ee33ff318923b98b5c49a2123ef8",
-     "bytes": 320000
-    },
-    {
-     "sha1": "2a4dd65ad678ed7fb0822dec432bb3014f04a15c",
-     "bytes": 320000
-    },
-    {
-     "sha1": "5c73a26e89a3c0e5aa279534709fb5cdd4c116e9",
-     "bytes": 85592
-    }
-   ]
-  },
-  "geo/esri_tashkent11.json": {
-   "sha1": "e6381c1e6ff53cea576668e6b6d4ce8991b11d85",
-   "bytes": 196,
-   "category": "satellite mosaic",
-   "source": "Esri World Imagery (built server-side)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md"
-  },
-  "geo/esri_samarkand11.jpg": {
-   "sha1": "13a90a3e9cdae9694481b7bc8e79d2ddfbed311b",
-   "bytes": 3791151,
-   "category": "satellite mosaic",
-   "source": "Esri World Imagery (built server-side)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md",
-   "parts": [
-    {
-     "sha1": "341aaf1efde26593222f3d9f4d09796b8ecaaca8",
-     "bytes": 320000
-    },
-    {
-     "sha1": "5dd8a608377c489182f7a7086a67ce3a8ea98f21",
-     "bytes": 320000
-    },
-    {
-     "sha1": "7c95c1aae6fff2e05d7eaf5d2156be6e34369eb1",
-     "bytes": 320000
-    },
-    {
-     "sha1": "bf8cf1584d5644990449e062c8c45daf1e8ce752",
-     "bytes": 320000
-    },
-    {
-     "sha1": "9a95185169c54f7cfe6fb511dd4c8ee55fbe8a5c",
-     "bytes": 320000
-    },
-    {
-     "sha1": "b6059af5944f555080db05af4b3710cf71532730",
-     "bytes": 320000
-    },
-    {
-     "sha1": "a0d6e32f314502ad90eded1f411efa83a0955e58",
-     "bytes": 320000
-    },
-    {
-     "sha1": "f993d2ab02d5c9581547e2e54c5d5c9d1bccf843",
-     "bytes": 320000
-    },
-    {
-     "sha1": "c45cc0fb98f14d0443826a413c2c21575a97ec50",
-     "bytes": 320000
-    },
-    {
-     "sha1": "880f0b34e28eae2826f0631d3bf3f9e51410b57a",
-     "bytes": 320000
-    },
-    {
-     "sha1": "27854b9a63b0c6f288f362260384f9f17b8256b4",
-     "bytes": 320000
-    },
-    {
-     "sha1": "141f9ddae99161797d84df57c68ae861419a04fb",
-     "bytes": 271151
-    }
-   ]
-  },
-  "geo/esri_samarkand11.json": {
-   "sha1": "53ac81c26d7c306329becd26003397508dc5b56d",
-   "bytes": 197,
-   "category": "satellite mosaic",
-   "source": "Esri World Imagery (built server-side)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md"
-  },
-  "geo/esri_bukhara11.jpg": {
-   "sha1": "599d1055b8d054b019bee36d762911cd09c750da",
-   "bytes": 2398180,
-   "category": "satellite mosaic",
-   "source": "Esri World Imagery (built server-side)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md",
-   "parts": [
-    {
-     "sha1": "915131dfdb31ddca7699f1793637da5791686bbf",
-     "bytes": 320000
-    },
-    {
-     "sha1": "766c35ec7a158a7ae0c2e756000f4e7da19e420b",
-     "bytes": 320000
-    },
-    {
-     "sha1": "366f4addc347f8b54568f5327068e5c81354e884",
-     "bytes": 320000
-    },
-    {
-     "sha1": "e1cb688b1f60be58cada82b5b25c803064d24972",
-     "bytes": 320000
-    },
-    {
-     "sha1": "36c9aab358049a8de6dbd5e3994866a87973d12a",
-     "bytes": 320000
-    },
-    {
-     "sha1": "8bf54d7c932679a3ddeb121fecd55ab5c318a7a1",
-     "bytes": 320000
-    },
-    {
-     "sha1": "24d9b6a3a35a9cccb5886b9ec0b92d229fdc374c",
-     "bytes": 320000
-    },
-    {
-     "sha1": "5afa44a75b4f55ad9c674474abd6a23fe15d24ba",
-     "bytes": 158180
-    }
-   ]
-  },
-  "geo/esri_bukhara11.json": {
-   "sha1": "de2942984df9dfb509197a828172f3c838d3c01b",
-   "bytes": 195,
-   "category": "satellite mosaic",
-   "source": "Esri World Imagery (built server-side)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md"
-  },
-  "geo/esri_fergana9.jpg": {
-   "sha1": "e13e347225e992877af4b9e0afe1aef3d8d2bc00",
-   "bytes": 924452,
-   "category": "satellite mosaic",
-   "source": "Esri World Imagery (built server-side)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md",
-   "parts": [
-    {
-     "sha1": "a5fb4ac290f0df1cbbae171f17e47f5411fd7a5a",
-     "bytes": 320000
-    },
-    {
-     "sha1": "bbc52cd9bac366788ac478e2fdd0a132258d3276",
-     "bytes": 320000
-    },
-    {
-     "sha1": "08d83d35dde863284c1abcad2a127fa288e40da7",
-     "bytes": 284452
-    }
-   ]
-  },
-  "geo/esri_fergana9.json": {
-   "sha1": "ecbdff34d7c5c4e4c96e39a8300dcdaa40d50652",
-   "bytes": 191,
-   "category": "satellite mosaic",
-   "source": "Esri World Imagery (built server-side)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md"
-  },
-  "geo/esri_aral9.jpg": {
-   "sha1": "060f610355d5df6cd33780c441bdf35451e6426c",
-   "bytes": 1316829,
-   "category": "satellite mosaic",
-   "source": "Esri World Imagery (built server-side)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md",
-   "parts": [
-    {
-     "sha1": "4e15dd32be864e9d95b69128384cbd0fd92bec94",
-     "bytes": 320000
-    },
-    {
-     "sha1": "b3c10223bb3c555ddcf4582edc24496cc9ee3c2c",
-     "bytes": 320000
-    },
-    {
-     "sha1": "1f95db57be5eb6af91ca9c28b5da70a8a3c3f641",
-     "bytes": 320000
-    },
-    {
-     "sha1": "f3edbdff6839a3a30a42ff6fe49a2fbf11c8c538",
-     "bytes": 320000
-    },
-    {
-     "sha1": "013663ce89b70e09a8f12d23f522e669ebd798c2",
-     "bytes": 36829
-    }
-   ]
-  },
-  "geo/esri_aral9.json": {
-   "sha1": "d713735013c5d713237d9f8dbe8ed8877e09ff05",
-   "bytes": 188,
-   "category": "satellite mosaic",
-   "source": "Esri World Imagery (built server-side)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md"
-  },
-  "geo/esri_aral10.jpg": {
-   "sha1": "22c036d535950b3b8c94f6e16ade34c2142dd9d4",
-   "bytes": 2878756,
-   "category": "satellite mosaic",
-   "source": "Esri World Imagery (built server-side)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md",
-   "parts": [
-    {
-     "sha1": "8bf1dc316b23ac623d05f19965a32177e3ffc5bb",
-     "bytes": 320000
-    },
-    {
-     "sha1": "e77b685cb25f1697b835ef331fba70ba63e197b8",
-     "bytes": 320000
-    },
-    {
-     "sha1": "00c44b9648fc6bc28d86be8d716f0933fb16acf9",
-     "bytes": 320000
-    },
-    {
-     "sha1": "78a7d06d60ae8d48ddb1efd834393cb763578f56",
-     "bytes": 320000
-    },
-    {
-     "sha1": "95085f180b60db4d22b2f572a763560b95084c1c",
-     "bytes": 320000
-    },
-    {
-     "sha1": "cefba35a0e03310e56833e7be3eb3195d14e3eee",
-     "bytes": 320000
-    },
-    {
-     "sha1": "22fcff44dfe047e85c6ddd6040e9890a570c4a93",
-     "bytes": 320000
-    },
-    {
-     "sha1": "ec00ce46732d721a2d22ddc002657eccb243438a",
-     "bytes": 320000
-    },
-    {
-     "sha1": "b605616139a485423597f12ee5f57d9b109d988d",
-     "bytes": 318756
-    }
-   ]
-  },
-  "geo/esri_aral10.json": {
-   "sha1": "146fd24e2c79a776b168a981d3a3820baa2dda07",
-   "bytes": 190,
-   "category": "satellite mosaic",
-   "source": "Esri World Imagery (built server-side)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md"
-  },
-  "geo/esri_kyzylkum8.jpg": {
-   "sha1": "bbc2d5420823c162068b74ebc4c6662a56e5c17f",
-   "bytes": 517216,
-   "category": "satellite mosaic",
-   "source": "Esri World Imagery (built server-side)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md",
-   "parts": [
-    {
-     "sha1": "9345ef319538c77c0e3cb548a71ececf40f2b829",
-     "bytes": 320000
-    },
-    {
-     "sha1": "4a4895695c3ec80518d8200adede6d70d6460577",
-     "bytes": 197216
-    }
-   ]
-  },
-  "geo/esri_kyzylkum8.json": {
-   "sha1": "5f7a1bcf77ef667f7d5f38a4f7ebab40a1681990",
-   "bytes": 190,
-   "category": "satellite mosaic",
-   "source": "Esri World Imagery (built server-side)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md"
-  },
-  "geo/esri_muruntau12.jpg": {
-   "sha1": "e42e178b49e0b59daa786381970996bca991c82a",
-   "bytes": 309111,
-   "category": "satellite mosaic",
-   "source": "Esri World Imagery (built server-side)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md"
-  },
-  "geo/esri_muruntau12.json": {
-   "sha1": "7a0171ff3b86d1b5e61ddc029e823b1436d6c6cf",
-   "bytes": 199,
-   "category": "satellite mosaic",
-   "source": "Esri World Imagery (built server-side)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md"
-  },
-  "geo/esri_tianshan8.jpg": {
-   "sha1": "4ad4eeb4996e543cba8b365c8404ebf12098d315",
-   "bytes": 1224840,
-   "category": "satellite mosaic",
-   "source": "Esri World Imagery (built server-side)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md",
-   "parts": [
-    {
-     "sha1": "8a01ce923811fb55fc4c70783c184c27ee334c22",
-     "bytes": 320000
-    },
-    {
-     "sha1": "3e4b3329bf2800a081ab1b086c1f58265737d870",
-     "bytes": 320000
-    },
-    {
-     "sha1": "4baaa54036f947f854cb9fd89e0b5f4d899738a0",
-     "bytes": 320000
-    },
-    {
-     "sha1": "5ed3fe94e64ba63b3bfb4448e0485560f4128a0f",
-     "bytes": 264840
-    }
-   ]
-  },
-  "geo/esri_tianshan8.json": {
-   "sha1": "ad4bc9ce630b63bae0bf1d1faa2359e4fd7c79d9",
-   "bytes": 190,
-   "category": "satellite mosaic",
-   "source": "Esri World Imagery (built server-side)",
-   "licence": "\u00a9 Esri, Maxar, Earthstar Geographics, and the GIS User Community \u2014 see NOTICE.md"
   }
  },
  "projects": {
@@ -11607,7 +11684,7 @@
    "photos/JASDF_C-2(78-1205)_PDS_airdrop_demonstration_at_Miho_Air_Bas.jpg": "photos/JASDF_C-2(78-1205)_PDS_airdrop_demonstration_at_Miho_Air_Bas.jpg",
    "photos/M1helmetshell.jpg": "photos/M1helmetshell.jpg",
    "photos/Mk_VII_Helmet_MOD_45150536.jpg": "photos/Mk_VII_Helmet_MOD_45150536.jpg",
-   "photos/Padlock_kl\u00f3dka_ubt.jpg": "icons_src/padlock.jpg",
+   "photos/Padlock_klódka_ubt.jpg": "icons_src/padlock.jpg",
    "photos/Quadcopter_camera_drone_in_flight.jpg": "icons_src/drone.jpg",
    "photos/SSh-68.jpg": "icons_src/helmet.jpg",
    "photos/Stoppuhr_digital_noBG.jpg": "icons_src/stopwatch.jpg",
@@ -11628,12 +11705,34 @@
    "fonts/IBMPlexMono-Medium.ttf": "fonts/IBMPlexMono-Medium.ttf",
    "fonts/Inter[opsz,wght].ttf": "fonts/Inter[opsz,wght].ttf",
    "fonts/OFL-BarlowCondensed.txt": "fonts/OFL-BarlowCondensed.txt",
+   "geo/esri_aral10.jpg": "geo/esri_aral10.jpg",
+   "geo/esri_aral10.json": "geo/esri_aral10.json",
+   "geo/esri_aral9.jpg": "geo/esri_aral9.jpg",
+   "geo/esri_aral9.json": "geo/esri_aral9.json",
    "geo/esri_asia4.jpg": "geo/esri_asia4.jpg",
    "geo/esri_asia4.json": "geo/esri_asia4.json",
    "geo/esri_asia5.jpg": "geo/esri_asia5.jpg",
    "geo/esri_asia5.json": "geo/esri_asia5.json",
+   "geo/esri_bukhara11.jpg": "geo/esri_bukhara11.jpg",
+   "geo/esri_bukhara11.json": "geo/esri_bukhara11.json",
    "geo/esri_eurasia6.jpg": "geo/esri_eurasia6.jpg",
    "geo/esri_eurasia6.json": "geo/esri_eurasia6.json",
+   "geo/esri_fergana9.jpg": "geo/esri_fergana9.jpg",
+   "geo/esri_fergana9.json": "geo/esri_fergana9.json",
+   "geo/esri_kyzylkum8.jpg": "geo/esri_kyzylkum8.jpg",
+   "geo/esri_kyzylkum8.json": "geo/esri_kyzylkum8.json",
+   "geo/esri_muruntau12.jpg": "geo/esri_muruntau12.jpg",
+   "geo/esri_muruntau12.json": "geo/esri_muruntau12.json",
+   "geo/esri_samarkand11.jpg": "geo/esri_samarkand11.jpg",
+   "geo/esri_samarkand11.json": "geo/esri_samarkand11.json",
+   "geo/esri_tashkent11.jpg": "geo/esri_tashkent11.jpg",
+   "geo/esri_tashkent11.json": "geo/esri_tashkent11.json",
+   "geo/esri_tianshan8.jpg": "geo/esri_tianshan8.jpg",
+   "geo/esri_tianshan8.json": "geo/esri_tianshan8.json",
+   "geo/esri_uzb5.jpg": "geo/esri_uzb5.jpg",
+   "geo/esri_uzb5.json": "geo/esri_uzb5.json",
+   "geo/esri_uzb7.jpg": "geo/esri_uzb7.jpg",
+   "geo/esri_uzb7.json": "geo/esri_uzb7.json",
    "geo/esri_wakhan10.jpg": "geo/esri_wakhan10.jpg",
    "geo/esri_wakhan10.json": "geo/esri_wakhan10.json",
    "icons/custom_aluminium.png": "icons/custom_aluminium.png",
@@ -12337,32 +12436,11 @@
    "space/m74_3124.jpg": "space/m74_3124.jpg",
    "space/milkyway.jpg": "space/milkyway.jpg",
    "space/world_blue_marble_4k.jpg": "space/world_blue_marble_4k.jpg",
-   "geo/esri_uzb5.jpg": "geo/esri_uzb5.jpg",
-   "geo/esri_uzb5.json": "geo/esri_uzb5.json",
-   "geo/esri_uzb7.jpg": "geo/esri_uzb7.jpg",
-   "geo/esri_uzb7.json": "geo/esri_uzb7.json",
-   "geo/esri_tashkent11.jpg": "geo/esri_tashkent11.jpg",
-   "geo/esri_tashkent11.json": "geo/esri_tashkent11.json",
-   "geo/esri_samarkand11.jpg": "geo/esri_samarkand11.jpg",
-   "geo/esri_samarkand11.json": "geo/esri_samarkand11.json",
-   "geo/esri_bukhara11.jpg": "geo/esri_bukhara11.jpg",
-   "geo/esri_bukhara11.json": "geo/esri_bukhara11.json",
-   "geo/esri_fergana9.jpg": "geo/esri_fergana9.jpg",
-   "geo/esri_fergana9.json": "geo/esri_fergana9.json",
-   "geo/esri_aral9.jpg": "geo/esri_aral9.jpg",
-   "geo/esri_aral9.json": "geo/esri_aral9.json",
-   "geo/esri_aral10.jpg": "geo/esri_aral10.jpg",
-   "geo/esri_aral10.json": "geo/esri_aral10.json",
-   "geo/esri_kyzylkum8.jpg": "geo/esri_kyzylkum8.jpg",
-   "geo/esri_kyzylkum8.json": "geo/esri_kyzylkum8.json",
-   "geo/esri_muruntau12.jpg": "geo/esri_muruntau12.jpg",
-   "geo/esri_muruntau12.json": "geo/esri_muruntau12.json",
-   "geo/esri_tianshan8.jpg": "geo/esri_tianshan8.jpg",
-   "geo/esri_tianshan8.json": "geo/esri_tianshan8.json"
+   "space/world_blue_marble_hi.png": "space/world_blue_marble_hi.png"
   }
  },
- "total_parts": 670,
+ "total_parts": 687,
  "chunked_files": 62,
  "part_bytes": 320000,
- "updated": "2026-12-30"
+ "updated": "2026-12-31"
 }

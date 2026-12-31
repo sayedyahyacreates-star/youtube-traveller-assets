@@ -211,7 +211,7 @@ CENTRAL_KEYS = [(326.73, 56.0, 36.0, 396.0, 1270.0, 552.0, 0.0),
 
 
 def s31_central(t, lt):
-    fr, gc = gshot(t, CENTRAL_KEYS, phase=0.15, s=0.9, scale=0.6)
+    fr, gc = gshot(t, CENTRAL_KEYS, phase=0.15, s=0.9, scale=1.0)
     globe_country(fr, gc, "Uzbekistan", col=GOLD, fill_a=0.26, line_w=4.4, glow=12, core=GOLD_CORE)
     for nm in NEIGH5:
         globe_country(fr, gc, nm, col=ICE_C, line_w=1.6, glow=3, alpha=0.35)

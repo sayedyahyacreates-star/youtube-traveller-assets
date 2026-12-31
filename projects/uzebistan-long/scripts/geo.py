@@ -364,7 +364,7 @@ def globe_project(lon, lat, lat0, lon0, R, cx, cy):
     return x, y, cosc > 0.02
 
 
-def render_globe(lon0, lat0, R, cx, cy, scale=0.56):
+def render_globe(lon0, lat0, R, cx, cy, scale=1.0):
     tex = _load_texture()
     th, tw = tex.shape[:2]
     sw, sh = int(round(W * scale)), int(round(H * scale))
@@ -384,7 +384,7 @@ def render_globe(lon0, lat0, R, cx, cy, scale=0.56):
     lon = np.where(rho < 1e-6, math.radians(lon0), lon)
     v = ((90.0 - np.degrees(lat)) / 180.0 * th).astype(np.float32) % th
     u = (((np.degrees(lon) + 180.0) / 360.0 * tw) % tw).astype(np.float32)
-    sample = cv2.remap(tex, u, v, cv2.INTER_LINEAR, borderMode=cv2.BORDER_WRAP)
+    sample = cv2.remap(tex, u, v, cv2.INTER_LANCZOS4, borderMode=cv2.BORDER_WRAP)
     nz = np.sqrt(np.clip(1 - rho2, 0, 1))
     lx, ly, lz = -0.42, 0.55, 0.72
     ln = math.sqrt(lx * lx + ly * ly + lz * lz)

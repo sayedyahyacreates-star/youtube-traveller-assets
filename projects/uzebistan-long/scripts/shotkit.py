@@ -268,7 +268,7 @@ CORAL_CORE = (255, 214, 200)
 GREEN_CORE = (220, 255, 236)
 
 
-def gshot(t, keys, sats=True, phase=0.5, s=1.0, scale=0.6, cloud_rot=0.0, speed=(0.42, -0.50), n_sats=2, **kw):
+def gshot(t, keys, sats=True, phase=0.5, s=1.0, scale=1.0, cloud_rot=0.0, speed=(0.42, -0.50), n_sats=2, **kw):
     """Blue Marble globe (clouds, night lights, curvature) along log-R keys (t, lon, lat, R, cx, cy, rot).
 
     Returns (rgb uint8 frame, GlobeCam). R should stay below ~900 for crisp stills; 1000+ engages defocus.

@@ -67,7 +67,7 @@ LOWER_KEYS = [(409.65, 72.0, 29.0, 404.0, 1260.0, 548.0, 0.0),
 
 
 def s37_lower(t, lt):
-    fr, gc = gshot(t, LOWER_KEYS, phase=0.55, s=0.9, scale=0.6)
+    fr, gc = gshot(t, LOWER_KEYS, phase=0.55, s=0.9, scale=1.0)
     globe_country(fr, gc, "Uzbekistan", col=GOLD, fill_a=0.26, line_w=4.2, glow=12, core=GOLD_CORE)
     for nm in ["India", "Pakistan", "Bangladesh", "Nepal", "Afghanistan"]:
         globe_country(fr, gc, nm, col=ICE_C, fill_a=0.08, line_w=1.8, glow=4, alpha=0.55, core=(224, 242, 255))
@@ -93,7 +93,7 @@ HIGH_KEYS = [(420.01, 26.0, 42.0, 390.0, 1250.0, 548.0, 0.0),
 
 
 def s38_high(t, lt):
-    fr, gc = gshot(t, HIGH_KEYS, phase=0.2, s=0.9, scale=0.6)
+    fr, gc = gshot(t, HIGH_KEYS, phase=0.2, s=0.9, scale=1.0)
     globe_country(fr, gc, "Uzbekistan", col=GOLD, fill_a=0.26, line_w=4.2, glow=12, core=GOLD_CORE)
     for nm in ("Germany", "Saudi Arabia", "Japan"):
         globe_country(fr, gc, nm, col=ICE_C, fill_a=0.10, line_w=1.8, glow=4, alpha=0.55, core=(224, 242, 255))
@@ -209,7 +209,7 @@ MIG_KEYS = [(515.25, 62.0, 38.0, 404.0, 1280.0, 548.0, 0.0),
 
 
 def s44_migration(t, lt):
-    fr, gc = gshot(t, MIG_KEYS, phase=0.75, s=0.9, scale=0.6)
+    fr, gc = gshot(t, MIG_KEYS, phase=0.75, s=0.9, scale=1.0)
     globe_country(fr, gc, "Uzbekistan", col=GOLD, fill_a=0.26, line_w=4.2, glow=12, core=GOLD_CORE)
     garc(fr, gc, TASHKENT, MOSCOW, bend=0.16, col=GOLD, t=t, t0=519.95, dur=1.05, w=5.4, arrow=True, gain=-8.0,
          dash=20, gap=13)
