@@ -31,6 +31,7 @@ REGIONS = {
     "sylhet10": dict(z=10, lon=(90.6, 93.3), lat=(23.6, 25.4)),
     "cht10": dict(z=10, lon=(90.9, 93.8), lat=(21.5, 23.4)),
     "stmartin10": dict(z=10, lon=(91.0, 93.7), lat=(19.9, 22.2)),
+    "stmartin12": dict(z=12, lon=(91.0, 93.7), lat=(19.9, 22.2)),
 }
 
 
