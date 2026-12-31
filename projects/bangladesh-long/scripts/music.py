@@ -364,7 +364,7 @@ for (a, b) in ((0, 24), (84, 98), (120, 128), (244, 260)):
     add_tanpura(_SB(a) * BAR, min(TOTAL, _SB(b) * BAR), amp=0.022, seed=9 + a)
 
 # ---------------- pads + subs (2-bar units) ----------------
-for p in range(138):
+for p in range(NBARS // 2):
     b0 = p * 2
     ch = CH[p]
     t0 = b0 * BAR
@@ -378,7 +378,7 @@ for p in range(138):
 
 # ---------------- rhythm section ----------------
 for b in range(NBARS):
-    ch = CH[b // 2]
+    ch = CH[min(b // 2, len(CH) - 1)]
     t0 = b * BAR
     g = GROOVE[b]
     # bass ostinato 8ths
