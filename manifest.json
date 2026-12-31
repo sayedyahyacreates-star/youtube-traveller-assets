@@ -4,9 +4,1531 @@
  "branch": "main",
  "built": "2026-12-30",
  "note": "Shared reusable asset library for the YouTube Traveller satellite-map films. Maintain with tools/add_asset.py (never edit by hand). Files larger than part_bytes are stored as assets/<path>.part-NNN and joined automatically by tools/sync_assets.py. Derived geo/*_grade.jpg files are not stored: scripts/geo.py regenerates them from the plain mosaic.",
- "total_files": 875,
- "total_bytes": 219243838,
+ "total_files": 967,
+ "total_bytes": 284210819,
  "files": {
+  "assets/audio/vo_raw.wav": {
+   "sha1": "37c169f7e28f0c4c31f7999c4f700c6763ef91ca",
+   "bytes": 28569644,
+   "category": "audio",
+   "source": "bangladesh-long/audio",
+   "licence": "cc_by_4.0",
+   "parts": [
+    {
+     "sha1": "3445415b851768a4dc6cd45164e26c56860d0dfb",
+     "bytes": 320000
+    },
+    {
+     "sha1": "2b346e7ff313965b96f0fb1c688182f283b72160",
+     "bytes": 320000
+    },
+    {
+     "sha1": "1bed211a80a3645c109ed827e6ddfab9f76b4015",
+     "bytes": 320000
+    },
+    {
+     "sha1": "cb8aee8f38844dffd75281935afd13399e7d8727",
+     "bytes": 320000
+    },
+    {
+     "sha1": "f35f54b9995761f4c3e304f002564808d66f562b",
+     "bytes": 320000
+    },
+    {
+     "sha1": "c76a59350edd44e4309bb4b70d8b741903b01163",
+     "bytes": 320000
+    },
+    {
+     "sha1": "9e2c562238e0a9de48ab4b4c063d077ad6e7f141",
+     "bytes": 320000
+    },
+    {
+     "sha1": "95dca8e4e4a0b8dc72e293f6559d744c7dbed35f",
+     "bytes": 320000
+    },
+    {
+     "sha1": "d1a3cc6a81e0bbd0015c15c72377076108f489ae",
+     "bytes": 320000
+    },
+    {
+     "sha1": "a7d20eb50435e0193646097f181bbbab66a113dc",
+     "bytes": 320000
+    },
+    {
+     "sha1": "8dd0f17a8ac5bc6436ae80b3dc05f51ab104f575",
+     "bytes": 320000
+    },
+    {
+     "sha1": "9e8e3baee345c89de6b82c249ac321b534a6106e",
+     "bytes": 320000
+    },
+    {
+     "sha1": "a010f411b1cd173f03b6e1565261b7646b2682d5",
+     "bytes": 320000
+    },
+    {
+     "sha1": "0ab61066a90a63876070867b4915f4e52c654849",
+     "bytes": 320000
+    },
+    {
+     "sha1": "3a95aac6cf02bf17b834dd22e954d51b2ff19873",
+     "bytes": 320000
+    },
+    {
+     "sha1": "757fec6a39066015a9f3847d6d3b712f193c0f9e",
+     "bytes": 320000
+    },
+    {
+     "sha1": "58fd908ec86eaae4f31b6d48e2e6356c95baab40",
+     "bytes": 320000
+    },
+    {
+     "sha1": "e723995ad5ea18fec833ecf331db0c18ec9372de",
+     "bytes": 320000
+    },
+    {
+     "sha1": "f8af88b6fec6b50cca6b9d3a285e4b2fabe062ca",
+     "bytes": 320000
+    },
+    {
+     "sha1": "26dbc45c112c623a3f7e6d4e88417927b10974a3",
+     "bytes": 320000
+    },
+    {
+     "sha1": "257b342376387d05b9c7466bab07b010b99079e8",
+     "bytes": 320000
+    },
+    {
+     "sha1": "9eddd7da0b0cbb26052610e0495d294638487810",
+     "bytes": 320000
+    },
+    {
+     "sha1": "1543b7faa4a7509f4a3d3bcb0875bfd4c2783610",
+     "bytes": 320000
+    },
+    {
+     "sha1": "7b7c660cc42618f7a6de6861efb577876050d9a8",
+     "bytes": 320000
+    },
+    {
+     "sha1": "19c0c32760f195d1135b2640a7f9e9e24cfbc130",
+     "bytes": 320000
+    },
+    {
+     "sha1": "67003cd5508a7b26502fe2abcf05cb6386d74926",
+     "bytes": 320000
+    },
+    {
+     "sha1": "7e1729b536c28fc07c879dee251dbbed5319b12a",
+     "bytes": 320000
+    },
+    {
+     "sha1": "ed2d07993dde4a7d8a49acfe5e52b4781d813947",
+     "bytes": 320000
+    },
+    {
+     "sha1": "9b5082c5e37f2d9a1d24b82ed4ebfecb9ff4da01",
+     "bytes": 320000
+    },
+    {
+     "sha1": "50d4548f84c50cddad21bb2499ec20b1c71dd918",
+     "bytes": 320000
+    },
+    {
+     "sha1": "088c3b7cea9f675bc41607c54dd7a80a7ed6a23f",
+     "bytes": 320000
+    },
+    {
+     "sha1": "1b847ef0a516a02c912322d5bfd9b7a3aa1bdb74",
+     "bytes": 320000
+    },
+    {
+     "sha1": "e4e545cb71ca15bfcf7d54f0eb09dc1bbe5d9889",
+     "bytes": 320000
+    },
+    {
+     "sha1": "c4d69b1011a332b8da13846f76513122c3e006bc",
+     "bytes": 320000
+    },
+    {
+     "sha1": "dfdf844b2cb64acc43e9fc5806226d62e5720d1e",
+     "bytes": 320000
+    },
+    {
+     "sha1": "589be0a2a7ba0820cb8dc25062778b238c2cdfc8",
+     "bytes": 320000
+    },
+    {
+     "sha1": "112344f09ee16276c34d0235e56ca4592f579bf1",
+     "bytes": 320000
+    },
+    {
+     "sha1": "ce248488036ed74566db7e7ea5d37ab932cf74ac",
+     "bytes": 320000
+    },
+    {
+     "sha1": "1948bd496fb5527ab24f76c1f4f6115d1cf6538d",
+     "bytes": 320000
+    },
+    {
+     "sha1": "89bbf208f62ea6d23994df85a8d02d889ab13fbe",
+     "bytes": 320000
+    },
+    {
+     "sha1": "cf99933424c8d7f82729ad50cbd7423ebc2272d4",
+     "bytes": 320000
+    },
+    {
+     "sha1": "fd44141cafe5230e1a67fe933dd790de959ff348",
+     "bytes": 320000
+    },
+    {
+     "sha1": "101d2d6da7726d82527927071b300301e3005993",
+     "bytes": 320000
+    },
+    {
+     "sha1": "889e35108aefda411cdc496eb3967ac842103845",
+     "bytes": 320000
+    },
+    {
+     "sha1": "3142a40ae2623708737615c7dbd558329f43d50b",
+     "bytes": 320000
+    },
+    {
+     "sha1": "6e048f94b7c576379a48a1c8de8679073933881c",
+     "bytes": 320000
+    },
+    {
+     "sha1": "cdbb77b98b2dffa011c1071d57c9698a94f0bdb1",
+     "bytes": 320000
+    },
+    {
+     "sha1": "f9dd380b3ec17de945bc4c43028a7ef65dc57a5d",
+     "bytes": 320000
+    },
+    {
+     "sha1": "552653623080a88b592b6e1a3dff8df76474e068",
+     "bytes": 320000
+    },
+    {
+     "sha1": "93f32f9b8c70e5f2a4c1551670e9e4e5181ce1b0",
+     "bytes": 320000
+    },
+    {
+     "sha1": "4a43607ca8d1fc884876eed74e2c26e808f3e36b",
+     "bytes": 320000
+    },
+    {
+     "sha1": "1fd51959eb7b082d304180ba18cfac1df7bacd95",
+     "bytes": 320000
+    },
+    {
+     "sha1": "4219322fd11c838ed1eebb1b821de6cd6bb7392b",
+     "bytes": 320000
+    },
+    {
+     "sha1": "a690819028a506dcce71ef4098abe394f1063299",
+     "bytes": 320000
+    },
+    {
+     "sha1": "1590aa8932d69611223fb174d88e3184d55b0898",
+     "bytes": 320000
+    },
+    {
+     "sha1": "f657ab501282710d1ec5fe2a6d9cf36682e8620b",
+     "bytes": 320000
+    },
+    {
+     "sha1": "ceffc792f185c4f23d1e9f9b5e0dec77c13ade06",
+     "bytes": 320000
+    },
+    {
+     "sha1": "e2c73f98c5026553cdcd89a343e04e973e5f03c5",
+     "bytes": 320000
+    },
+    {
+     "sha1": "e9c28d189511f9941e8ddc5bab400139ba42d94c",
+     "bytes": 320000
+    },
+    {
+     "sha1": "f484593b55ce121c0e04c685dbcdca9b47ebb16a",
+     "bytes": 320000
+    },
+    {
+     "sha1": "edd4fdf3ba1a6b1a61222501c8a64479f0c98562",
+     "bytes": 320000
+    },
+    {
+     "sha1": "13528589dbba659a7f05295ce31e04daf85fb8ba",
+     "bytes": 320000
+    },
+    {
+     "sha1": "a0b6994eee71f107c0ee3ca4a4cb3f8a2b330285",
+     "bytes": 320000
+    },
+    {
+     "sha1": "281452d4c601369a680f3db94134f0f6c6c4e229",
+     "bytes": 320000
+    },
+    {
+     "sha1": "8abcc8cb6491c7ea944eea78e602e9d30edcc9d3",
+     "bytes": 320000
+    },
+    {
+     "sha1": "8ea6401f8349eaab290766c0b1de96782b64915d",
+     "bytes": 320000
+    },
+    {
+     "sha1": "d5d20c176a1e28cdd8f64c537534d27eb3b9d933",
+     "bytes": 320000
+    },
+    {
+     "sha1": "a8706259fb296057bc264a920d9d2aeb9a19fa69",
+     "bytes": 320000
+    },
+    {
+     "sha1": "168ec43fed7f30f23c18f5722d8d7a68df26c6bb",
+     "bytes": 320000
+    },
+    {
+     "sha1": "87268bb36e58f95a1dd9625442826db3759d0178",
+     "bytes": 320000
+    },
+    {
+     "sha1": "f2bd6e1ac957dee1071083c961643f763430e62e",
+     "bytes": 320000
+    },
+    {
+     "sha1": "891cc88d37f4d093fb19ca444901a4daa4da7f05",
+     "bytes": 320000
+    },
+    {
+     "sha1": "c6332ebe8c1d92a53c9a42b24793585d6eb5b57b",
+     "bytes": 320000
+    },
+    {
+     "sha1": "05d24257d85ec8d1f8f123d8145e94f7ecff3efe",
+     "bytes": 320000
+    },
+    {
+     "sha1": "f17d800287ea0ce882d08bdcd3a8c1bb7731916b",
+     "bytes": 320000
+    },
+    {
+     "sha1": "a9602ece293fd9f784455da5f59ac5425cbf5f9c",
+     "bytes": 320000
+    },
+    {
+     "sha1": "7e4318740fbfa8af5401437ad7bc1db2f820db7f",
+     "bytes": 320000
+    },
+    {
+     "sha1": "47b88ad60807c78d1fb5ca0facba0ccb72949d62",
+     "bytes": 320000
+    },
+    {
+     "sha1": "2509f11c1cc6a7fa4b3673a9587f05882f3a9842",
+     "bytes": 320000
+    },
+    {
+     "sha1": "d16dc03a58a7a1f23a441f57508566fcb5db19d9",
+     "bytes": 320000
+    },
+    {
+     "sha1": "ad832a35b566edcbfae62e627896d61122f1f7ef",
+     "bytes": 320000
+    },
+    {
+     "sha1": "70810f36b30747e930957ec971fec86c3ac3a81e",
+     "bytes": 320000
+    },
+    {
+     "sha1": "94a19d4ec8fe9f9db01c3cd9a1f217f70e990f50",
+     "bytes": 320000
+    },
+    {
+     "sha1": "71f12940b919a61d0eda09c43c73fb657d661d5c",
+     "bytes": 320000
+    },
+    {
+     "sha1": "8fa570006435bfa5247e5d7675cf24e30d567142",
+     "bytes": 320000
+    },
+    {
+     "sha1": "c7758f72efd39bd0f579767ebe9681fed01fd597",
+     "bytes": 320000
+    },
+    {
+     "sha1": "0a84d3bd19f50dd98ceacf3c3a0866609867b8e4",
+     "bytes": 320000
+    },
+    {
+     "sha1": "f74bfe944a4ce9620db11cf417042c3cc9c131cf",
+     "bytes": 320000
+    },
+    {
+     "sha1": "db90714cb47509853d9fa4da98dd8e3a0c5f02e2",
+     "bytes": 320000
+    },
+    {
+     "sha1": "e575024f8f2ebad3e40b9ced8849466d0282b5e2",
+     "bytes": 89644
+    }
+   ]
+  },
+  "assets/ci/build.sh": {
+   "sha1": "e48935b54167c15a308a803ce10c34c1b9742e9b",
+   "bytes": 2858,
+   "category": "ci",
+   "source": "bangladesh-long/ci",
+   "licence": "cc_by_4.0"
+  },
+  "assets/ci/fetch-mosaics.yml": {
+   "sha1": "69a5c63e249264718e3fcee26f6cd3042690f30b",
+   "bytes": 2340,
+   "category": "ci",
+   "source": "bangladesh-long/ci",
+   "licence": "cc_by_4.0"
+  },
+  "assets/fonts/ArchivoBlack-Regular.ttf": {
+   "sha1": "fe9f8f64a6ca450a1196a3f08c3986f42f22a905",
+   "bytes": 90988,
+   "category": "fonts",
+   "source": "bangladesh-long/assets/fonts",
+   "licence": "cc_by_4.0"
+  },
+  "assets/fonts/IBMPlexMono-Medium.ttf": {
+   "sha1": "d1246280a315c377a651879047723bab6e3b411e",
+   "bytes": 136704,
+   "category": "fonts",
+   "source": "bangladesh-long/assets/fonts",
+   "licence": "cc_by_4.0"
+  },
+  "assets/geo/esri_bgd7.jpg": {
+   "sha1": "95e739f0bd011b00d46428d88822220adf3427a8",
+   "bytes": 2533997,
+   "category": "geo",
+   "source": "bangladesh-long/assets/geo",
+   "licence": "cc_by_4.0",
+   "parts": [
+    {
+     "sha1": "920a231938eae550d7d65a15b9a02777b229beb1",
+     "bytes": 320000
+    },
+    {
+     "sha1": "7d2d8fd48f55a6163e62871796aec3e488664936",
+     "bytes": 320000
+    },
+    {
+     "sha1": "d59fcd853c3a6294d297789fb89075e6225d8c57",
+     "bytes": 320000
+    },
+    {
+     "sha1": "58cec9587e4f87c327a05cf4fd2095d87425ed21",
+     "bytes": 320000
+    },
+    {
+     "sha1": "908a7d6c16c07bee4443016e782a9df678f7bcda",
+     "bytes": 320000
+    },
+    {
+     "sha1": "da7f6d2a1d3a6f72e2b832def15e9d5599676b32",
+     "bytes": 320000
+    },
+    {
+     "sha1": "fb468969d032d53b14e63895918756b711f86247",
+     "bytes": 320000
+    },
+    {
+     "sha1": "838ce8d4a9230fe8171faa959198934100e09981",
+     "bytes": 293997
+    }
+   ]
+  },
+  "assets/geo/esri_bgd7.json": {
+   "sha1": "44f7563213f61f10057e6e2baf15693984ce29fe",
+   "bytes": 185,
+   "category": "geo",
+   "source": "bangladesh-long/assets/geo",
+   "licence": "cc_by_4.0"
+  },
+  "assets/geo/esri_bgd7_grade.jpg": {
+   "sha1": "5c0022674234f570aa29872633756887de8cb09a",
+   "bytes": 2830361,
+   "category": "geo",
+   "source": "bangladesh-long/assets/geo",
+   "licence": "cc_by_4.0",
+   "parts": [
+    {
+     "sha1": "7a3bc14701186bba5c0b0c899f7067de0fffc1e6",
+     "bytes": 320000
+    },
+    {
+     "sha1": "3789bc7719b859a111d2b9fe46e95301ffe8d7b6",
+     "bytes": 320000
+    },
+    {
+     "sha1": "2b6baa9235cb2a595f340a65fbb95cd9c4b3fe2b",
+     "bytes": 320000
+    },
+    {
+     "sha1": "c096a1ef793949fd06439cb957b83243dc059022",
+     "bytes": 320000
+    },
+    {
+     "sha1": "e0359111536c5ca0c4547d70c0e2bd7ce6e6395f",
+     "bytes": 320000
+    },
+    {
+     "sha1": "f3616a74475a7213f3dfa69ec3a6e47e88f20165",
+     "bytes": 320000
+    },
+    {
+     "sha1": "4145521aa37275ab3a48ff5fe665ce69d38da23d",
+     "bytes": 320000
+    },
+    {
+     "sha1": "0d814679f89ee657600e20fedfe465800aedd3ee",
+     "bytes": 320000
+    },
+    {
+     "sha1": "bc0950424dd7c14f5229bf7b4222ef82d71b7069",
+     "bytes": 270361
+    }
+   ]
+  },
+  "assets/geo/esri_bgd8.jpg": {
+   "sha1": "1a5a0652e2730a1f6e472892fc028cdfda14f637",
+   "bytes": 2281483,
+   "category": "geo",
+   "source": "bangladesh-long/assets/geo",
+   "licence": "cc_by_4.0",
+   "parts": [
+    {
+     "sha1": "650fab49213d159d75ac18d64778bddecb7d9ca2",
+     "bytes": 320000
+    },
+    {
+     "sha1": "7634274c76a3ba5a5f8066d83ba696837c694a6f",
+     "bytes": 320000
+    },
+    {
+     "sha1": "8eb1ba0ee9e5d396b38cb909f0e1cbe23a1ed054",
+     "bytes": 320000
+    },
+    {
+     "sha1": "20765e59959f5123287cfe6c6f9744d25b0ede77",
+     "bytes": 320000
+    },
+    {
+     "sha1": "044d673996e851358581ca007974732409610f97",
+     "bytes": 320000
+    },
+    {
+     "sha1": "81710ab8c6caf3ac50472b637fc1bb458cd0b273",
+     "bytes": 320000
+    },
+    {
+     "sha1": "b9ccd3c0c662cc785d4c4883f17854a5da5f0a3a",
+     "bytes": 320000
+    },
+    {
+     "sha1": "8750deee7d5aa71969b2974010c8ac634d0c5d43",
+     "bytes": 41483
+    }
+   ]
+  },
+  "assets/geo/esri_bgd8.json": {
+   "sha1": "e198f75a7d9f89994d13341f8c98c0ccebf892bd",
+   "bytes": 187,
+   "category": "geo",
+   "source": "bangladesh-long/assets/geo",
+   "licence": "cc_by_4.0"
+  },
+  "assets/geo/esri_bgd8_grade.jpg": {
+   "sha1": "7dd5adc0119fc561ecf1f2722356cda8f2abe210",
+   "bytes": 2490876,
+   "category": "geo",
+   "source": "bangladesh-long/assets/geo",
+   "licence": "cc_by_4.0",
+   "parts": [
+    {
+     "sha1": "3f47150482436fc550350f103bba7621c122dcb7",
+     "bytes": 320000
+    },
+    {
+     "sha1": "a6fd64e5f4cffe7e6d5656c2df5584f1973c6432",
+     "bytes": 320000
+    },
+    {
+     "sha1": "5bba04638b248b0643d9f200dbfe0f031b47d4c7",
+     "bytes": 320000
+    },
+    {
+     "sha1": "69365d19a9ef804915b53df19a2d7b699521abf8",
+     "bytes": 320000
+    },
+    {
+     "sha1": "adeb8168c8da03f27bfdb1c47041453b62e1ce35",
+     "bytes": 320000
+    },
+    {
+     "sha1": "d8596ff58c8679d9d1d5a46e4e11dbf2d6e12dcc",
+     "bytes": 320000
+    },
+    {
+     "sha1": "9bdfa45b739f6488223590e18cd726afbff80b18",
+     "bytes": 320000
+    },
+    {
+     "sha1": "e0b6f8d2669842e7e16f23c33dc7f03cc11f2585",
+     "bytes": 250876
+    }
+   ]
+  },
+  "assets/geo/esri_bgd9.jpg": {
+   "sha1": "bb0ef6451d6734bda4749d0b8c76aa840986459f",
+   "bytes": 2864882,
+   "category": "geo",
+   "source": "bangladesh-long/assets/geo",
+   "licence": "cc_by_4.0",
+   "parts": [
+    {
+     "sha1": "e56687c3430c511bcac78780301332df5596daaf",
+     "bytes": 320000
+    },
+    {
+     "sha1": "7f684182dea6c625ea69cf55683e43944c75b2db",
+     "bytes": 320000
+    },
+    {
+     "sha1": "c577d29fdd8283e28f1ffc620650b9ae3f0dac97",
+     "bytes": 320000
+    },
+    {
+     "sha1": "e7e487b0e042203703f64780d70c7558639fb2d1",
+     "bytes": 320000
+    },
+    {
+     "sha1": "a8a6250a8f1d395dd593d21f77ab4b228008409b",
+     "bytes": 320000
+    },
+    {
+     "sha1": "d7d09b9aa48800e5a5967d4a63c3f62825b26160",
+     "bytes": 320000
+    },
+    {
+     "sha1": "ccc5170cd0a424d3b7b3da84fa058edcf3cbd70c",
+     "bytes": 320000
+    },
+    {
+     "sha1": "219b4903e37dc0d75331c6b59af7a44677270014",
+     "bytes": 320000
+    },
+    {
+     "sha1": "92b8250cc58a3dcfef4834590fdf68d25e76f45a",
+     "bytes": 304882
+    }
+   ]
+  },
+  "assets/geo/esri_bgd9.json": {
+   "sha1": "56c099425367e9303581c1c4e942204c75660a0e",
+   "bytes": 187,
+   "category": "geo",
+   "source": "bangladesh-long/assets/geo",
+   "licence": "cc_by_4.0"
+  },
+  "assets/geo/esri_bgd9_grade.jpg": {
+   "sha1": "9136ec054762981e7136e5e00b9ab49549dd371e",
+   "bytes": 3060268,
+   "category": "geo",
+   "source": "bangladesh-long/assets/geo",
+   "licence": "cc_by_4.0",
+   "parts": [
+    {
+     "sha1": "c2fc4db98f3f65f8fac450deae2a247ef2a03652",
+     "bytes": 320000
+    },
+    {
+     "sha1": "cb4c021199c826fecce678397255f7cb2779d657",
+     "bytes": 320000
+    },
+    {
+     "sha1": "09a2b72ffa82203a52908e617f67738661a2369f",
+     "bytes": 320000
+    },
+    {
+     "sha1": "dea97f13c32fcb6b7c69bba58f46c6b4d523442e",
+     "bytes": 320000
+    },
+    {
+     "sha1": "35da50cea38d2e052a0affa60d5173c231e6dff9",
+     "bytes": 320000
+    },
+    {
+     "sha1": "1544b0df9c145ccdad804b8feaec1fd0c12c37a8",
+     "bytes": 320000
+    },
+    {
+     "sha1": "defb8ad0c1edd0521d27d1121e9fff9673c5ce9c",
+     "bytes": 320000
+    },
+    {
+     "sha1": "cc9602d86ecf12fd6dbc9e06e84c2845d3b6bb46",
+     "bytes": 320000
+    },
+    {
+     "sha1": "ebc3c4049d06d636393b2ecd3d007dc2a525dbd0",
+     "bytes": 320000
+    },
+    {
+     "sha1": "f996a3c13fddc176d8d4d8caf2ce99068f5fb070",
+     "bytes": 180268
+    }
+   ]
+  },
+  "assets/geo/esri_cht10.jpg": {
+   "sha1": "794827d22164d2bfbafa8fd0700f7784956269ad",
+   "bytes": 886540,
+   "category": "geo",
+   "source": "bangladesh-long/assets/geo",
+   "licence": "cc_by_4.0",
+   "parts": [
+    {
+     "sha1": "6ef7aaf6c1a19b89d31f1ac58874677878ff37e5",
+     "bytes": 320000
+    },
+    {
+     "sha1": "d8f51646758864f825e63f850f71396879e0c73f",
+     "bytes": 320000
+    },
+    {
+     "sha1": "2657f867ce0af9f341f9f107f073821c4c4a35bf",
+     "bytes": 246540
+    }
+   ]
+  },
+  "assets/geo/esri_cht10.json": {
+   "sha1": "a4cca22bca706a24570c112d1198601c006826a2",
+   "bytes": 189,
+   "category": "geo",
+   "source": "bangladesh-long/assets/geo",
+   "licence": "cc_by_4.0"
+  },
+  "assets/geo/esri_cht10_grade.jpg": {
+   "sha1": "f72b1712c93fff82b4b7cd6e56a0d2c0e37e3fdc",
+   "bytes": 914775,
+   "category": "geo",
+   "source": "bangladesh-long/assets/geo",
+   "licence": "cc_by_4.0",
+   "parts": [
+    {
+     "sha1": "27a428c2845f66f5f5cc8864d2a2fb0ead3ec998",
+     "bytes": 320000
+    },
+    {
+     "sha1": "c9e3e3896816a02ca40d18661fb23c3940de3ba6",
+     "bytes": 320000
+    },
+    {
+     "sha1": "2b959f6b79ee0ce5e25bdeb5ea2add44d5611148",
+     "bytes": 274775
+    }
+   ]
+  },
+  "assets/geo/esri_ctg11.jpg": {
+   "sha1": "2df9797234809a91806fc22897c0bd949de3a3ad",
+   "bytes": 1134175,
+   "category": "geo",
+   "source": "bangladesh-long/assets/geo",
+   "licence": "cc_by_4.0",
+   "parts": [
+    {
+     "sha1": "e2e6301541e91c923d77c4dc07a2c49b0cfedfdd",
+     "bytes": 320000
+    },
+    {
+     "sha1": "2288a58a6f0d8984622fc5e6c9827dedf3058df6",
+     "bytes": 320000
+    },
+    {
+     "sha1": "1aff3e6c7d3202bf16728637c91c1e3bbc715080",
+     "bytes": 320000
+    },
+    {
+     "sha1": "f26d585df231262fb36c99b6a02db9048eb2cc89",
+     "bytes": 174175
+    }
+   ]
+  },
+  "assets/geo/esri_ctg11.json": {
+   "sha1": "6bfd7022453103814d714e13ade3fe1a3f8c28d2",
+   "bytes": 195,
+   "category": "geo",
+   "source": "bangladesh-long/assets/geo",
+   "licence": "cc_by_4.0"
+  },
+  "assets/geo/esri_ctg11_grade.jpg": {
+   "sha1": "8bb311684bff288cff28d09ebbe3b428c74ab2ed",
+   "bytes": 1220302,
+   "category": "geo",
+   "source": "bangladesh-long/assets/geo",
+   "licence": "cc_by_4.0",
+   "parts": [
+    {
+     "sha1": "11ecbadb1d99cc10e3d3add5b6d856b6863ff0ad",
+     "bytes": 320000
+    },
+    {
+     "sha1": "c79740228ea06152a07fa0baaabe0ef8a1e77b85",
+     "bytes": 320000
+    },
+    {
+     "sha1": "900fb9f5b55088ce6754f114af8863e668f42900",
+     "bytes": 320000
+    },
+    {
+     "sha1": "b53343ab650aec947d535faa2d36e11023f28336",
+     "bytes": 260302
+    }
+   ]
+  },
+  "assets/geo/esri_delta10.jpg": {
+   "sha1": "c2af013360280789f95017855cf6d9ab8ae3fce9",
+   "bytes": 1368798,
+   "category": "geo",
+   "source": "bangladesh-long/assets/geo",
+   "licence": "cc_by_4.0",
+   "parts": [
+    {
+     "sha1": "5ab603cd0ef7fa2898bfb9f73ad989c96a7d60cc",
+     "bytes": 320000
+    },
+    {
+     "sha1": "f81082b32c7b4a46b06bf63bfdcd5913b0d69999",
+     "bytes": 320000
+    },
+    {
+     "sha1": "8716f9402a4a0ca965b42039fed60b70e221b177",
+     "bytes": 320000
+    },
+    {
+     "sha1": "61ac7a979deef79987cb954b43c9e7aa0894226a",
+     "bytes": 320000
+    },
+    {
+     "sha1": "2d22ca6c91af38b87c71d7d651d8438475d27224",
+     "bytes": 88798
+    }
+   ]
+  },
+  "assets/geo/esri_delta10.json": {
+   "sha1": "358ec19426c0e9835ab86a7594822749ed41db77",
+   "bytes": 191,
+   "category": "geo",
+   "source": "bangladesh-long/assets/geo",
+   "licence": "cc_by_4.0"
+  },
+  "assets/geo/esri_delta10_grade.jpg": {
+   "sha1": "0b8424479333955e25088e88f9fbc0356b8ad7ad",
+   "bytes": 1507651,
+   "category": "geo",
+   "source": "bangladesh-long/assets/geo",
+   "licence": "cc_by_4.0",
+   "parts": [
+    {
+     "sha1": "923e7610d1a4ace77ade19e56b98cb5d353dbdf0",
+     "bytes": 320000
+    },
+    {
+     "sha1": "1f09ba87103e572246b9bbfe31873d9b3182a962",
+     "bytes": 320000
+    },
+    {
+     "sha1": "80ed865a9a37c6fbc7850d69ca21acf8a607eb72",
+     "bytes": 320000
+    },
+    {
+     "sha1": "db06a0b2114752a2c65b12fc71e143641e47c091",
+     "bytes": 320000
+    },
+    {
+     "sha1": "36e7188d54a4a5d2a3ec315901ee4f6521c088d8",
+     "bytes": 227651
+    }
+   ]
+  },
+  "assets/geo/esri_dhaka11.jpg": {
+   "sha1": "411aed328bb6985406ec0b4d1d2bb479ff0ef38c",
+   "bytes": 1430747,
+   "category": "geo",
+   "source": "bangladesh-long/assets/geo",
+   "licence": "cc_by_4.0",
+   "parts": [
+    {
+     "sha1": "294c599be6db6e3e959b28b7d9693527648d8a1e",
+     "bytes": 320000
+    },
+    {
+     "sha1": "350cfd2ad8c787eda546b95db6d39f6bda94dc60",
+     "bytes": 320000
+    },
+    {
+     "sha1": "5d9345a80b2f6db8818cbce38c832c96637eb7eb",
+     "bytes": 320000
+    },
+    {
+     "sha1": "29efef937ed2ec14a032ae725d276d889532d3a5",
+     "bytes": 320000
+    },
+    {
+     "sha1": "3f4740f428f6c0a61648c2341e4603febdbab03a",
+     "bytes": 150747
+    }
+   ]
+  },
+  "assets/geo/esri_dhaka11.json": {
+   "sha1": "4ee17cb6caeb5d0389767583141e866ef60b2976",
+   "bytes": 195,
+   "category": "geo",
+   "source": "bangladesh-long/assets/geo",
+   "licence": "cc_by_4.0"
+  },
+  "assets/geo/esri_dhaka11_grade.jpg": {
+   "sha1": "43023515eae34202ac406e0265c84fd3c04cc1aa",
+   "bytes": 1571223,
+   "category": "geo",
+   "source": "bangladesh-long/assets/geo",
+   "licence": "cc_by_4.0",
+   "parts": [
+    {
+     "sha1": "89ae4c973de06aeb6a892a86287d9bd6668976c8",
+     "bytes": 320000
+    },
+    {
+     "sha1": "7636ad56e4a6cdaccffa0e3b7f2dfa71aab97f83",
+     "bytes": 320000
+    },
+    {
+     "sha1": "a67c0abe34335651bd4aa42dcd25aff90bbcae48",
+     "bytes": 320000
+    },
+    {
+     "sha1": "7b6b9b682df45cb5bc1913e5f8b77732063f93c4",
+     "bytes": 320000
+    },
+    {
+     "sha1": "e39a2292d803c95c715dc4eef7a58b3f1b71807f",
+     "bytes": 291223
+    }
+   ]
+  },
+  "assets/geo/esri_dhaka12.jpg": {
+   "sha1": "318d3ff91534dc07761556551b7e5ca02d8316c0",
+   "bytes": 1432104,
+   "category": "geo",
+   "source": "bangladesh-long/assets/geo",
+   "licence": "cc_by_4.0",
+   "parts": [
+    {
+     "sha1": "f20db201903780409c5026a8a65c5c7a26324f17",
+     "bytes": 320000
+    },
+    {
+     "sha1": "adebba490733148e19497f8e0ab88a82842e5d90",
+     "bytes": 320000
+    },
+    {
+     "sha1": "024811d222f7cdaf6007f38eaccf1d567b567207",
+     "bytes": 320000
+    },
+    {
+     "sha1": "5df31c6f4e560b5fd52e32eec9fc591654d2e8c4",
+     "bytes": 320000
+    },
+    {
+     "sha1": "523ba456300f663fc7c07f5bf4be843785275e36",
+     "bytes": 152104
+    }
+   ]
+  },
+  "assets/geo/esri_dhaka12.json": {
+   "sha1": "5ae9372e4d6ab5d373009f4bf9e533e4236302e8",
+   "bytes": 197,
+   "category": "geo",
+   "source": "bangladesh-long/assets/geo",
+   "licence": "cc_by_4.0"
+  },
+  "assets/geo/esri_dhaka12_grade.jpg": {
+   "sha1": "e23473b2e50de01c4046c87b9caed85251239b5e",
+   "bytes": 1593074,
+   "category": "geo",
+   "source": "bangladesh-long/assets/geo",
+   "licence": "cc_by_4.0",
+   "parts": [
+    {
+     "sha1": "02c7e46979598befa653d71a3a96471b38d46c14",
+     "bytes": 320000
+    },
+    {
+     "sha1": "6cb9b3482edaf7a01c68f43c25a5e5da967c92df",
+     "bytes": 320000
+    },
+    {
+     "sha1": "f1b09d81327bf5531f72c32787380c1b3384cbca",
+     "bytes": 320000
+    },
+    {
+     "sha1": "c6f8682d802ddc8ef4b3cd2e1db360b46c905a4b",
+     "bytes": 320000
+    },
+    {
+     "sha1": "f2290c41b4562120dc107c3121ac6d820c20e5c8",
+     "bytes": 313074
+    }
+   ]
+  },
+  "assets/geo/esri_stmartin10.jpg": {
+   "sha1": "e274438754dc2b209d6d07fd8b03627ee5fcf89e",
+   "bytes": 660983,
+   "category": "geo",
+   "source": "bangladesh-long/assets/geo",
+   "licence": "cc_by_4.0",
+   "parts": [
+    {
+     "sha1": "6e8ccc0bf9502a3bd6d43c7de04ce8cee29e930c",
+     "bytes": 320000
+    },
+    {
+     "sha1": "38649c7473c98245da941eade9f353eebcb90152",
+     "bytes": 320000
+    },
+    {
+     "sha1": "03e899febd1a7bee0a1ddc3f84c44738babade3e",
+     "bytes": 20983
+    }
+   ]
+  },
+  "assets/geo/esri_stmartin10.json": {
+   "sha1": "b4b62bd5a10a24313106fc4048127a71b7846e8a",
+   "bytes": 194,
+   "category": "geo",
+   "source": "bangladesh-long/assets/geo",
+   "licence": "cc_by_4.0"
+  },
+  "assets/geo/esri_stmartin10_grade.jpg": {
+   "sha1": "098f86f81a95df3266bd9c65ca4113fdf521059b",
+   "bytes": 701607,
+   "category": "geo",
+   "source": "bangladesh-long/assets/geo",
+   "licence": "cc_by_4.0",
+   "parts": [
+    {
+     "sha1": "4482613fff702efd0a3a5ac6b8f04bb1bff84c6e",
+     "bytes": 320000
+    },
+    {
+     "sha1": "b07742ca86951254c350a32ba8e2321b4a97eb08",
+     "bytes": 320000
+    },
+    {
+     "sha1": "780c65a273e3198c366ef8d2143dba2e0447c75d",
+     "bytes": 61607
+    }
+   ]
+  },
+  "assets/geo/esri_stmartin12.jpg": {
+   "sha1": "0e8dfbca61546db85c7fa7687e5830b1dfc6ca11",
+   "bytes": 166083,
+   "category": "geo",
+   "source": "bangladesh-long/assets/geo",
+   "licence": "cc_by_4.0"
+  },
+  "assets/geo/esri_stmartin12.json": {
+   "sha1": "fc5b31b949e5502ca2291e077ea93e62d95ed0a7",
+   "bytes": 126,
+   "category": "geo",
+   "source": "bangladesh-long/assets/geo",
+   "licence": "cc_by_4.0"
+  },
+  "assets/geo/esri_stmartin12_grade.jpg": {
+   "sha1": "2b37d8b8af80bd07433381528261b8460edf87d2",
+   "bytes": 209438,
+   "category": "geo",
+   "source": "bangladesh-long/assets/geo",
+   "licence": "cc_by_4.0"
+  },
+  "assets/geo/esri_sundarbans10.jpg": {
+   "sha1": "a6c00f01bfee8b974d2e7172cf36312829c082c7",
+   "bytes": 1241930,
+   "category": "geo",
+   "source": "bangladesh-long/assets/geo",
+   "licence": "cc_by_4.0",
+   "parts": [
+    {
+     "sha1": "f67fd032bd98796a9cdba8d0ccad78be7acc280a",
+     "bytes": 320000
+    },
+    {
+     "sha1": "dd0a559012509c0fbb24d8d0aa58f5dbdfeced62",
+     "bytes": 320000
+    },
+    {
+     "sha1": "96d3c6054addf12f8e33db48f0909a3c18494bfd",
+     "bytes": 320000
+    },
+    {
+     "sha1": "2710ca1b4964a7752cf75f8aeaeefa004ed161c3",
+     "bytes": 281930
+    }
+   ]
+  },
+  "assets/geo/esri_sundarbans10.json": {
+   "sha1": "2d2f7d50bd870ac8dbe3c6c13736199c0bd97c1f",
+   "bytes": 196,
+   "category": "geo",
+   "source": "bangladesh-long/assets/geo",
+   "licence": "cc_by_4.0"
+  },
+  "assets/geo/esri_sundarbans10_grade.jpg": {
+   "sha1": "964c9b870744c99ae1ec837417db68c2c71fa49a",
+   "bytes": 1391304,
+   "category": "geo",
+   "source": "bangladesh-long/assets/geo",
+   "licence": "cc_by_4.0",
+   "parts": [
+    {
+     "sha1": "487a96cb03477ba96d187bd3b3d25607dd2a5e0d",
+     "bytes": 320000
+    },
+    {
+     "sha1": "bd6fc7bc9af832e1683c10a04c0c4480adfa609a",
+     "bytes": 320000
+    },
+    {
+     "sha1": "151ac8bc21484cf579b697606a2d55d10848cfba",
+     "bytes": 320000
+    },
+    {
+     "sha1": "199688766446e184afcbf6a9b43197d19855bec5",
+     "bytes": 320000
+    },
+    {
+     "sha1": "479fa81d7594145033e46e58dd098346059d8cd4",
+     "bytes": 111304
+    }
+   ]
+  },
+  "assets/geo/esri_sylhet10.jpg": {
+   "sha1": "f3ad711c5fbac35e228dc7ea6e0de3933d69bc05",
+   "bytes": 903221,
+   "category": "geo",
+   "source": "bangladesh-long/assets/geo",
+   "licence": "cc_by_4.0",
+   "parts": [
+    {
+     "sha1": "95d51b7ba4d312064583abfdb7768d64f0713851",
+     "bytes": 320000
+    },
+    {
+     "sha1": "4b7d79d57b80ddf711bc1768f60217228b6f9f4b",
+     "bytes": 320000
+    },
+    {
+     "sha1": "4057df956ca9c6e075ba25b8e0f70e2678170d3a",
+     "bytes": 263221
+    }
+   ]
+  },
+  "assets/geo/esri_sylhet10.json": {
+   "sha1": "11bcd78e3be38b58ac7d63e77097886d55f83c55",
+   "bytes": 192,
+   "category": "geo",
+   "source": "bangladesh-long/assets/geo",
+   "licence": "cc_by_4.0"
+  },
+  "assets/geo/esri_sylhet10_grade.jpg": {
+   "sha1": "77c5a607b3227c713816eebe7c722cdefe3c0ccf",
+   "bytes": 977171,
+   "category": "geo",
+   "source": "bangladesh-long/assets/geo",
+   "licence": "cc_by_4.0",
+   "parts": [
+    {
+     "sha1": "ce5d871d97e68785f84d1f0eb982619920c8702e",
+     "bytes": 320000
+    },
+    {
+     "sha1": "ad94a7cde939879893948d0a5d4aa25e7318080a",
+     "bytes": 320000
+    },
+    {
+     "sha1": "c7e7057df9a2b0778581d2035559b35cf0d6de81",
+     "bytes": 320000
+    },
+    {
+     "sha1": "2d593710435b641aeb5bdafc9f54b8a098ef1560",
+     "bytes": 17171
+    }
+   ]
+  },
+  "assets/icons/tab_alert-triangle.png": {
+   "sha1": "012403fded2bf79f58d87a44a318c4173a51c1b0",
+   "bytes": 14066,
+   "category": "icons",
+   "source": "bangladesh-long/assets/icons",
+   "licence": "cc_by_4.0"
+  },
+  "assets/icons/tab_briefcase.png": {
+   "sha1": "fbad2c2284505941b231f6283a4ac4aec2e05653",
+   "bytes": 10578,
+   "category": "icons",
+   "source": "bangladesh-long/assets/icons",
+   "licence": "cc_by_4.0"
+  },
+  "assets/icons/tab_building-factory-2.png": {
+   "sha1": "6f9020c857f86f35cfede761ac34f23cda0d2640",
+   "bytes": 9941,
+   "category": "icons",
+   "source": "bangladesh-long/assets/icons",
+   "licence": "cc_by_4.0"
+  },
+  "assets/icons/tab_chart-bar.png": {
+   "sha1": "8674811f3d37e44df277e00a28e1df155bdc80fb",
+   "bytes": 4785,
+   "category": "icons",
+   "source": "bangladesh-long/assets/icons",
+   "licence": "cc_by_4.0"
+  },
+  "assets/icons/tab_chart-dots.png": {
+   "sha1": "a024523df3e226a37aff065178aa97aab91a3676",
+   "bytes": 12786,
+   "category": "icons",
+   "source": "bangladesh-long/assets/icons",
+   "licence": "cc_by_4.0"
+  },
+  "assets/icons/tab_chart-line.png": {
+   "sha1": "44c384c13c4ba2cbcc487e4231178658c887e637",
+   "bytes": 6397,
+   "category": "icons",
+   "source": "bangladesh-long/assets/icons",
+   "licence": "cc_by_4.0"
+  },
+  "assets/icons/tab_cloud-rain.png": {
+   "sha1": "988ab16a527aa403028e6d8c07ba2e82d948b01c",
+   "bytes": 15530,
+   "category": "icons",
+   "source": "bangladesh-long/assets/icons",
+   "licence": "cc_by_4.0"
+  },
+  "assets/icons/tab_cloud-storm.png": {
+   "sha1": "016e386299a1daea25e13cfa317a73499da90879",
+   "bytes": 14541,
+   "category": "icons",
+   "source": "bangladesh-long/assets/icons",
+   "licence": "cc_by_4.0"
+  },
+  "assets/icons/tab_coins.png": {
+   "sha1": "ebadcbb6b1619ceb74ba6f8ce5df3b3e13557cb7",
+   "bytes": 16887,
+   "category": "icons",
+   "source": "bangladesh-long/assets/icons",
+   "licence": "cc_by_4.0"
+  },
+  "assets/icons/tab_droplet.png": {
+   "sha1": "c2c400c355dec33a0f5cdeea6d13fadf79f3221b",
+   "bytes": 14300,
+   "category": "icons",
+   "source": "bangladesh-long/assets/icons",
+   "licence": "cc_by_4.0"
+  },
+  "assets/icons/tab_flag.png": {
+   "sha1": "5d2680c7c649ee97900d26e3c5ee7763d6b4fc74",
+   "bytes": 9337,
+   "category": "icons",
+   "source": "bangladesh-long/assets/icons",
+   "licence": "cc_by_4.0"
+  },
+  "assets/icons/tab_gavel.png": {
+   "sha1": "03570e861ffc6b4ce9118af0fed792743cea5ed3",
+   "bytes": 13661,
+   "category": "icons",
+   "source": "bangladesh-long/assets/icons",
+   "licence": "cc_by_4.0"
+  },
+  "assets/icons/tab_home.png": {
+   "sha1": "98c86fba893b687ace324672e77fbf9e954a9004",
+   "bytes": 7852,
+   "category": "icons",
+   "source": "bangladesh-long/assets/icons",
+   "licence": "cc_by_4.0"
+  },
+  "assets/icons/tab_leaf.png": {
+   "sha1": "d016c062194e057dbac1fca68233c0bccbfaeb19",
+   "bytes": 13719,
+   "category": "icons",
+   "source": "bangladesh-long/assets/icons",
+   "licence": "cc_by_4.0"
+  },
+  "assets/icons/tab_map-pin.png": {
+   "sha1": "b767a17871158da1606ea7a59fed019d9eefe4ed",
+   "bytes": 16702,
+   "category": "icons",
+   "source": "bangladesh-long/assets/icons",
+   "licence": "cc_by_4.0"
+  },
+  "assets/icons/tab_message-circle.png": {
+   "sha1": "969981ad9a855cc8878b13d9b8b4eae438a8121a",
+   "bytes": 13402,
+   "category": "icons",
+   "source": "bangladesh-long/assets/icons",
+   "licence": "cc_by_4.0"
+  },
+  "assets/icons/tab_rocket.png": {
+   "sha1": "cbc9ce4db271ce1cbc6ef1e7787e9fc8b7579a5a",
+   "bytes": 16736,
+   "category": "icons",
+   "source": "bangladesh-long/assets/icons",
+   "licence": "cc_by_4.0"
+  },
+  "assets/icons/tab_snowflake.png": {
+   "sha1": "94a3d2e58d75bd28cb0540ed4bb75b5b32818d89",
+   "bytes": 16497,
+   "category": "icons",
+   "source": "bangladesh-long/assets/icons",
+   "licence": "cc_by_4.0"
+  },
+  "assets/icons/tab_speakerphone.png": {
+   "sha1": "4389bc8e79a59b2457f6ced77e3e5d7d13a21696",
+   "bytes": 8550,
+   "category": "icons",
+   "source": "bangladesh-long/assets/icons",
+   "licence": "cc_by_4.0"
+  },
+  "assets/icons/tab_sun.png": {
+   "sha1": "daad6c7143d7daa4f6fd3922b67547ae35de9eab",
+   "bytes": 14119,
+   "category": "icons",
+   "source": "bangladesh-long/assets/icons",
+   "licence": "cc_by_4.0"
+  },
+  "assets/icons/tab_target.png": {
+   "sha1": "5e6a92261c64a473b17700d6c03f60c35c7a994f",
+   "bytes": 22228,
+   "category": "icons",
+   "source": "bangladesh-long/assets/icons",
+   "licence": "cc_by_4.0"
+  },
+  "assets/icons/tab_temperature-minus.png": {
+   "sha1": "f28d3b464cb975868b31c68439b3c3ddff31c211",
+   "bytes": 9930,
+   "category": "icons",
+   "source": "bangladesh-long/assets/icons",
+   "licence": "cc_by_4.0"
+  },
+  "assets/icons/tab_temperature-plus.png": {
+   "sha1": "8603233b0f3b1debe39f2a6d283d111cb1117ebd",
+   "bytes": 10687,
+   "category": "icons",
+   "source": "bangladesh-long/assets/icons",
+   "licence": "cc_by_4.0"
+  },
+  "assets/icons/tab_temperature-sun.png": {
+   "sha1": "6f5312a9e802b16eff3c71e5a624373dd4c633ba",
+   "bytes": 16796,
+   "category": "icons",
+   "source": "bangladesh-long/assets/icons",
+   "licence": "cc_by_4.0"
+  },
+  "assets/icons/tab_thermometer.png": {
+   "sha1": "6a63434b87ca53d3daa289a60314101f62eafdb3",
+   "bytes": 8484,
+   "category": "icons",
+   "source": "bangladesh-long/assets/icons",
+   "licence": "cc_by_4.0"
+  },
+  "assets/icons/tab_trending-down.png": {
+   "sha1": "9d79d1e6af117100d8b04932cc96910369f01f53",
+   "bytes": 5281,
+   "category": "icons",
+   "source": "bangladesh-long/assets/icons",
+   "licence": "cc_by_4.0"
+  },
+  "assets/icons/tab_trending-up.png": {
+   "sha1": "4837e7abe23299e7af733f1a0788e6912e2d7345",
+   "bytes": 5212,
+   "category": "icons",
+   "source": "bangladesh-long/assets/icons",
+   "licence": "cc_by_4.0"
+  },
+  "assets/icons/tab_users.png": {
+   "sha1": "bef77da79b0f58d9ce3c9c2729a6b64639572aa7",
+   "bytes": 15884,
+   "category": "icons",
+   "source": "bangladesh-long/assets/icons",
+   "licence": "cc_by_4.0"
+  },
+  "assets/icons/tab_world.png": {
+   "sha1": "15544c7298291f04285550ab12ac38a2dfd6288a",
+   "bytes": 18161,
+   "category": "icons",
+   "source": "bangladesh-long/assets/icons",
+   "licence": "cc_by_4.0"
+  },
+  "assets/scripts/audio_mix.py": {
+   "sha1": "8e9dcbe05d324a10b02128f64560fedb46db576d",
+   "bytes": 14508,
+   "category": "scripts",
+   "source": "bangladesh-long/scripts",
+   "licence": "cc_by_4.0"
+  },
+  "assets/scripts/core.py": {
+   "sha1": "cb806cd09c343689c662fd0c25c88e411ae3d451",
+   "bytes": 45783,
+   "category": "scripts",
+   "source": "bangladesh-long/scripts",
+   "licence": "cc_by_4.0"
+  },
+  "assets/scripts/earth3d.py": {
+   "sha1": "e12d5a3fef518c8fbae25346f94724341aeb12d3",
+   "bytes": 12532,
+   "category": "scripts",
+   "source": "bangladesh-long/scripts",
+   "licence": "cc_by_4.0"
+  },
+  "assets/scripts/fetch_tiles.py": {
+   "sha1": "4af8a48a9d8982d10d800920be02665a5b05b550",
+   "bytes": 4255,
+   "category": "scripts",
+   "source": "bangladesh-long/scripts",
+   "licence": "cc_by_4.0"
+  },
+  "assets/scripts/gkit.py": {
+   "sha1": "8b9f5c1d01ab8ab16eccc57fdd97b5cca0452275",
+   "bytes": 12424,
+   "category": "scripts",
+   "source": "bangladesh-long/scripts",
+   "licence": "cc_by_4.0"
+  },
+  "assets/scripts/intro_outro.py": {
+   "sha1": "8a2eb934e7895c1f384e8c5e20883cdeeb22dd16",
+   "bytes": 8561,
+   "category": "scripts",
+   "source": "bangladesh-long/scripts",
+   "licence": "cc_by_4.0"
+  },
+  "assets/scripts/layers.py": {
+   "sha1": "c06e110cc09599d1db1d43c0a772e53e0a79904b",
+   "bytes": 29064,
+   "category": "scripts",
+   "source": "bangladesh-long/scripts",
+   "licence": "cc_by_4.0"
+  },
+  "assets/scripts/lkit.py": {
+   "sha1": "3eca3288148c2e0bc71fe4ca3fd2e229ab8f02c7",
+   "bytes": 28809,
+   "category": "scripts",
+   "source": "bangladesh-long/scripts",
+   "licence": "cc_by_4.0"
+  },
+  "assets/scripts/make_cues.py": {
+   "sha1": "9a13948ea53983713a36fc3af9e7659707faaa37",
+   "bytes": 2908,
+   "category": "scripts",
+   "source": "bangladesh-long/scripts",
+   "licence": "cc_by_4.0"
+  },
+  "assets/scripts/music.py": {
+   "sha1": "899b8a2610e2869c5bd6bf95722e397295f27035",
+   "bytes": 28430,
+   "category": "scripts",
+   "source": "bangladesh-long/scripts",
+   "licence": "cc_by_4.0"
+  },
+  "assets/scripts/render.py": {
+   "sha1": "3be5574fb58dfb142890cbcb0b2b03ffc683ab43",
+   "bytes": 6399,
+   "category": "scripts",
+   "source": "bangladesh-long/scripts",
+   "licence": "cc_by_4.0"
+  },
+  "assets/scripts/scenekit.py": {
+   "sha1": "91e4f6c49b8ba88a431932529159cf8f1bb54b44",
+   "bytes": 20848,
+   "category": "scripts",
+   "source": "bangladesh-long/scripts",
+   "licence": "cc_by_4.0"
+  },
+  "assets/scripts/shotkit.py": {
+   "sha1": "74e3cd186cd2440a753d896232809af13594ad82",
+   "bytes": 20816,
+   "category": "scripts",
+   "source": "bangladesh-long/scripts",
+   "licence": "cc_by_4.0"
+  },
+  "assets/scripts/shots_a.py": {
+   "sha1": "c9edfb2e528a630488c4370c12d1011c681589d5",
+   "bytes": 13877,
+   "category": "scripts",
+   "source": "bangladesh-long/scripts",
+   "licence": "cc_by_4.0"
+  },
+  "assets/scripts/shots_b.py": {
+   "sha1": "9136dd2f3a78cd4b09dc84ac8df0a1517b4ede53",
+   "bytes": 21531,
+   "category": "scripts",
+   "source": "bangladesh-long/scripts",
+   "licence": "cc_by_4.0"
+  },
+  "assets/scripts/shots_c.py": {
+   "sha1": "c04c427a66bb3c2abdc722cfa464be3f308c628e",
+   "bytes": 18982,
+   "category": "scripts",
+   "source": "bangladesh-long/scripts",
+   "licence": "cc_by_4.0"
+  },
+  "assets/scripts/shots_d.py": {
+   "sha1": "3465a21e0902835e0332b40a69e22523f1abab00",
+   "bytes": 14639,
+   "category": "scripts",
+   "source": "bangladesh-long/scripts",
+   "licence": "cc_by_4.0"
+  },
+  "assets/scripts/shots_e.py": {
+   "sha1": "0e66036ee86011c3e8617cf4c011d5e37ff68197",
+   "bytes": 7534,
+   "category": "scripts",
+   "source": "bangladesh-long/scripts",
+   "licence": "cc_by_4.0"
+  },
+  "assets/scripts/space.py": {
+   "sha1": "0210eaf5dc161ae8342395215c232ae054aef2be",
+   "bytes": 20452,
+   "category": "scripts",
+   "source": "bangladesh-long/scripts",
+   "licence": "cc_by_4.0"
+  },
+  "assets/time/phrases.json": {
+   "sha1": "99e1d2db60cb20387285c45d9841c7635bb7360d",
+   "bytes": 28149,
+   "category": "time",
+   "source": "bangladesh-long/time",
+   "licence": "cc_by_4.0"
+  },
+  "assets/time/phrases.txt": {
+   "sha1": "3486bf66c1482022998cb1ee2d6992ebd61d6c6f",
+   "bytes": 12754,
+   "category": "time",
+   "source": "bangladesh-long/time",
+   "licence": "cc_by_4.0"
+  },
+  "assets/time/words_aligned.json": {
+   "sha1": "57fe2fb2ebdeb846d5264a950d938a25c087a1fd",
+   "bytes": 52916,
+   "category": "time",
+   "source": "bangladesh-long/time",
+   "licence": "cc_by_4.0"
+  },
   "fonts/ArchivoBlack-Regular.ttf": {
    "sha1": "fe9f8f64a6ca450a1196a3f08c3986f42f22a905",
    "bytes": 90988,
@@ -9961,6 +11483,15 @@
    "ne_50m_admin_1_states_provinces.geojson": "ne_50m_admin_1_states_provinces.geojson",
    "ne_50m_countries.geojson": "ne_50m_countries.geojson"
   },
+  "bangladesh-long": {
+   "assets/audio": "assets/audio/vo_raw.wav",
+   "assets/ci": "assets/ci/fetch-mosaics.yml",
+   "assets/fonts": "assets/fonts/IBMPlexMono-Medium.ttf",
+   "assets/geo": "assets/geo/esri_stmartin12_grade.jpg",
+   "assets/icons": "assets/icons/tab_temperature-plus.png",
+   "assets/scripts": "assets/scripts/gkit.py",
+   "assets/time": "assets/time/words_aligned.json"
+  },
   "china-long": {
    "fonts/ArchivoBlack-Regular.ttf": "fonts/ArchivoBlack-Regular.ttf",
    "fonts/BarlowCondensed-Black.ttf": "fonts/BarlowCondensed-Black.ttf",
@@ -12439,7 +13970,7 @@
    "space/world_blue_marble_hi.png": "space/world_blue_marble_hi.png"
   }
  },
- "total_parts": 687,
+ "total_parts": 895,
  "chunked_files": 62,
  "part_bytes": 320000,
  "updated": "2026-12-31"
