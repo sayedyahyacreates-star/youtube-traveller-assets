@@ -11484,13 +11484,13 @@
       "ne_50m_countries.geojson": "ne_50m_countries.geojson"
     },
     "bangladesh-long": {
-      "assets/audio": "audio/vo_raw.wav",
-      "assets/ci": "ci/fetch-mosaics.yml",
-      "assets/fonts": "fonts/IBMPlexMono-Medium.ttf",
-      "assets/geo": "geo/esri_stmartin12_grade.jpg",
-      "assets/icons": "icons/tab_temperature-plus.png",
-      "assets/scripts": "scripts/gkit.py",
-      "assets/time": "time/words_aligned.json"
+      "assets/audio": "assets/audio/vo_raw.wav",
+      "assets/ci": "assets/ci/fetch-mosaics.yml",
+      "assets/fonts": "assets/fonts/IBMPlexMono-Medium.ttf",
+      "assets/geo": "assets/geo/esri_stmartin12_grade.jpg",
+      "assets/icons": "assets/icons/tab_temperature-plus.png",
+      "assets/scripts": "assets/scripts/gkit.py",
+      "assets/time": "assets/time/words_aligned.json"
     },
     "china-long": {
       "fonts/ArchivoBlack-Regular.ttf": "fonts/ArchivoBlack-Regular.ttf",
