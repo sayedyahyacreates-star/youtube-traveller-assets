@@ -509,6 +509,11 @@ def render_frame(t):
                    fill=CREAM+(int(240*tf),), anchor="mm", stroke_width=3, stroke_fill=(0,0,0,int(170*tf)))
     return base.convert("RGB")
 
+FRAMES_DIR_G = ROOT/"frames"/"video"
+def _job(i):
+    fr = render_frame(i/FPS)
+    fr.save(FRAMES_DIR_G/f"f_{i:05d}.jpg", quality=92)
+    return i
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--range", default="")
@@ -537,19 +542,16 @@ def main():
     if args.range:
         a,b = args.range.split(":"); t0, t1 = float(a), float(b)
     f0, f1 = int(round(t0*FPS)), int(round(t1*FPS))
-    def job(i):
-        fr = render_frame(i/FPS)
-        fr.save(frames_dir/f"f_{i:05d}.jpg", quality=92)
-        return i
+    global FRAMES_DIR_G; FRAMES_DIR_G = frames_dir
     t_ = time.time()
     if args.workers > 1:
         import multiprocessing as mp
         with mp.Pool(args.workers) as pool:
-            for n,i in enumerate(pool.imap_unordered(job, range(f0,f1), chunksize=8)):
+            for n,i in enumerate(pool.imap_unordered(_job, range(f0,f1), chunksize=8)):
                 if n % 200 == 0: print(f"{i} elapsed {time.time()-t_:.0f}s", flush=True)
     else:
         for i in range(f0,f1):
-            job(i)
+            _job(i)
             if i % 150 == 0: print(f"{i} elapsed {time.time()-t_:.0f}s", flush=True)
     return 0
 if __name__ == "__main__":
