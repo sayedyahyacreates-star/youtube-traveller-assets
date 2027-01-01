@@ -10550,6 +10550,19 @@
     }
   },
   "projects": {
+    "damascus-long": {
+      "fonts/ArchivoBlack-Regular.ttf": "fonts/ArchivoBlack-Regular.ttf",
+      "fonts/BarlowCondensed-Black.ttf": "fonts/BarlowCondensed-Black.ttf",
+      "fonts/BarlowCondensed-BlackItalic.ttf": "fonts/BarlowCondensed-BlackItalic.ttf",
+      "fonts/BarlowCondensed-Bold.ttf": "fonts/BarlowCondensed-Bold.ttf",
+      "fonts/BarlowCondensed-BoldItalic.ttf": "fonts/BarlowCondensed-BoldItalic.ttf",
+      "fonts/BarlowCondensed-SemiBold.ttf": "fonts/BarlowCondensed-SemiBold.ttf",
+      "fonts/IBMPlexMono-Medium.ttf": "fonts/IBMPlexMono-Medium.ttf",
+      "fonts/Inter[opsz,wght].ttf": "fonts/Inter[opsz,wght].ttf",
+      "fonts/OFL-BarlowCondensed.txt": "fonts/OFL-BarlowCondensed.txt",
+      "space/fair_clouds_4k.png": "space/fair_clouds_4k.png",
+      "space/world_blue_marble_hi.png": "space/world_blue_marble_hi.png"
+    },
     "afghanistan-long": {
       "fonts/ArchivoBlack-Regular.ttf": "fonts/ArchivoBlack-Regular.ttf",
       "fonts/IBMPlexMono-Medium.ttf": "fonts/IBMPlexMono-Medium.ttf",
