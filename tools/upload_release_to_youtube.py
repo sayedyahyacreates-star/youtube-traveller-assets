@@ -129,27 +129,35 @@ def upload_video(yt, path, title, description, tags):
     req = yt.videos().insert(part="snippet,status", body=body, media_body=media)
 
     resp = None
-    for attempt in range(1, 7):
+    attempt = 0
+    t0 = time.time()
+    while resp is None:
         try:
-            status, resp = req.next_chunk()
+            status, resp = req.next_chunk(num_retries=2)
+            attempt = 0
             if status:
-                print(f"  [{title[:40]}] upload progress: {int(status.progress() * 100)}%", flush=True)
-            if resp is not None:
-                break
+                pct = int(status.progress() * 100)
+                if pct % 10 < 2 or pct >= 99:
+                    print(f"  [{title[:40]}] upload progress: {pct}% ({time.time()-t0:.0f}s)", flush=True)
         except HttpError as e:
-            if e.resp.status in (500, 502, 503, 504) and attempt < 6:
+            if e.resp.status in (500, 502, 503, 504, 429):
+                attempt += 1
+                if attempt > 6:
+                    raise
                 wait = 2 ** attempt
-                print(f"  HttpError {e.resp.status}, retrying in {wait}s", flush=True)
+                print(f"  HttpError {e.resp.status}, retry {attempt}/6 in {wait}s", flush=True)
                 time.sleep(wait)
                 continue
+            print(f"HttpError body: {e.content.decode('utf-8', errors='replace')[:500]}", flush=True)
             raise
         except Exception as e:
-            if attempt < 6:
-                wait = 2 ** attempt
-                print(f"  Connection error ({type(e).__name__}: {e}), retrying in {wait}s", flush=True)
-                time.sleep(wait)
-                continue
-            raise
+            attempt += 1
+            if attempt > 6:
+                raise
+            wait = 2 ** attempt
+            print(f"  Connection error ({type(e).__name__}: {e}), retry {attempt}/6 in {wait}s", flush=True)
+            time.sleep(wait)
+            continue
 
     vid = resp["id"]
     actual_privacy = resp.get("status", {}).get("privacyStatus", "unknown")
