@@ -27,7 +27,7 @@ python scripts/music.py
 
 mix() { # $1 voice wav $2 duration $3 out
   ffmpeg -v error -y -i "$1" -i music/music.wav -filter_complex \
-   "[1:a]atrim=0:$2,aresample=48000[m0];[m0]loudnorm=I=-26:TP=-2:LRA=11[mus];[0:a]aresample=48000,loudnorm=I=-16:TP=-1.5:LRA=11[vo];[mus][vo]sidechaincompress=threshold=0.02:ratio=6:attack=200:release=800:level=disabled[duck];[vo][duck]amix=inputs=2:duration=first:dropout_transition=0,alimiter=limit=0.78:attack=1:release=40:level=disabled[mix]" \
+   "[1:a]atrim=0:$2,aresample=48000[m0];[m0]loudnorm=I=-26:TP=-2:LRA=11[mus];[0:a]aresample=48000,loudnorm=I=-16:TP=-1.5:LRA=11[vo];[mus][vo]sidechaincompress=threshold=0.02:ratio=6:attack=200:release=800[duck];[vo][duck]amix=inputs=2:duration=first:dropout_transition=0,alimiter=limit=0.78:attack=1:release=40:level=disabled[mix]" \
    -map "[mix]" -ar 48000 "$3"
 }
 echo "== 3. mixes"
