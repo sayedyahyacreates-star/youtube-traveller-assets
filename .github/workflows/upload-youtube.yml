@@ -1,0 +1,64 @@
+name: Upload release to YouTube
+
+# Streams MP4s from a GitHub Release directly to YouTube from a GitHub-hosted runner
+# (the video never downloads to your Mac). Requires repo secrets:
+#   YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET, YOUTUBE_REFRESH_TOKEN
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "GitHub Release tag containing the MP4s"
+        required: true
+        type: string
+        default: "damascus-long-r39"
+      which:
+        description: "Which video(s) to upload"
+        required: true
+        type: choice
+        options:
+          - both
+          - long
+          - short
+        default: both
+      privacy:
+        description: "Privacy status (note: unverified Google Cloud OAuth projects force private)"
+        required: true
+        type: choice
+        options:
+          - private
+          - unlisted
+          - public
+        default: private
+
+permissions:
+  contents: read
+
+concurrency:
+  group: upload-youtube-${{ inputs.tag }}-${{ inputs.which }}
+  cancel-in-progress: false
+
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install YouTube API client
+        run: pip install --no-cache-dir google-api-python-client google-auth google-auth-httplib2
+
+      - name: Upload from Release to YouTube
+        env:
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: ${{ inputs.tag }}
+          WHICH: ${{ inputs.which }}
+          PRIVACY: ${{ inputs.privacy }}
+        run: python tools/upload_release_to_youtube.py
